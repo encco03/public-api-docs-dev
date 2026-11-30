@@ -160,23 +160,21 @@ import Link from '@docusaurus/Link';
   <div className="quickstart-code">
 
 ```bash title="Example: DNS lookup for a DMARC record"
-curl -X GET "https://api.easydmarc.com/v1.0/dns/dmarc?domain=example.com" \
-  -H "Authorization: Bearer YOUR_API_KEY"
+curl -X GET "https://api2.easydmarc.com/v1/dns-lookup/dmarc?domain=example.com" \
+  -H "Authorization: Bearer YOUR_ACCESS_TOKEN"
 ```
 
   </div>
 
   <div className="quickstart-response">
 
-```json title="Response"
+```json title="Response (shortened)"
 {
-  "data": {
-    "dmarc": "v=DMARC1; p=reject; rua=mailto:rua@example.com; ruf=mailto:ruf@example.com; pct=100"
-  },
-  "meta": {
-    "domain": "example.com",
-    "record_type": "dmarc"
-  }
+  "domain": "example.com",
+  "raw": "v=DMARC1; p=reject; rua=mailto:rua@example.com; pct=100",
+  "validation": { "errors": [], "warnings": [], "info": [] },
+  "timestamp": 1704067200000,
+  "queryStatus": "SUCCESS"
 }
 ```
 
@@ -187,12 +185,12 @@ curl -X GET "https://api.easydmarc.com/v1.0/dns/dmarc?domain=example.com" \
   <div className="info-grid">
     <div className="info-card">
       <h3>Base URL</h3>
-      <code>https://api.easydmarc.com</code>
+      <code>https://api2.easydmarc.com</code>
       <p>All API requests are made to this base URL over HTTPS. HTTP requests are not supported.</p>
     </div>
     <div className="info-card">
       <h3>Rate Limits</h3>
-      <p>API requests are rate limited per API key. Use batch endpoints when querying multiple domains to optimize your usage.</p>
+      <p>120 requests per minute per API key. Use batch endpoints when querying multiple domains to optimize your usage.</p>
     </div>
     <div className="info-card">
       <h3>Response Format</h3>

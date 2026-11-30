@@ -66,9 +66,20 @@ curl --request GET 'https://api2.easydmarc.com/health' \
 
 ## Rate limits
 
-* **60 requests/minute per customer.**
+* **120 requests/minute per API key.**
 * Daily request limits are enforced to prevent abuse;
 * When limits are exceeded, the API returns **429 Too Many Requests**. Respect the `Retry-After` header and use jittered exponential backoff.
+
+---
+
+## Organizations on the new platform
+
+Organizations moved to the new EasyDMARC platform organize domains in **workspaces** instead of domain groups. The same API keys and endpoints keep working, with two differences:
+
+* **Domain and failure-report calls must name a workspace.** Send `workspaceId` in the query string or the request body; without it the API answers `400 Bad Request` ("workspaceId is required in query or body for migrated organizations"). List your workspaces with `GET /v1/workspaces`.
+* **Domain groups are not available.** Use workspaces to group domains instead.
+
+Organizations still on the previous platform are not affected.
 
 ---
 

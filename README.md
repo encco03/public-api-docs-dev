@@ -39,11 +39,11 @@ The OpenAPI specs are in [`specs/`](specs/): [Platform API](specs/easydmarc-plat
 ## Quick Start
 
 ```bash
-curl -X GET "https://api.easydmarc.com/v1.0/dns/dmarc?domain=example.com" \
-  -H "Authorization: Bearer YOUR_API_KEY"
+curl -X GET "https://api2.easydmarc.com/v1/dns-lookup/dmarc?domain=example.com" \
+  -H "Authorization: Bearer YOUR_ACCESS_TOKEN"
 ```
 
-All requests use the base URL `https://api.easydmarc.com` over HTTPS with `Authorization: Bearer <token>` header. Responses are JSON.
+All requests use the base URL `https://api2.easydmarc.com` over HTTPS with `Authorization: Bearer <token>` header. Responses are JSON.
 
 ---
 
