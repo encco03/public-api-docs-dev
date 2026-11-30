@@ -1,0 +1,72 @@
+---
+id: delete-webhook
+title: "Delete a webhook"
+description: "Delete a webhook"
+sidebar_label: "Delete a webhook"
+hide_title: true
+hide_table_of_contents: true
+api: eJyVVU1vGjEQ/SuWe2klwiZRT/REA6lSpVKUUuUQRdXgnQUXr72xvSQU7X/vjHchbIiqlgvDeD7ePD8PWxlhEeToXo4N+qjtQj4MpKvQQ9TOXuVyJHM0GPEO50vnVnIgK/BQksdz3lZa+kFROqcjbcmqIC7JzjEorysuQ84uXbj5L1RRXE0owuNjrT1Sj+hrHMiglliCHG1l3FRcM0TPiJrmgYND5WzAwOfnpx/5q99itkTx1LVZQhBzRCtCrRSGUNTGbEQ7SU4FqRmq2uu4STPMETz6cU3AR/cP3C6gX+8mrL2h8ssYqzDKMqj0+RAhbPISvBoqVx4Ne63XKLlK3z1J7QXsUFIe8bh0LyQndhmEzNZnWRcWsq3OG/kC+Tvz1BLx+QD4njZGeoTpC1q+VBQbV3sBiRUR3Yo4qgOxLICKoI1ageyugmu1zJCnNS6dLyGS/+vdTDaDHnGv+/9fDc7/p4xBrw3lO0Z+ftC/cwxkYdxTokmXldFKR7b50Hn9Own8R+9qa1AHN5vjOvMIpgzZ3plV3kWnnMnojVidnyhnLQk646ppZvKnlu05o2kNulnvCm0Y4M4aSNK7ZgTtN81SFEZb/NneD2f3HU2S7iua2Kdt4RIFOqYWU0I8+Ta+vRA3BmJBBIrxzRV1YFW3ijgbng5Pj3RCUcJjgR6tQkGJwvkF2I6vIJwVpBNh8Um89Ki6HkMxcTQJhRGwXSLmQlvx5PwqVEBTfBJ5ChJgc1HQ3LXHE4+V81EoMIZkCav0THYpV/mQcBLVEVS6w27n7AHQaf+R9t8n8fN8YtwiMfSXwEyXi4zjhhWtHVIfqNXCu9rmF844kqh8d5k+dAYmzvA59lDwRVQuxBLsAco3nn2P8r1uI9XLiEraok030LbbB/dyfUZ5u41A5og0RRtmSe34eLudQ0CSc9Ow+7FGz6uNzDV4DXMWBa2yXAe2SZcFmIBHSJhjWgIE5v1tt50/iLd295uQOyfYDQsNTM2/yFzhpv2HaB6ag503mV5PZ1Pmsr8/Xr3+BPzN0jR0ipjxGmuafae01rhZ0/wB18daHw==
+sidebar_class_name: "delete api-method"
+info_path: platform-api/easydmarc-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Delete a webhook"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"delete"}
+  path={"/v1/webhooks/{id}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Delete a webhook
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"id","in":"path","description":"Webhook object ID","required":true,"schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"204":{"description":"The webhook has been successfully deleted"}}}
+>
+  
+</StatusCodes>
+
+
+      

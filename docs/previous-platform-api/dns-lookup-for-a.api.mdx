@@ -1,0 +1,72 @@
+---
+id: dns-lookup-for-a
+title: "DNS lookup for a record"
+description: "DNS lookup for a record type"
+sidebar_label: "DNS lookup for a record"
+hide_title: true
+hide_table_of_contents: true
+api: eJztV1tv4jgU/itW9mVXogRQdyuxT5lCR121pQI6uxJCK5MY8DSxM7ZDyyD++57jOCQhtGWkfRwqNU58fO6XzzsvYjpUPDVcCq/vDR4mJJbyOUvJUipCiWKhVBEx25R5LU+mTFEkvY2AOBL6ztLeSBXAbkoVTZhhSnv92c4T8AJUCX0NVuxeA4Fi3zKuGJxd0lizlsdR5reMqS3s1jWZrhmBozzJEkJXjMglMfAppCH854IkPI65Bu1EpMmsM79YMhOuCejUIrOLLrwrmeTkwFvDI6Fef+exV5qkMSj2e6fTaXnWsL4nsmTBlLfftw56RzKhoF9Va6OyY6VPMC5W7VAm3kGCNoqLFUiYI0edSqGZxnO9TgcfdevhHFhmmDC4R9M05qF1vP9VI8GuItgJkIuvLDQYBoVhMjxn78wo6ZwiLbA5jukCNXbRaAYgP0zQI0UAApcSbeBw2uQ9GEhfUOIZEoDywFLXeM68bu+q3YG/Lnwu1j1vfnApVYpiDLhhiW5aCMEsnNLwL4qGdNUsqhlE43i0tMn7rlOBseHGGh6M7eFRTrefw9aGxjyiuaBTcsv9Uz49UwWPKSWV/lBCwrSG8tG2nFEWVngp7QNPviH7mW1PJVRTESAsbGzq1MZMcevz2FW+NNm2bcDLYp1ZNUsJ8zJoXw6H7t0mHn2hSoDkN3zqdn869HyHcrGUp52JOz89ea4nj866yq8krHN1hc1A6JLTmOksds3Jzq2JoSZ7I8+13Xu/20+erq+Hk8mpbnVwEYORitqWtA+jQTAN7GJ6M3p6GMByens/HD1NYTUcj0djeE6G4y83we0d0v0zGN0Htw9o2I8oWnFC3p2dvdYBhoPXDVhSiaub/qekHMiPBTmYVHNM96pz2fnjCiY6/I7DVuIJGI6tMn8r46Ienqqu88bEwbwACZen0MMnGpExiIbDnqW5bNI8SENuZCYiS9HrNSmeBJRWiFkII5wMBSiwtYkMqCtT+IJxXzCqwHf92RyRjaHYP2cWR+bYEFUHULiWiBhXzFYsNWt48TddH+DaRe5InyKaYmpTwMdMxUC0NibVfd+nKe+1GdXbKKEqdNCqru8d30C1zEv9JgiR8rbwyWoZZCj4EHbk3eDymQnEuIxsZQYAOEQHECOfmSCZxgFAgQngMsBjBfxDXs4NLbcARJxQwB3eX39P0cGLd+T/GI8D9vvoRKsmBrEQat6rttD8Q8tbxvLFuoknCDR5DjphUyr+3abmUy0YGQ0rsYjYxleMxon2Dx99SB0jQxn70JwFjy4AzQrIdx+5WpvhuxWZ76M2+cI29CW3qV6soMSgdlCD/Am2LJcxF+zfPD54uv7B1saxm6ozqaimIWg8uA/G1+RRsQ2X0FEeY2pgJCUkeLzF+oSEzFOjiwi0kTBABS1hyRQTIbOzTKoVFc5x0KCE7Rtpwb6UmDpBbTJBgL2W2hAqIgKFQbBGNKHanq1q9KcD5bCpWCEKYCzAdIfWV0pmqcXSeIWgOfx1l5qDcNitF1i9tsBTr1CYK+urdwh9nqx8pGuntusvaPiM8kV0LWMJyer9cmN/dlaYKXs1NS0wJCnYnVBR0fKNW+ix63flHemji6vLeAPyfXA79OG9c8DOtaOZt8F7RtmQUGNsXhgW3N7tFlQzKIT9Hj/nF0BsVBG3HTI6fcupKvn/3mlP2mTxT/XODeMlQzIPr7bnq/rr2I2u38j7og5jrRQ0xxfF85vfDIfumtHIDgkH0LwAyjQ1lVONK+6+Ojc+D7Gf0Xr7PGp+VRRCxbbCGyJnKabYxSF6heq2qyMq2O//AyzbyfA=
+sidebar_class_name: "get api-method"
+info_path: previous-platform-api/easydmarc-previous-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"DNS lookup for a record"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/v1/dns-lookup/a"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+DNS lookup for a record type
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"maxAgeMs","required":false,"in":"query","description":"The maximum age of the cache in milliseconds [0]-fetch dns, [-1]-from cache","schema":{"example":5000,"type":"number"}},{"name":"domain","required":true,"in":"query","schema":{"example":"example.com","type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"","content":{"application/json":{"schema":{"type":"object","properties":{"domain":{"type":"string","nullable":false,"description":"The domain name of the A record.","example":"example.com"},"raw":{"nullable":false,"description":"The raw A records.","example":["127.0.0.1","127.0.0.2"],"type":"array","items":{"type":"string"}},"object":{"description":"The parsed A record.","allOf":[{"type":"object","properties":{},"title":"ARecordObject"}]},"validation":{"description":"The validation of the A record.","allOf":[{"type":"object","properties":{"errors":{"description":"The validation messages for the DNS record.","type":"array","items":{"type":"object","properties":{"key":{"type":"string","description":"The key of the validation message."},"message":{"type":"string","description":"The description of the validation."}},"required":["key","message"],"title":"ValidationMessage"}},"warnings":{"description":"The warning messages for the DNS record.","type":"array","items":{"type":"object","properties":{"key":{"type":"string","description":"The key of the validation message."},"message":{"type":"string","description":"The description of the validation."}},"required":["key","message"],"title":"ValidationMessage"}},"info":{"description":"The info messages for the DNS record.","type":"array","items":{"type":"object","properties":{"key":{"type":"string","description":"The key of the validation message."},"message":{"type":"string","description":"The description of the validation."}},"required":["key","message"],"title":"ValidationMessage"}}},"required":["errors","warnings","info"],"title":"DnsValidationResult"}]},"queryStatus":{"description":"The status of the A record.","example":"SUCCESS","allOf":[{"type":"string","enum":["SUCCESS","NODATA","NOTFOUND","TIMEOUT","ERROR","SERVFAIL","NXDOMAIN"],"description":"The status of the A record.","title":"DnsRecordStatus"}]},"timestamp":{"type":"number","description":"The timestamp of the A record lookup.","example":1704067200000}},"required":["domain","raw","object","validation","queryStatus","timestamp"],"title":"ARecord"}}}},"400":{"description":"Bad Request"},"404":{"description":"Not Found"},"422":{"description":"Unprocessable Entity"}}}
+>
+  
+</StatusCodes>
+
+
+      

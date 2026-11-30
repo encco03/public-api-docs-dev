@@ -1,0 +1,72 @@
+---
+id: get-get-billing-info
+title: "Get billing information for an organization"
+description: "Retrieves billing address and payment details for a given organization."
+sidebar_label: "Get billing information for an organization"
+hide_title: true
+hide_table_of_contents: true
+api: eJytVm1v2zYQ/isE92UDZCvJ9inf0rzBQ4cWabsBC4qAEs8yG4lUScqNY+i/946UFMlOUwdoACMUeTzey3PP3ZZLcLlVtVdG81N+A94qWINjmSpLpQsmpLTgHBNaslpsKtCeSfBClY4tjWWCFWoNmhlbCK0eBSma84SbGmz4WEjUW4C/w9+bqHShlwZFamFFBR6s46e3W67xA0XHivBuwi18bZQFVONtAwlXZOjXBuwGD6fmXz6gNi3KiTVscYGCLl9BJfjplvtNTe849FQXvG0/0xOuNtqBo/OToyP6N9XcWc4Umm6roBeV5kZ7DAiJi7ouVR4O0i+O7mz33zTZF8g9uW4pPl7FF6Pnu5YlXDdlKbISoudtwlGbKg+S7NJ3efCFLs9vlT7MlE7+3DTaYyZec0X5V8l/8MK/yqb/VX2QeKVcfpBg3jhvKrD/gpbGhoxNRPDlsny3DCjeVQa6qfAgbNRwBw1hMawJPythC8hgso4y4rGxtL1qxDdQHEHqlacHebTikvS2n0fWUaEdjowLMU4CKsvAPuu7BQy/PAsgj9hHeYl7M68qsnCnnhLe1PJ1V9pxkd/GcujBvgPlKVD3YDgF2Q6EJgDp0r+X3Ek8J9Eax2Ls5Cg1Y35rW/Lrr6PjfTL5pEXjV8aqR5BsxhZ6LUolkbQY2uQC6+I5EktHKMybe9A8qPtzX92VsZmSEkl4xt6NiU8aJHJtPMugNKjVG4Zqkcat15htss9B3thQkIhdQ8+e4BJhteUZCItS9EUuioJoeiDCGetXixEloiAy+sp0nB9I3q/wI10fp927Lu2CmqrYBxzYdd8EGot0xVfe1+40TUWtTuYg3EZWwubz3FR7lP8Wuw8nA3tPPhDpRl59Ezw4a8iCAeqke0/LNWhqV8A2psGelufU8kLUWbOTkL6XkK4uREm3uOqx/vd/Hylb2Qvvv07H0E1+diOZPIP3+5w+9aC4kfBlab6FMKmKWpeKbawDZkjnp0kyGpGPciFhnWI5lJVLh80U25o3uSlT7G5ayRn2R40NLyWtwWfcD0/Gc7ImLkJHXKpQRP1qaHcDE5jlEnEDdzE/dHu6ESpuN0y0F4BGIejq9BItvvjn7OacvY+YZGfvF/gAwTAC4nh+ND/agwlKMQtLsKBzCONPj+lThmavFd2eDB9xcGoQ4i4Jy0poUQDVobL9kJUwvAUK91BhKTzV07wbL0Tun0aEJ8OJgSbZmVYJ+vwwK00RvH5BMFVVkZLcvA7dIhP5fWGRTOW5KanV8d+uwh+RZ+k/woOfWEHBrY3z6NXIymvww/w4GpjivDiNz26It08z1S8cRjvoezQ/xQCrwKUhLNuOoG75+jiOpCGdT8zPO/Qgw6zQUZLcbjPhAIujbWk7jqJEXlI56p2I66UoHbzg2u83Xb/7g70wsz5r9j1snpuSsYU0JBy4cC2sil2cqJyvQMjA5Nvu9hnWS+1Ht/am13bM5NeXRCxiymMDjwxdYzgSejPSHUucdWXNQjGzncrt3QoMwan7PKvq11FRfI4+iOR++OBAjf2Nwgrt74IsDl9t+x1gmprz
+sidebar_class_name: "get api-method"
+info_path: partner-api/easydmarc-partner-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get billing information for an organization"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/v1/partners/billing/info"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Retrieves billing address and payment details for a given organization.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"organizationId","required":true,"in":"query","description":"External organization ID","schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"Billing information","content":{"application/json":{"schema":{"type":"object","properties":{"name":{"type":"string","nullable":true},"email":{"type":"string","nullable":true},"billingEmail":{"type":"string","nullable":true},"addressLine":{"type":"string","nullable":true},"addressCountry":{"type":"string","nullable":true},"addressCity":{"type":"string","nullable":true},"addressState":{"type":"string","nullable":true},"addressZip":{"type":"string","nullable":true},"misc":{"type":"string","nullable":true},"customerVendor":{"nullable":true,"allOf":[{"type":"string","enum":["stripe_eu","stripe","chargebee","chargebee_eu","azure","huawei"],"title":"VendorEnum"}]},"customerId":{"type":"string","nullable":true},"billingDay":{"type":"number","nullable":true},"createdAt":{"format":"date-time","type":"string"},"updatedAt":{"format":"date-time","type":"string"}},"required":["name","email","billingEmail","addressLine","addressCountry","addressCity","addressState","addressZip","misc","customerVendor","customerId","billingDay","createdAt","updatedAt"],"title":"BillingInfo"}}}},"401":{"description":"Unauthorized - Invalid or missing authentication token"},"403":{"description":"Forbidden - Organization does not belong to the partner"}}}
+>
+  
+</StatusCodes>
+
+
+      

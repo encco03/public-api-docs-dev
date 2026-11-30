@@ -28,17 +28,21 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      - name: Regenerate API docs from the published spec
+      - name: Download the published specs
+        # The three API references (EAS-18093), from the gateway's OpenAPI bundles. Fails loudly rather than
+        # publishing from the committed copies, which is how the site once went stale for weeks.
+        run: npm run download-spec
+        env:
+          EASYDMARC_OPENAPI_BASE_URL: ${{ vars.EASYDMARC_OPENAPI_BASE_URL }}
+
+      - name: Regenerate API docs from the published specs
         # clean first: the OpenAPI plugin never overwrites an existing sidebar, so new tag groups
         # (and removed endpoints) would otherwise stay invisible even though the spec changed
         run: npx docusaurus clean-api-docs all && npx docusaurus gen-api-docs all
-        env:
-          EASYDMARC_PUBLIC_API_SPEC_URL: ${{ vars.EASYDMARC_PUBLIC_API_SPEC_URL }}
 
       - name: Build
         run: npx docusaurus build
         env:
-          EASYDMARC_PUBLIC_API_SPEC_URL: ${{ vars.EASYDMARC_PUBLIC_API_SPEC_URL }}
           #BASE_URL: /${{ github.event.repository.name }}/
 
       - name: Upload artifact

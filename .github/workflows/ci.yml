@@ -23,9 +23,8 @@ jobs:
         run: npm ci
 
       - name: Generate API docs
+        # From the committed specs under specs/; the deploy downloads the published ones first.
         run: npx docusaurus gen-api-docs all
-        env:
-          EASYDMARC_PUBLIC_API_SPEC_URL: ${{ vars.EASYDMARC_PUBLIC_API_SPEC_URL }}
 
       - name: Typecheck
         run: npm run typecheck
@@ -33,5 +32,4 @@ jobs:
       - name: Build
         run: npx docusaurus build
         env:
-          EASYDMARC_PUBLIC_API_SPEC_URL: ${{ vars.EASYDMARC_PUBLIC_API_SPEC_URL }}
           #BASE_URL: /${{ github.event.repository.name }}/

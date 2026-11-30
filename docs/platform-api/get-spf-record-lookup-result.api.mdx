@@ -1,0 +1,72 @@
+---
+id: get-spf-record-lookup-result
+title: "Get SPF record lookup result"
+description: "Get SPF record lookup result for a domain"
+sidebar_label: "Get SPF record lookup result"
+hide_title: true
+hide_table_of_contents: true
+api: eJytVt+P4jYQ/lcs9zUQQO0LVR/YX6et7q4r4NQHtDqZZAI+HDu1HXZpxP3tnbEDBDjtaaXuA5vYM57xN/N9k4bn4DIrKy+N5mP+ATybPT0wC5mxOVPGbOoK31ytPCuMZYLlphRS84SbCqwgv8ccPVfgZ1UxDX4fg9s0eKFhJawowYN1fLx4TriFf2pw/sbkOz5uwqu0gId4W0PCM6M9aE9boqqUzEKQ9JujDBvusjWUgp78rgKMbJbfIAtxLKXkJTjaLcXrZAWfXMdS1+USLFrCqygrhUu/DQaD5AKD+RoYOsuyLplYATMF87iUCQzMpGalVEo6vKjOHVsMnnsF+GzNcu0StugN8d2aMprzPR4e8Tpl4byVetXN4vDUz0zJ9/ukA8ni4I+4eemD9Q9xnkZQ0T0e4CqjXURiNBjQv/Nb8v8N6NgrdyHNz1jod1w1aZ3DOUebBd/+gU04RLAzVecw/uqqot9xZN+FUgGRGEZYK3YYRXoo3XX4/SWkVxmf8vgZzC2+v/4I0huRs2MZ0GY0urb5ohG8DJwTSwXsXmOwXSg5NlRt6WW8aPgShMVGRbbsKSGxIubwu88zFnOhNJFRa0PMq4yLLPNrfEu3wxRbsRepmyJyaXzs2QMfHdhtJGPDa6vQae195cZpKio56oNwu7wUNgs1umTHR7nFtn4+JTyjNomdcBPSntSUyLEIdPbVKR9Ak3gA25kaRSUjRJg3G9CsdlgzJvAQ7E3sSUo4hEC3FpekfXgwthTYv/zPv+eE+PKN+O8749j/P/NIzsKgv6HMR13WxIWEF8q8BJhkSWSTkXi4aaz8N1Dvy1kxapF1apHDNrUgVOnS42KKveRNZlSKfNQy7yGjNVI0pVPDnXE9hIz7lE18CBwuZOjzwxOyFAlBGcT/eJeiUFLD11gf8j5fCFS4hInWSEKmJ5W/PzC7q8qt9LbqeKkLUhcmgNiS8R7vfPdpMr1lT0p4nEQlmzw9Yo7UybGnhv1Bf3DVaWiF86sACzqDMMKMXQndIu6Y0UHdNbywU4yqjdFnUSQcw6sdHCGnKfBi7MZVAnH4vR2JTOicFYhcbQHJVhnrcQoohY0tNoCT8+jymPdb+RVZ6AIdZPN0Sdw9J+Y5JxGfVyT4KiD0hmEqy1VKdv0qqPBSZJuVNbXOb40y2OT8l4fwh3tC+Tm8+rMsqJSkLqXQnSzf+ka4hL85DZl3fVu03PGYUYrFwLV9C0nTCh0OiSFFO0od9XtV4O+53KFSrUkg0aFplsIBkmy/p2VsT7uLXyRbYSUJclBcdACRB/lt+AbQhN/GS/TmlBaZqzrMncupuU8OHhNkSOXftO1q+NNfM9KSZftJVJqcfKx4odGEv2FemwBqnLm01nAl9KrGbxTcj2dSxcS5/l2oV7jVYW7qXSdDhCdYzEmGEaKkvUqQZUwXD/8PQW2Cyw==
+sidebar_class_name: "post api-method"
+info_path: platform-api/easydmarc-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get SPF record lookup result"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v1/dns-lookup/spf/lookup-result"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Get SPF record lookup result for a domain
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"required":true,"content":{"application/json":{"schema":{"type":"object","properties":{"maxAgeMs":{"type":"number","example":5000,"description":"The maximum age of the cache in milliseconds [0]-fetch dns, [-1]-from cache"},"domain":{"type":"string","example":"example.com"}},"required":["domain"],"title":"SpfRecordLookupResultRequest"}}}}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"","content":{"application/json":{"schema":{"type":"object","properties":{"recordDomainName":{"type":"string","example":"example.com"},"records":{"example":["v=SPF1 include:_spf.example.com ~all"],"type":"array","items":{"type":"string"}}},"required":["recordDomainName","records"],"title":"SpfRecordLookupResult"}}}},"400":{"description":"Bad Request"},"422":{"description":"Unprocessable Entity"}}}
+>
+  
+</StatusCodes>
+
+
+      

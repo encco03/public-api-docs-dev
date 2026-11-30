@@ -1,0 +1,78 @@
+---
+id: delete-domain-1
+title: "Remove a domain from a domain group"
+description: "Remove a domain from a domain group"
+sidebar_label: "Remove a domain from a domain group"
+hide_title: true
+hide_table_of_contents: true
+api: eJy9Vttu4zYQ/RWCfUgLWJbs2Lm4T2mSLVJsu0HiRYEGQUFLY5u7kqiSlBOvoX/vDCnJlp3dZPtQv5giOfczZ7jhViwMnzzwK5UJmRv+2OOqAC2sVPlNwic8gRQs+OMB7/FCaJHhjiaxDc/xA2/JBI9kjqtC2CWuNfxTSg2oweoSetzES8gEn2y4XRckYayW+YJXVa9VkjgjN/9d1SNdNoXKDRg6H0Yj+kvAxFoWFBLe9qEwDZlaQcLmWmVsoVVZMFPGMRgzL9N0zaseH70kPl0CI4/AWJRGc6rUMbAnYViuLJurMqcAYpVbyC3Ji6JIZewyGn4ypGRzGIOafYLYUn415d9KH4GxwpbmUiVwGG9vz7M77xXzMiwmoR6HZ5EVKbgiU0CPGBhorfTrCq/pmtPD8J/uMplgUHIuQe+pvqsT8Yey71wKyI7VIgZC0Vtd36rHRKJJlP+M95nIE5bArFwsvPSu5Wh0liRCnAfR8PQ4GNHqXAxPgvFsAMMzGM5mceS9kRnaQMHX/Zk2Vxki5eb+A3mTCSpPvUCwCgsBqdxzZxgNx0E0DgYn08F4cjyejM76ZyfHfzkXErBCpualuncduEgSSUuRMoekZxuYAmJMTcxc9VijChuIPwdbDzb82q/ZYB9Arv5t9Q9L1uMYtRELuvpBL0QuvzjUMrzBmittTd+W+E7av56cTmre4EUTw3avqlyJbQoNcu9qKqBW3s1PAnNRpq41VyIt4fvTtM2BmMXBYHgcPK+/BKdn5y+FO4iCwWg6OJ2Mo0kU9aMo+mq4jSmm5r7djj4a0EfsSdolu7liR2hqND46IJuaM9aeiKv6h0wJcakl7SNT/wJCg74okVMnD4/Elah71fB4qVOUXlpbmEkYikIO+yDMOsmEjvuxyg4Q+l6uMLOPBD6JANUI1Yag93ubiJYJ5undE2775ZjXtRDSpUEJ785noGB2VPeaWpEJMoszaKm2A8pNJgqNh6tB6JUHTrkJNzKp6i38aKZMxbcJuic69ujYTVPbpZSXgwz8CjkNSmBrLBoTbnYwqz5DzkrjWAuVEJ/FgtdTi3TNnAHc8Yt3DaH89ueUkDr7hv3v09HOmdckeh0zKK/I8+EuS/kNpL9UPbk0yYyGmvQDDg+Vrtv0YwdIpYh3cJTAKtQg0syE7WaI4LUqVmmIGM5lEiDf5UiJIWl1MeO+M+nPyRu/cLifS9fwzQqBhNUlD/w/xjKfpzKHv319SLq74RtlL020J/O5ciloOAU9vvr94u6S3WpYSYUj9jYVlgYCu7i9IYRiM3loDPrY6IekfnuDD4Y5aMixx2nAqR1+Mww5DgHDikb91mJRG+qze3wqsaXCWUkzEbHOCPaGISOQ7K5HP9c9hocaGlP4ZsGu220+06+fKyJ21awfY61xPO2SQ5cX3PhJ1cLl6hsXQ5ktQrrXL9zAneFoJ/t5cqlSR7Q/vHM/PBOpnSIhdLygkhQYdybyHS/fRi6dMrSgpqkaYmbxrVnVMW5qEnngK3rrdmgEvycOdXVW6bt9sSIhUVFIcrOZCQPYBlVF2/iw0UTAj8RgWooZgQkZLpGG1ojnuUjNPmtutg9I/uNd/QD+iW1btet8vSny9ZYoOS49jdJM6P2vFtu8VPTqWYJIiI5aXr/A1ivsjuDBE7nD8FfX76+n14SLLivucZoz8KJfWBJ3Y0rkXFWtm46syceq+hcuK2dV
+sidebar_class_name: "delete api-method"
+info_path: previous-platform-api/easydmarc-previous-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Remove a domain from a domain group"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"delete"}
+  path={"/v1/domain-groups/{id}/domains/{domainId}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+```
+x-internal: true
+```
+
+
+
+Remove a domain from a domain group
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"id","in":"path","required":true,"schema":{"type":"string"}},{"name":"domainId","in":"path","required":true,"schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"204":{"description":"Domain removed from group successfully"},"404":{"description":"The requested resource was not found","content":{"application/json":{"schema":{"type":"object","properties":{"statusCode":{"type":"string","description":"Request status code","examples":["404"]},"error":{"type":"string","description":"Error code or type identifier","examples":["ResourceNotFound"]},"traceId":{"type":"string","description":"Request identifier for tracking and debugging","examples":["048ddaa9-0273-4aa9-9a26-5b1e28e2bbc0"]},"timestamp":{"type":"string","description":"Timestamp in ISO format","format":"date-time","examples":["2025-05-16T15:35:48.863Z"]},"details":{"type":"object","description":"Additional context-specific error details"}},"x-examples":{"Example 1":{"statusCode":"404","error":"ResourceNotFound","message":"Organization Not Found","traceId":"048ddaa9-0273-4aa9-9a26-5b1e28e2bbc0","timestamp":"2025-05-16T15:35:48.863Z","details":{"message":"Organization Not Found","error":"Not Found"}}},"title":"ErrorResponse"},"examples":{"default":{"value":{"statusCode":"404","error":"ResourceNotFound","traceId":"abc-123-xyz-789","timestamp":"2025-10-14T17:50:00.000Z","details":{"message":"Resource of type 'User' with ID '12345' was not found","property":"id"}}}}}}}}}
+>
+  
+</StatusCodes>
+
+
+      

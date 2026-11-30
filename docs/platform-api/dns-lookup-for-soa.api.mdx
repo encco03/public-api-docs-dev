@@ -1,0 +1,72 @@
+---
+id: dns-lookup-for-soa
+title: "DNS lookup for soa record"
+description: "DNS lookup for soa record type"
+sidebar_label: "DNS lookup for soa record"
+hide_title: true
+hide_table_of_contents: true
+api: eJytV1Fv4jgQ/iuW76UrURLYXlfHvRxb6KqnUiqgdyex6GQSB7wkdtZ2KCziv++MEyABtr2ujocSnBnPN+Px9003NOQm0CK1Qknaop2HIYmVWmQpiZQmRjGieaB0SOw65bRGVco1Q+O7EMxDae6d9a3SQ8Xgfco0S7jl2tDWeEMl/AC7hK3aM94zYKD510xoDt4Riw2vUYFxv2Zcr+FtFc1ozgm4iiRLCJtxoiJiYSlgAfwVkiQijoUBfDI0ZOxPLiNugzkBVDUyvmzAb62S3Bz2NvCVMNraUL5iSRoDsF99369Rl1qLyiyZck2329oed6gSBvjKqK3OjkGf2Xj3VA9UQvcRjNVCziDCBHc0qZKGG/Rr+j5+VbMHP8jMcmnxHUvTWASu9N4XgwabUuAigJp+4YHFY9B4UFbk2xdpHOwKIOfqjUkJHpLcpw4255Pa1miSV+l0V5nFMZuiS16tapRHLRKm1wS9DddLrslF76Hd676rRpOmUT+KqH8uYo+JeKpWu/75piQnLEyEFLABs9DoFwMHoAZpW+Na/zP94zOtAporYxNmoLmPcUEagsUlYEUvnQLb79b0m9cNv/neb2BePIJ+mL9pgw/QNM7VQhO+xfH9tXPkqxQ6+k2ejab/W+6MtYNb+TNxrX1boQo3d9mGltnMnF4VbFzj3u3OeNhvF0RWPcPh081NdziENRbH/ciR1HEzcYmZjUu2D/1Oe9R2D6Pb/tNDBx5Hd71u/2kET93BoD+A72F38Ndt++4e7f7p9Hvtuwc6OXfHqlDbBcUiUCusg9mRZuAWi4y3E6ycgAtjIZNz9TuNsjd/pSaND/6Vf43tBJ/ttkx24wMD5pd9dwX3LX/o3V0r7jvr0CX5oVfPsJzO5JA4qEieOLAkYrk6x4wfWUgGABLc8fZdNZunNk8SODDgxmBTka6EAGvkdgAeZBp/4NFPOdNQvtZ4gpxs2Qxly6lgrmsIDeRsrlDtZtxRK7NwUam3bHggNJd5QT3j1C+ns1z6Mh0jZ1ibmpbnsVQ065yZdQjcFxSyUEV8L5acIowdwiHSe87gHx3OdmbLHIF7n+zyiUtUaE7WKtOEBVgCYtWCS5IZ6G/CYBPQFNCSnXThXkUhasUD6HnCQHfon3+PsMTTF+K/bY+9br3mUauEAX+FyJtltcsXajSK1bMrk0hQJEUumPBSafHNSeZT5TAyFpTOIuRLT3MWJ8bbL3rQPFYFKvZAR6UIL0GJJUirh7u6nGHdhczfI5r8wWlvJFwz757gSsAtQgT5N+QSRbGQ/N/8fNC7uuB6/7hMuCZkpFwJivvSBcSdXntwQx5jZkG4EtJ+vIMI2Id5RzTqft0/6ROwAt6JuOYy4E7xlJ4xWdQLyEk6zpD8mRxipEWMOuk4XjAEgO0cYWiAmexZ6YVJGWTxezFDECZDEkHemeaXmqdKW5jJ4hjaki1AiA8ud44DcehhgTvDYgzbA4C31WtVvVFQnxVcyJmr0AuGnkhmHtrVU0f4UxYsZlplMrxRsYIWpb/cuo+TCTviK1tBgQeRumFAllD+cHY+rv3mMNe9PnAXvW4BgwflBy7eFkXYFFQ0pssGhtiTEfYn0BEwCU4saLDZTJnhcAm2W1zOB1ckqVA4fjxM4z8E+v/O4mezWvB19X+FJYszNKM4kv93qBeDQsDekZdD7cXtEGiCP0DZ3CQyRtWdcxY6idgUXm24oqkteZ2M5tuyanzqIpexKnUeEV95DGFyXdobTs5ZjJDB4fR20B2j41iw3X4HhZGmkg==
+sidebar_class_name: "get api-method"
+info_path: platform-api/easydmarc-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"DNS lookup for soa record"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/v1/dns-lookup/soa"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+DNS lookup for soa record type
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"maxAgeMs","required":false,"in":"query","description":"The maximum age of the cache in milliseconds [0]-fetch dns, [-1]-from cache","schema":{"example":5000,"type":"number"}},{"name":"domain","required":true,"in":"query","schema":{"example":"example.com","type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"","content":{"application/json":{"schema":{"type":"object","properties":{"domain":{"type":"string","description":"The queried domain.","example":"example.com"},"mname":{"type":"string","nullable":true,"description":"Primary nameserver (MNAME).","example":"ns1.example.com"},"rname":{"type":"string","nullable":true,"description":"Mailbox of the zone administrator (RNAME), dots for \"@\".","example":"hostmaster.example.com"},"serial":{"type":"number","nullable":true,"example":2026102301},"refresh":{"type":"number","nullable":true,"example":7200},"retry":{"type":"number","nullable":true,"example":3600},"expire":{"type":"number","nullable":true,"example":1209600},"minimum":{"type":"number","nullable":true,"example":3600},"ttl":{"type":"number","nullable":true,"example":3600},"queryStatus":{"description":"The status of the SOA lookup.","example":"SUCCESS","allOf":[{"type":"string","enum":["SUCCESS","NODATA","NOTFOUND","TIMEOUT","ERROR","SERVFAIL","NXDOMAIN"],"description":"The status of the A record.","title":"DnsRecordStatus"}]},"timestamp":{"type":"number","description":"The timestamp of the SOA lookup.","example":1704067200000}},"required":["domain","mname","rname","serial","refresh","retry","expire","minimum","ttl","queryStatus","timestamp"],"title":"SoaRecord"}}}},"400":{"description":"Bad Request"},"422":{"description":"Unprocessable Entity"}}}
+>
+  
+</StatusCodes>
+
+
+      

@@ -1,0 +1,72 @@
+---
+id: list-dns-intelligence-checks
+title: "List available DNS Intelligence checks"
+description: "Returns the camelCase identifiers of every check the worker registry advertises. Use them as `checks[].check` in `POST /dns-intelligence/checks`."
+sidebar_label: "List available DNS Intelligence checks"
+hide_title: true
+hide_table_of_contents: true
+api: eJzNVktz2zYQ/isY9mpLTjLtwT05kp2q9SuS4hwymRoClxQqEGABUJai0X/PtyBlSU7aTG/VwSYWu9j3t7vJcgrK6zpqZ7PzbEyx8TaIOCehZEVmIAMJnZONutDkg3CFoCX5tVBzUovE+OT8grzwVOoQcSNzMEQdKPTEB4iDpxIyiMckEj597qWPR6GteLy/m0xFP7fhVNtIxuiSrKJ+y/rYy04yV5OXbN8oh4UGOoY2jA6YB4kXnLX0sDnCzOz80+eTzFOonYUd2fkme312xv+O/YWQcnjKRr6TdW20Srr6fwVm2GQBllSSv+K6JohI7+UacjpSFQ7ocF3bEhdkmwr6M/gUSN26eGnlzFCOK5AWtJ6sbZSr9giOwVxqixMMVQ/hFn/f4CRN6byO82oSPdkyzvllCJxNmrp2PuJYrW50CK3SanXvEMAwdaM6Ha+UBzcYKhnVPJFu3ZjyxubSqnUiXAQ71MhV0LElvDVOLTjCHM0qykn6CHVx7dyiqe/AWxj31NJuGhN1bWhMyvmcGfNKenXvEMP1R5ILpix09Qc83vvAlGHTxpkmZEhF55OWKA09kEedtSmYrthJZZHSi3hRE0fsSZtcSZ/frNrbGM1dE++KsbQlteeBdyFMOSd408mprhChB2kaYi1Kyn3QcBiF0BC/2h1dTkX7OeAaTrbQQRRtGLjGxpENTYFLzZXD1HfkXkQTuifwRpoBShAhpTbqBu4M4XaZfEyy7xv007XccaCKF5RDqtBl43dsctYEupHazBwHAlXSoDzWbRjaQhpDdXmFop9bCmFPDhIpuN4lQNvCXSM7+7R9cZamXtpQkL+ribXNY6wnnYrfSOaUUsTUgBrSHlnrzgNUhqYrI8vwTPGhLQJOiAkHgbxc1dp35HvvolPOPHDEkouoqVbufSNNgpuWc1ynan/zy89vgUZGW8rQ3MeNPGCwOlWMVi0wcdmIwrtKPL67/AHCRB0Nt/D3cOUW72Tb9NtHHe29yWYkPUwE0mxhTuQAoOuHtxNx+AibCkyaOwavkmJKMBJxnvWXr5JVJvXWPxmYcu2XLaZtssYbiKZEnPf7staveyTDOnVeT7kqexmYa5RkxgbubJ8woLWQ+DZ5cNGwOc84xm9/88o7sgzCJNau8UIqhQIT0S3IioabSUg8wkNCSTY4qYBYF6KT7uPKefQR6L9/nGbbHfX7+v/bG89I/SOJkyM1kHds+esD/R3hJGOkS2HSFcOVbkcELoHLX1JbfjhKRiPVQS5yWvY9SVOF/jOxX3c138dMszo/xeyxaKU+v5p8Bj2pbO/ZmvYDReNdoVOV7r4wDyrgASjtf/hSFNwdf7b5YeljQlvDL8LENMaEFIKuES5h8fDmYjwQ90bGAgEUF/cjaFh2zXqeveqd9c6+qRNwYQ8AjnAFCwgK50tpu3hhe7BpY7D0JPY66k5HTwwdPAEbDNsJUs5rAq8YoZbw4leRJyYhbS4K+N14OvXEIxEbizEoS7kgIfcio7zXjXmpUg4ZGg6dxO1xWx13FOKzQpOWKUL/wtjXVdlnvl6dpstMqkXpMS2A5cahRLOfrtIvTfc4pVU8soITUbsQK2kPrLzG6BByCUd5iRAv4UU8o8RRIjb7teZ/udN1vRYRgz7Sj/1n2yVh08Hjp2z5qh1hHUB2h8MXOa2t+8C3OULHYpvNDP6hNbdbJv/Nw7VdB5cS43jGBQ7IhkCaawlVsZRx8aJL0qhZ8rbAq97LfXB7COYYK5zJY/R6gT3p9d3iaNcHb8PMxDFlEIWpJ50RCVShCL36Fb9oFI4=
+sidebar_class_name: "get api-method"
+info_path: platform-api/easydmarc-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"List available DNS Intelligence checks"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/v1/dns-lookup/dns-intelligence/checks"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the camelCase identifiers of every check the worker registry advertises. Use them as `checks[].check` in `POST /dns-intelligence/checks`.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"","content":{"application/json":{"schema":{"type":"array","items":{"type":"string","enum":["dnssecNotEnabled","dnskeySyntax","dnssecChain","nsecVsNsec3","algorithmStrength","edns0Support","mxMissing","mxPointsToIp","mxFcrdnsMismatch","mxNoRedundancy","mxAsnDiversity","mxBlocklists","mtaSts","spfLookupOverflow","spfMultipleRecords","dmarcPolicyWeak","dkimKeyStrength","dkimDuplicateSelectors","staleVerificationTxt","cnameAtApex","wildcardMxTxt","ttlOutOfRange","ttlCrossType","soaTimingValues","caaMissing","caaIssuewild","caaIodef","caaCertificateMismatch","nsCountInsufficient","nsGeoAsnDiversity","soaSerialConsistency","lameDelegation","nsQueryLatency","parkedConfiguration","abuseMailbox","securityTxt","dnssecRrsigFreshness","dnssecRsaKeyLength","infoLeakRecords","zoneTransferOpen","httpSecurityHeaders","httpsRedirect","httpCookieFlags","httpCorsPolicy","tlsCertificateExpiry","tlsProtocolVersion","spfPolicyQualifier","tlsRpt","m365Baseline"],"description":"Camel-case check name from `GET /dns-intelligence/checks`.","title":"DnsIntelligenceCheckName"}}}}}}}
+>
+  
+</StatusCodes>
+
+
+      

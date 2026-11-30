@@ -1,0 +1,72 @@
+---
+id: dns-lookup-for-mta-sts-mx-records
+title: "MX records for MTA-STS"
+description: "Resolve, normalize, and sort the MX records used for MTA-STS policy generation"
+sidebar_label: "MX records for MTA-STS"
+hide_title: true
+hide_table_of_contents: true
+api: eJytVm1v2kgQ/isr35dWAkyiuy/pJ9qkFXelF5FUdxKKqsUeYBt7191dEyjiv98za4NtkiZXqVVU7PXOzDNvz8wuSsklVhVeGR1dRFNyJltTT2hjc5mp73iUOhXOWC/8isTkX2EpMTZ1onSUioWxYnI76t/c3ojCZCrZiiVpsjIo7EWmqJ/HKdSn2n005r4s3hs78fLGu8lmWqnD3UJamZMn66KL2S7SeIFMLjejJU34gqVvpbIETQuZOepFijF/K8lu8bXryS3AQlTlZS7kkoRZBPyJTPC/0iJXWaYcbGu4Mhve9Rfkk5UAwp6Y9c/wbk1eXYduh59cRhe7iDYyLzIA+2M4HPYivy0YpC7zOdlov+8dcacml0p3UHtbnoJ+QvHhaZCYPDpacN4qvYSFO9boCqMdOZY7Hw75p+s95OCZJ+35mywKZCakIf7q+MKuZbg2YOZfKfGcBstJ86pSX2f7sYlPhwpJxavMPJBNJAqiJ7yVKgPUfmp8n1EXBaWvj1WE600NNe5JayXHQ3nK3cuoVsb51q06OL0fBHHPH5KV1Et6XggZywYnkoVVxiq/bUnW2W5Jng2R+lamZxXClt2WImTQKx8MdptgDOe5hiKy1th2GH4yPPe0fcrRbgL/ou2hK3JyTgaQTSwm45ub8acPXy4/3XyZXr37e3rJ0TjcfFH7GNVnwQiSM74qc6n7lmQq51ljDvqkXT7pT1fZyC7LHMVck4436OCj+hMPZJoqFpPZdScmp33Uqxv1JUc+0lKC1ZBICkciyaRzgoXFqwekW4C3kFbxoPxKoGhyo/uO7Fol5F5HoSz4lHRakeKLFqed+wJ/K/PATi/UJjhrqag6CVlHPKuaaRcf57/JVR3lx2V3SMOpeNOddSH+sGLdtKYiVgItvz9FRm9lKqZQT+gIvnN+/vjOZw1fEgbEBXKlPTcKawRFl1X7YSTMSVo03sXsjmnQS66dWYQKFdVYYaCYICvDw2ZJoTGkX+ElXp/F4PZ+Fu7FuZfgJhfnm37jLCftMHxKm0Fq5X3hLuJYFup8QNJt01zapCbmkzJRawThrgF8wwRbld7bAHtUMpJj8ln3Iy0fqtlJYmtKK2TCEUHm70mj8lErQkIJGgFsfhgerKuOS69+eM/UDH6M/vznliM+f8b+z+k4To6XJHodM5A3jPy83erVQS9aYHqEMKmcx5SqRhY+gi2/hxb43ElGKZNWLlJaxyCWLHfx8TBGLXmTmCwGAWiV9jELNXglZq3BZ5wHk9V3RlM9BCJdqFDphyd0Ac8FninhF74sFphw9KXKD0t3D0IrnIaJz5RemBCCupmugPhyMpq+E9dgMuxSuRhdj2GB67CqiLPBcDB8TIjXY7DAgizphMISZuxS6jpejjmDiULTg2hsFLWNgbgMu4kTAHYQBJtgK3ow9t4VEl68EdUCEwb3An6XlvoV8WAryjKUpbwnIRuRcTqo1w6ZhBzWi9ARAL5226rbUYjPBv25DBF65mKs8mXM9wZFIM+5TO6X1pQ6fWcygxKNfnsf/jHxZf6WNr6DghNRYDpjJLVQthbb1k57Gvhds1b9+l25bgwPwDFyhT1xX0dsV9PYLFqfMaQjkTHLV1TGTw2ZgYeqFWkW7XZzLGZoof2ej6vFkykuVYFsm236h57+2l36STfDxtLe9dcyK/laxCv1/4f6alrPsdfieVPH9bwxdMcvVrGlMGIQQ2wsYd7UK1U0SngLaEk9Wq337RH04YqZUHaJ94Q2g/bDmqe3Ld3IXLhxy/yP7B2gh3kAQ6CZ/wDj4L2D
+sidebar_class_name: "get api-method"
+info_path: platform-api/easydmarc-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"MX records for MTA-STS"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/v1/dns-lookup/mta-sts/mx-records"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Resolve, normalize, and sort the MX records used for MTA-STS policy generation
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"maxAgeMs","required":false,"in":"query","description":"The maximum age of the cache in milliseconds [0]-fetch dns, [-1]-from cache","schema":{"example":5000,"type":"number"}},{"name":"domain","required":true,"in":"query","schema":{"example":"example.com","type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"","content":{"application/json":{"schema":{"type":"object","properties":{"records":{"description":"Normalized (lowercased, trailing-dot-stripped) and sorted MX records","type":"array","items":{"type":"object","properties":{"host":{"type":"string","example":"example.com"},"exchange":{"type":"string","example":"mail.example.com"},"priority":{"type":"number","example":10}},"required":["host","exchange","priority"],"title":"MtaStsMxRecordItem"}},"errors":{"type":"array","items":{"type":"object","properties":{"key":{"type":"string","description":"Key of the message","example":"MISSING_DNS_RECORD"},"message":{"type":"string","description":"Interpolated human-readable message"},"args":{"type":"object","description":"Arguments used to interpolate the message","additionalProperties":{"type":"string"}},"name":{"type":"string","description":"Legacy exception class name (wire parity with common-services)"},"recommendation":{"type":"string","description":"Recommendation on how to fix the reported problem"}},"required":["key","message","args"],"title":"MtaStsMessage"}}},"required":["records","errors"],"title":"MtaStsMxRecordsResponse"}}}},"400":{"description":"Bad Request"},"422":{"description":"Unprocessable Entity"}}}
+>
+  
+</StatusCodes>
+
+
+      

@@ -34,7 +34,7 @@
 
 ## OpenAPI Specification
 
-The full OpenAPI spec is available at [`specs/easydmarc-openapi.json`](specs/easydmarc-openapi.json).
+The OpenAPI specs are in [`specs/`](specs/): [Platform API](specs/easydmarc-platform-api.json), [Previous Platform API](specs/easydmarc-previous-platform-api.json) and [Partner API](specs/easydmarc-partner-api.json).
 
 ## Quick Start
 
@@ -61,24 +61,33 @@ This documentation site is built with [Docusaurus](https://docusaurus.io/) and [
 npm install
 ```
 
-Create a `.env` file with the OpenAPI spec source URL:
+Optionally, create a `.env` file to download the specs from another host:
 
 ```
-EASYDMARC_PUBLIC_API_SPEC_URL=<url-to-openapi-spec>
+EASYDMARC_OPENAPI_BASE_URL=https://api2.easydmarc.com/openapi   # optional; e.g. https://testapi.easydmarc.am/openapi for stage
 ```
 
 ### Generate API Docs
 
-Download the OpenAPI spec and generate documentation pages:
+Download the three OpenAPI specs (one per API reference) and generate their documentation pages:
 
 ```bash
 npm run gen
 ```
 
 This will:
-1. Download the spec to `specs/easydmarc-openapi.json`
+1. Download the gateway's bundles `easydmarc-platform-api`, `easydmarc-previous-platform-api` and `easydmarc-partner-api`
+   from `https://api2.easydmarc.com/openapi/` (override with `EASYDMARC_OPENAPI_BASE_URL`) to `specs/`
 2. Clean previously generated API docs
-3. Generate fresh documentation in `docs/public-api/`
+3. Generate fresh documentation in `docs/platform-api/`, `docs/previous-platform-api/` and `docs/partner-api/`
+
+| Reference | For | Spec |
+| --- | --- | --- |
+| Platform API | organizations on the new platform (workspaces) | `specs/easydmarc-platform-api.json` |
+| Previous Platform API | organizations on the previous platform (domain groups) | `specs/easydmarc-previous-platform-api.json` |
+| Partner API | partners: organizations, users, billing | `specs/easydmarc-partner-api.json` |
+
+Old `/public-api/...` page URLs redirect to their new place (`plugin-client-redirects` in `docusaurus.config.ts`).
 
 ### Local Development
 
@@ -97,11 +106,13 @@ npm run serve
 
 ```
 ├── docs/
-│   └── public-api/        # Generated API documentation
+│   ├── platform-api/          # Generated: Platform API reference
+│   ├── previous-platform-api/ # Generated: Previous Platform API reference
+│   └── partner-api/           # Generated: Partner API reference
 ├── scripts/
-│   └── download-spec.mjs  # Downloads OpenAPI spec from remote source
+│   └── download-spec.mjs  # Downloads the three OpenAPI specs from the gateway
 ├── specs/
-│   └── easydmarc-openapi.json  # OpenAPI specification
+│   └── easydmarc-*-api.json   # One OpenAPI spec per reference
 ├── src/
 │   └── css/               # Custom styles
 ├── static/                # Static assets (images, favicon)

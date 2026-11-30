@@ -1,0 +1,72 @@
+---
+id: delete-organization
+title: "Delete an organization"
+description: "Deletes the organization by the specified ID. This action is irreversible."
+sidebar_label: "Delete an organization"
+hide_title: true
+hide_table_of_contents: true
+api: eJytVV1v2zYU/SsE97IBiuW4H0j9ljXu4KHDijbBHooioKUrm4hEqiTlxRX033cuJTtWnGUrUL+Yurzf99zDVubkM6froK2Rc3lFJQXyImxIWLdWRn9TfCVWuyjzNWW60JSL5dVEXG+0FyqLCjhp52hLzutVSROZSFuTi9bLHK7z6PrPI6dQqZVTFcTOy/nnVhp8QPU4MmwT6ehrox3BTXANJVJzrrUKG9yNC7gx+mtDQudkAifqhC1OqwlW9OnA3mcbqpSct5LuVVWXQwK3ry9mL87zrKDVBb0ppm9mavpqtrq4gEnY1azlg9NmLbvuC2foa2s8eXY0m77kv3Fmx5UP0XPhmywj74umLHeyS+TL6fmp5Y1RTdhYp7/B4kwszVaVOkdFotLeIwXB91xwti/vjkzv7sWpu3fWrXSOBkVfvikKnWlYC4wrOkQdDx1C8zDa4+71jv+rQmODKGxjclZ/NZ2eqi8N5m5UKT6RA2zEwjnr0E2MhLLG6bCLmLBc3AzHL13SyhUpRy5+oetBrRk4o8he4gKY2tgH1EWkAS1zmW7P0+NifNqO0dYxJGJCPSQbV8JsE0Lt52mqaj2bkPK7vFIum2S2OkHge70lycntq/jEAOuB8WvM/rLhVNo9jNj3iZffyPDykNjZxmHHGCX9XEXzaOR7DLOvoT3JcMCoKxUg//2va57D6pn43+eD7f+XRTIKA/v9PA/xB0Eii9L+HduksYbAZODzHvpxPDejYTQqO5pFTtvUkSornx6Eae1ssJktU3CR0flZZo2hLKTsNdYMeQzZ33M2/QGAcbbQkQ32p0SCKDRn0P+jlqIotaHbfj5sPRZ0Ec2P2sQybQobW6BDDLFAxld/XH58Kz4oFzB6cflhiQCRTiMgzifTyfQEJtASjgpyZDLCvjlR9/Z+LpD2VrP1aHtB2CYHhqCSxGOljFrzmpN2YqVL5L9OBKxIQwaHpQpwXDGjo30BfM+ZD1R9SBy341UZbwlqvj8r7TpW/Yxiqqt1ynqTGtQKRKnsbu2YR97aEvQwlz+9iz/cqTJc030YZcHNra0PqOooy/5ZQ7ljInvUzTbWh6X60Q/hAPSAZFO0U0cKjU1oB176LLfnjKcRjyVy/uglBKtsUBzrt+1KecJCdB2L8eg55ksct8pptWJYgb5y7fkMZBeq9PRMxT9/HB7ZX8T3P6JPVjgIldkxklXZ8BeOd7Q7feQ70PsDbV8t3i+uFzzjMVcduOLwKrRPh+nXWAyrK+LCikfbuc8ksoDk1+VJVz+Obvpw/MFE9q8BD/S3t1g7ZcJt1EWbuu4fVzxfYg==
+sidebar_class_name: "delete api-method"
+info_path: partner-api/easydmarc-partner-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Delete an organization"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"delete"}
+  path={"/v1/organizations/{organizationId}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Deletes the organization by the specified ID. This action is irreversible.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"organizationId","required":true,"in":"path","description":"Unique identifier of the organization to delete","schema":{"example":"org_68231dcfeb8e9f092a052b88","type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"204":{"description":"Organization deleted successfully"},"401":{"description":"Unauthorized - Invalid or missing authentication token"},"403":{"description":"Forbidden - Insufficient permissions to delete this organization"},"404":{"description":"Organization not found"},"500":{"description":"Internal Server Error"}}}
+>
+  
+</StatusCodes>
+
+
+      

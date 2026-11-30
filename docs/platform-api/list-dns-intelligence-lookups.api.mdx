@@ -1,0 +1,72 @@
+---
+id: list-dns-intelligence-lookups
+title: "List available DNS lookup types"
+description: "Returns the camelCase record-type tokens the worker can resolve. Use one as `type` in `POST /dns-intelligence/lookups`."
+sidebar_label: "List available DNS lookup types"
+hide_title: true
+hide_table_of_contents: true
+api: eJzFVU1v4zYQ/SsEe3WkJMf0lCa7ixRpG2yy6GFRNBNpbLOmSJWklHUF//e+oeREyvYDPdUXS8P5ePNm+DTommMVTJuMd/pCf+TUBRdV2rKqqGF7RZFV4MqH+iTtW1bJ73hyePZhxwF+Dh7R254L9Qnu3rGiqB7F/1EZpx7vfrp/UGXt4olxia01G3YVl9b7XdfGx0KvtG85kKC4qYHDmpiuXbyZed+OznBtKQBa4hD1xedfVhrFW+8i43XQ56en8rdsC0GVRy6X5Iza1poqFyt/i+Iw6FhtuSF5EtQIoRBojziTuIkze0zBuI0+5N9KR666YNIeSAb9xBQ4CKgDYCXaCEB9/eO9mjeicQb4Wy+NbjjljtIWL2V/lkkaeflbvrSUDf3Y/6C7YBG7TamNF2VJrTkvmOK+bihUReUbuC/ZuDU9a0F4BH8vzY/0fZdbuOwEz0vPkvurLB/YycRY7X0XFFUVxzhuh+oiKFKEJGAcTAvgXAJhE0er6eG9Dw1hKvr7nx/04Wj96/r/LcfLVP8tYrUog3gvyM9n9SfDSq+tf840mUZWyIzrhEMfzB95oT4thtFRNZtFzX0ZmGwTyxdj2QaffOVtiQvgTH2CPXVcpVKy5p5hzyXHc0EzPmBrgl8bKwCPTyuNJTaCYPxHL+u1NY5/Hecj0UvDuMRvaBKbcWufKTApl3gHxNc/XH68UneW0hoEqsu7G1SQPRw34qw4LU6/2hN4QR7WHGSFFQKVDxtyE18RapHFxPGzeq3RTjUKde3RCdwA7BjItYiKqE9sCV18q+rspMjVao2+u8AngVsfEsTJWqwl7SBJryE3dTFJAlV5ho6aRZM4XV6r5Y0CP19wSzeZoX9wLE2zKcWvaKEZ2D6qdpvgO1dfeeuxovqb9/mHM7Lpgb+kBQoZROtjasjNUN5CHBX1aJSeLCvRl1EZlOxrfDuB4VX7/kd9n65SQoslpmuckJipGyb5+6z7M8H+IoDTyzwlTEcRhH5tQY3EDcMT2sDVOxzE/HvHYT9+GnoKRkjKmowApjoL9KB3vJflxC1oRYF7sl2W/bffhsNcrT+8E7mgpTq90Zac/fgRcftZbsDMHg9CMaCuJhCZchTCXfwTVUOepg==
+sidebar_class_name: "get api-method"
+info_path: platform-api/easydmarc-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"List available DNS lookup types"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/v1/dns-lookup/dns-intelligence/lookups"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the camelCase record-type tokens the worker can resolve. Use one as `type` in `POST /dns-intelligence/lookups`.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"","content":{"application/json":{"schema":{"type":"array","items":{"type":"string"}}}}}}}
+>
+  
+</StatusCodes>
+
+
+      

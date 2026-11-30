@@ -3,9 +3,61 @@ import type {Config} from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 import type { APIOptions } from "docusaurus-plugin-openapi-docs/lib/types";
 import { myCustomApiMdGenerator } from "./customMdGenerators";
+import { existsSync, readdirSync } from 'fs';
 // This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
 
-const easydmarcPublicApiSpecPath = 'specs/easydmarc-openapi.json';
+/**
+ * The three API references (EAS-18093). Each spec is an OpenAPI bundle the api2 gateway publishes at
+ * /openapi/<bundle>.json; `npm run download-spec` saves them under specs/ before the pages are generated.
+ */
+const API_REFERENCES = {
+  'platform-api': { label: 'Platform API', bundle: 'easydmarc-platform-api' },
+  'previous-platform-api': { label: 'Previous Platform API', bundle: 'easydmarc-previous-platform-api' },
+  'partner-api': { label: 'Partner API', bundle: 'easydmarc-partner-api' },
+} as const;
+
+const apiReferenceConfig = (id: keyof typeof API_REFERENCES) =>
+  ({
+    label: API_REFERENCES[id].label,
+    baseUrl: 'https://api2.easydmarc.com',
+    specPath: `specs/${API_REFERENCES[id].bundle}.json`,
+    downloadUrl: `https://api2.easydmarc.com/openapi/${API_REFERENCES[id].bundle}.json`,
+    outputDir: `docs/${id}`,
+    showExtensions: true,
+    showSchemas: false,
+    sidebarOptions: {
+      groupPathsBy: 'tagGroup',
+      categoryLinkSource: 'info',
+      sidebarCollapsed: true,
+      sidebarCollapsible: true,
+    },
+  }) satisfies Partial<APIOptions>;
+
+/**
+ * The single reference these replace lived under /public-api/. Keep its links working: an operation page moved to
+ * /platform-api/ or /partner-api/, or, for what only the previous platform has, /previous-platform-api/. Its info
+ * page is the Platform API's.
+ */
+const platformApiPages = new Set(
+  existsSync('docs/platform-api')
+    ? readdirSync('docs/platform-api').filter((f) => f.endsWith('.api.mdx')).map((f) => f.slice(0, -'.api.mdx'.length))
+    : [],
+);
+const legacyApiRedirects = (existingPath: string): string[] | undefined => {
+  if (existingPath === '/platform-api/easydmarc-platform-api') {
+    return ['/public-api/easydmarc-api'];
+  }
+  const moved = existingPath.match(/^\/(platform-api|partner-api|previous-platform-api)\/(.+)$/);
+  if (!moved) {
+    return undefined;
+  }
+  // An operation in both platform references (most of them) redirects to the Platform API page; one only the
+  // previous platform has (domain groups) redirects there.
+  if (moved[1] === 'previous-platform-api' && platformApiPages.has(moved[2])) {
+    return undefined;
+  }
+  return [`/public-api/${moved[2]}`];
+};
 
 const baseUrl = process.env.BASE_URL || '/';
 
@@ -69,26 +121,13 @@ const config: Config = {
         id: "api", // plugin id
         docsPluginId: "classic", // configured for preset-classic
         config: {
-          "public-api": {
-            label: "Public API",
-            baseUrl: "https://api2.easydmarc.com",
-            specPath: easydmarcPublicApiSpecPath,
-            downloadUrl: 'https://raw.githubusercontent.com/easydmarc/public-api-docs/main/specs/easydmarc-openapi.json',
-            outputDir: "docs/public-api",
-            showExtensions: true,
-            showSchemas: false,
-
-            sidebarOptions: {
-              groupPathsBy: "tagGroup",
-              categoryLinkSource: "info",
-              sidebarCollapsed: true,
-              sidebarCollapsible: true,
-            },
-            // markdownGenerators: { createApiPageMD: myCustomApiMdGenerator },
-          } satisfies Partial<APIOptions>,
+          'platform-api': apiReferenceConfig('platform-api'),
+          'previous-platform-api': apiReferenceConfig('previous-platform-api'),
+          'partner-api': apiReferenceConfig('partner-api'),
         }
       },
-    ]
+    ],
+    ['@docusaurus/plugin-client-redirects', { createRedirects: legacyApiRedirects }],
   ],
   themeConfig: {
     // Social card (og:image / twitter:image), 1200x630 JPG: social scrapers
@@ -109,9 +148,21 @@ const config: Config = {
         },
         {
           type: 'docSidebar',
-          sidebarId: 'public-api',
+          sidebarId: 'platform-api',
           position: 'left',
-          label: 'API',
+          label: 'Platform API',
+        },
+        {
+          type: 'docSidebar',
+          sidebarId: 'previous-platform-api',
+          position: 'left',
+          label: 'Previous Platform API',
+        },
+        {
+          type: 'docSidebar',
+          sidebarId: 'partner-api',
+          position: 'left',
+          label: 'Partner API',
         },
         {href: 'https://easydmarc.com/blog/category/blog', label: 'Blog', position: 'right'},
         {href: 'https://easydmarc.com/tools', label: 'Tools', position: 'right'},
@@ -133,11 +184,11 @@ const config: Config = {
         {
           title: 'API Reference',
           items: [
-            { label: 'Getting Started', to: '/public-api/easydmarc-api' },
-            { label: 'DNS Lookup', to: '/public-api/dns-lookup-for-a' },
-            { label: 'Aggregate Reports', to: '/public-api/get-report-raw-data' },
-            { label: 'Organizations', to: '/public-api/create-organization' },
-            { label: 'Authentication', to: '/public-api/create-magic-link' },
+            { label: 'Getting Started', to: '/platform-api/easydmarc-platform-api' },
+            { label: 'DNS Lookup', to: '/platform-api/dns-lookup-for-a' },
+            { label: 'Aggregate Reports', to: '/platform-api/get-report-raw-data' },
+            { label: 'Organizations', to: '/partner-api/create-organization' },
+            { label: 'Authentication', to: '/platform-api/create-magic-link' },
           ],
         },
         {

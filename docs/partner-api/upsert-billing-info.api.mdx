@@ -1,0 +1,72 @@
+---
+id: upsert-billing-info
+title: "Create or update billing information"
+description: "Creates or updates billing address and payment details for an organization."
+sidebar_label: "Create or update billing information"
+hide_title: true
+hide_table_of_contents: true
+api: eJytVm1v2zYQ/isE96UDZCvJ9snf0rwMHjokaNoNWFAElHi22UikSlJuHEP/fXekJEt2mjlA8yU0dXe81+e5LZfgcqsqr4zmM35hQXhwzFhWVzIcM1UUSi+ZkNKCc0xoySqxKUF7JsELVTi2QHmhUWsptHoWZGzKE24qsOHHXKLtunJg/ftobq4XBiUqYUUJHqzjs/st1/gDJYd2UDXhFr7VygJa8baGhCvy9VsNdoMfxxFcPaE1LYqRM2x+iYIuX0Ep+GzL/aaid5y36Apvmi/0hKuMduDo+9nJCf0bW249Zwpdt2W0G5NELuZGe0wJqYmqKlQeBNKvjnS3h2+b7CvknlJgKU1exZdjBvY9TLiui0JkBcQMNAlHa6o4SrIt4NXRCm2lPyh9nCut/IWptceKvEVF+TfJ33nM9lsU/lXVUeKlcvlRgnntvCnB/g1aGhsqNhLBl4viZhG6ed8Y6LrED+GiggeoqSfDmfpnJewSMhido4x4ri1dr2rxHRTHZvXK04M8enFFdpsvA+9o3o7vjEsxLAIay8C+GHsAB3kemjzOAMrTAEy8KsnDvblKeDsfx6s0w2G/j+PQNfteK48b9aANx02210KjBmnLf1DcUT5H2RrmYhjkoDRDnGsaiuv3l0BlrteiUJJR0OA8y4zc8CB8eij8WYvar4xVzyDZhHW6CL4YgAsgjd8RhVr0Yd48go7mfjs0d21spqQEjbZuhmgpDeK+NugNFAatesPQLKK+9Rpbg4JxkNc2TC82uqFnz/CIPbjlGQiLUvSL8iGWhO09ek5Yd5rvcJQShzSwMsQTlXEBF4Vf4a90fZq2D7u0LUGqInsgn6w76qgtghtfeV+5WZqKSp1NQbiNLIXNp7kpD4jig1oDJw+7UO4IoiMKvw8hnNfkQT8YZPvAyh+gieOAbUyNHJjnRJEh7azeq0jHQGSrzVHSHq67yfjzn09UruyV999mo+ee/9NIRs+gflfUHWPFi4QvCvM9pEmVRHQqkl7bmaGen0fFqEU+qIWEdYrDU5Qu7S9TJEFvclOkyIVayQmyqUZ6TMlqiBnvw5PxO3kTD4E/FyqMXHfqybHHDbNYYN/AQ6wPaY8vwnzup4nuQqNRCtqpvkKPL/86/3jBbmNPsvPbOT5AbRgb4nR6Mj05aBOUwhFfgAWdQ1iXup6eMXR7rUh7tLLERavGFndJOJZCiyXQICrbLWUJQy1QeIcGC+FpoKbtMiJyv1sodo4TXo2qM54SjPlpUphliPoVwVSVy5TkplXglkzkj0uL0CsvTEHEyH+5Dn8EtYX/BE9+5AUllwYdoxp4GdfP3fbZL5+DnWs/t9vd6vWT19e27z36nmJ2VUDSkJNti073fH0at9hQyx1J8LZ1EF5WBGcoud1mwgFORtPQddxeCbmkckSz2NQLUTh4Jbx3H1tq/JW9sua+6PYjbF5arJFAahIOQLgWVkXCJyDnKxAy4Pi21T7HYan8QOtg0W2GOH57c0ewIsYo1qNITxr9J6E3A+NxwFk71CyMMtub2y6ugA+cyOdFUz8PiOJz9IMg7ocP9sDYaSyt0P4hyOKi1jT/AazrrgU=
+sidebar_class_name: "post api-method"
+info_path: partner-api/easydmarc-partner-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Create or update billing information"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v1/partners/billing/info"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Creates or updates billing address and payment details for an organization.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"organizationId","required":true,"in":"query","description":"External organization ID","schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"Billing information updated","content":{"application/json":{"schema":{"type":"object","properties":{"name":{"type":"string","nullable":true},"email":{"type":"string","nullable":true},"billingEmail":{"type":"string","nullable":true},"addressLine":{"type":"string","nullable":true},"addressCountry":{"type":"string","nullable":true},"addressCity":{"type":"string","nullable":true},"addressState":{"type":"string","nullable":true},"addressZip":{"type":"string","nullable":true},"misc":{"type":"string","nullable":true},"customerVendor":{"nullable":true,"allOf":[{"type":"string","enum":["stripe_eu","stripe","chargebee","chargebee_eu","azure","huawei"],"title":"VendorEnum"}]},"customerId":{"type":"string","nullable":true},"billingDay":{"type":"number","nullable":true},"createdAt":{"format":"date-time","type":"string"},"updatedAt":{"format":"date-time","type":"string"}},"required":["name","email","billingEmail","addressLine","addressCountry","addressCity","addressState","addressZip","misc","customerVendor","customerId","billingDay","createdAt","updatedAt"],"title":"BillingInfo"}}}},"400":{"description":"Invalid request body"},"401":{"description":"Unauthorized - Invalid or missing authentication token"},"403":{"description":"Forbidden - Organization does not belong to the partner"}}}
+>
+  
+</StatusCodes>
+
+
+      
