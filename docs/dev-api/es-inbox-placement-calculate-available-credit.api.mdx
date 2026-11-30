@@ -1,0 +1,72 @@
+---
+id: es-inbox-placement-calculate-available-credit
+title: "Getting Available Credits."
+description: "Getting Available Credits."
+sidebar_label: "Getting Available Credits."
+hide_title: true
+hide_table_of_contents: true
+api: eJzlVsFu4zYQ/RWCvSSALSVtT7652d0gBYoGSYoUyAYGTTE2G4lUScqJa/jf+4aSbGvtaDdd3+qLTZMz8/hm5g1XPFNeOl0GbQ0f8UsVgjYzNl4InYtprtiFU5kOPuEDbkvlBB28ynBU+Yk2U/s6KXMhVaFMmEiRyyoXQU1Eaz+R0R7WpXCiUEE5z0cPK26wgJc/hx+FX94qkyk3/N3NhNG+jTHgmjDNlcAmVl2otxJ4PAtzxZz6u1I+sGDj0pdK6ietMmZ3HNIN6KAGID56ErlXA+7lXBWCj1Y8LEvC44PD/fl6PTgM8d66Z1/iwkfB99J6Yy86zLWJ20cB/Tpsgg69rZxUXwF7IfIctyudzSoZmCfsCbtpIjNr8Lt2hB8zjYBLltlCALLIsjRTOTLLhIlHHWIw0FVabQIxIOAxGg+1t1QfDJXE2mAnXgkn5wMmbWUCfRWl9TqotN44TdhYSlUGAFmIHJcasc9cISc+5uQzB2X4B3UYnqwrsD6RwiOYwQE40gt1+i4iB1yZqkCZ7kShCm4C8Mddpl+2FeEPBYm0IxVu+Y0lsnHo+6piD7twTlAIEFf4Q8VxGPNxIb8L8QbZI2HwpUW+IvIfz87oqxsZHqQ1ATpDe6Iscy2j7/QvTwdW+wGQxCkyt6a7858POb1p7qA90wbFpbOEx7Pnb58VFW5nQhOdTFsCG9ufeuMYW7uwTv8TTWDjlaycDsuojFNUPVCPHh6JmCBmJJj8irSWXbday7EFNZ1bkuKZqgU2zLFAMy7SxXlal20aNXq40eh0o8deuUUrxpXLSRtCKP0oTQOQilInVPxZgRZMRMEJSwvzloiuU/VLBDuuKPSGd3K0VzmXytD4UGwJKWACHe1RR/ZZGVZ5mjlbXttiIV8NG4Pmxyf0n0AF8F/v74jtaU/89/nYVNDXLAadMJQ+bZ5sDK9DThs0Lz78Nr65YOPrK3aChJzCitiuqThPzpKzPYK2VtfVFMUdjT9YWVHeYq01LSBkbIGmlzdm2O3mcZs/SCpd9HWY21lE2nMw1cUspXNJGaVwKuTzzEGaswubW9DEf/gUP9gTebhTr6GDggiBfodCmB2UvQ+LDg+rbZv3WzVZCACQor4hWuuGgVXTCw/wvCDmz2O9NzL+RUcQqXVPoMLnAE52q9UUE+QPl6/X9HethdQpGQQNOLZa+Sb27xH3g1d7Vsv9cRMHIqkjqfvRwH0/tg60R1o4TdiirA3aZ8gxGO1/8fWg7X96HpXY//Dq+1bg929w/i7U/4vnXw+jB17LHSbrUzWMnb29R8h6dypffqRZIbqj6YvBEjugfcCZ5Y5vKFA8cUcTEirUQo0TE4HwpvkXXTbKBg==
+sidebar_class_name: "get api-method"
+info_path: dev-api/easydmarc-api-dev
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Getting Available Credits."}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/dev/v1/sender/inbox-placement/credit"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Getting Available Credits.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"X-EasySender-OrganisationId","in":"header","description":"Scopes the request to the specified organisation.","required":false,"schema":{"type":"string"}},{"name":"X-EasySender-WorkspaceId","in":"header","description":"Scopes the request to the specified workspace within the organisation.","required":false,"schema":{"type":"string"}},{"name":"x-request-source","in":"header","description":"Caller-product scope. Required on Resource Registry domain add/delete and on read endpoints that source-isolate per product (search, count, composite/search). Accepted values: \"easysender\" or \"platform\" (case-insensitive).","required":false,"schema":{"type":"string","enum":["easysender","platform"]}},{"name":"workspaceIds","required":false,"in":"query","description":"Scopes the request to workspaces within the organisation.","schema":{"type":"array","items":{"type":"string"}}},{"name":"workspaceId","required":false,"in":"query","description":"Scopes the request to workspace within the organisation.","schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"","content":{"application/json":{"schema":{"type":"number"}}}},"400":{"description":"Request is invalid."},"401":{"description":"Request authentication is required."},"403":{"description":"Request is not authorized."}}}
+>
+  
+</StatusCodes>
+
+
+      

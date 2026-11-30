@@ -1,0 +1,72 @@
+---
+id: get-invoice-pdf-url
+title: "Get invoice PDF URL"
+description: "Returns a URL to download the invoice as PDF."
+sidebar_label: "Get invoice PDF URL"
+hide_title: true
+hide_table_of_contents: true
+api: eJytVUtv2zgQ/isE99ICiuVke/ItbR7IoosNsg16KIqCFkc2G4pUScqNK+i/d4aiFCt2XHSxvpgi5z3ffNNyCb5wqg7KGr7gdxAaZzwT7P7uPQuWSfvdaCskC2tgymysKoAJz24vrmY847YGJ0j3RqL2CsJNL3Iry3unUaAWTlQQwHm++NRygx8omAyhUsYdfGuUA9QProEM31CgFmGNb9Pgkm12c4FPvlhDJfii5WFbk00fnDIr3nXZ6Ma6lTDqxxDgC76+NeC2e84uHzFoIzTbNfIr15/Jha+t8eDp/Ww+p7/DaWAJqcposLAmgAkkKupaqyI6y796km+P+MNk+Zv56b6PeyOasLZO/QDJThi6FFpJzIVVyntUZvSOPpMvbPUDGB7N/blv7sq6pZISDNr6Z7ce0oJnxga2BG3RKiKGgIJdDwZcb+/NyyUgzdI2RlLbuIeicSpsI1IsBXiGx8/U0CUIh/boC2scxIrgxN8qrSmXmCAZ9BxfEW5rm+AYEYhQWvB8c5qnsHye8OfzdkRil9eypOaC2wxobRDCC74OofaLPBe1OpuB8FtZCVfMClvtgea92gCnCIdU/qXW9Vh4G1M4byiasZNke8/KNRiaKmBb2zgmCgzU9w1izbPeDWgkW6lGWTpgzyqBmOJ/ffxAjVge8f97NkZM/kojm7hB/aGpo/90kfFS2++xTKqiAVD9MCQMR6zdT5rRiGKnFxI2uQOhK5+Pl3ntbLCF1TmSlFHyBKfMQBFyshpzxvvosn+naPoDYsbZUmkKcDhlHEdQUQT9P+ZSlgg++NL3h7SnF3E4n5eJ7pQpbSyBCtHFJUZ88ff53Tt22+OTnd/eoAOCYQ+I09l8Nt+DCUoxByU4MDhKJc72gO8Fw7A3irQn9IW8biRiCEWyeKyEESugkVWOLftpyhhqgcI7NKhFQMPVLJGUKGJfEr2OgePrdFSmU4I5P55ou4pZHxHMVbXKSW5WI7shokTxsHJED++stgg7/sdV/OGb0OEDPIZJFFTc2vqAWe1EeQ1hXFxPlDspZfvEwL+9AROQAwaTY7lUJNGYZJuo5xPfnPabMDaHZ8P6o+NidxUSAyF5rDEHUmvbpfCAuO86uu73FPGSVF4sNa2xUmgPR7J5dZc23mt2ZKEdzOEBtodWKC6ShoQjzW2EUxTJf49qstMPxpEuhdnueh/ieypfh4uCr0HIuCfa9H6Ow1iHHc29BdvtrozrS2ItMSXJkaTGndQejqrnD5Y4g0WmYM9oYQg80g+n3XbQ1P/Hc707+iAGfdHhyLuDxsoJE75EWSxt1/0EXrx9GA==
+sidebar_class_name: "get api-method"
+info_path: partner-api/easydmarc-partner-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get invoice PDF URL"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/v1/partners/invoices/{invoiceId}/pdf"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns a URL to download the invoice as PDF.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"invoiceId","required":true,"in":"path","description":"Invoice ID","schema":{"type":"string"}},{"name":"organizationId","required":true,"in":"query","description":"External organization ID","schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"Invoice PDF URL","content":{"application/json":{"schema":{"type":"string"}}}},"401":{"description":"Unauthorized - Invalid or missing authentication token"},"403":{"description":"Forbidden - Organization does not belong to the partner"},"404":{"description":"Invoice not found"}}}
+>
+  
+</StatusCodes>
+
+
+      

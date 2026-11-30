@@ -1,0 +1,72 @@
+---
+id: es-domains-unassign-label
+title: "Unassign Label from Domain."
+description: "Removes the assignment of a `Label` from the specified domain."
+sidebar_label: "Unassign Label from Domain."
+hide_title: true
+hide_table_of_contents: true
+api: eJzlV0tv2zgQ/isE92IDtpTs9uRbmqSLLrq7ReIiC6RGQlNjm4hEqiTlxDX033eGesSOHddOfWsukUTOzDcz3zy85Ak4aVXuldF8wK8gM3NwzM+ACefUVGegPTMTJtj9JzGG9J5NrMnCBZeDVBMFCUtMJpSOeI+bHKwgZR8TVAfurjpyd4Wu9N2lpAVv5sKKDDxYxwe3S67xBSWq6//QS49b+FYoC6jJ2wJ6XBHEXPgZnq3jHiKcSpSRItaBaBr1GDyJLE8hkibrEjonZ5AJPlhyv8jJnPNW6Skvy16LIOBD9IeaL7T6VgBTCQaMomIpahSmoHBf6//1L4VbXINOwPb/tVOhlWviWSOYgcDDDQzXEmNfZY6Ag/PMmxd5MisKozUPJyJ18AaIN8Y+uFxIOAq+x0Ybe1R+hsmk46OAfurXRvvOFFbCD8CeizRF73JrkkJ65gh7xK5qy8xofK4U4cNUocFFwz+RJHECKTKbCR2uWrTBMFy5UdpTBARqDMJ95Uwq8CZWDWuMdRwIK2c9Jk2hPf3LcuOUh7g66EbsTErIPQKZixSdGrCvHDAnLuTkK8eQ4ZccNU+MzfC9I4VDYxovoCI1h+5Bgexx0EWGZbpihSq4NsBHq5F+fGaE22YkhB1TYRd7UqRV6HaxYgO7sFaQCQxc5raRYzvm40I+CHGLbEQYXG4wXwH57ycn9G+z5zQteSYcGwNo5gpkhnOTIk0XrGm5yJO2Zzeduuzxd9u0XtVOKMeURnappL57+vpdUaBmbHoyuEaiTQRr2T922tGmUmGs+t6KvHvF4YuA/54Y3jgvhSYVY2ATLBhSgBocyMIqvwizZYx1g4wd3I4otF5MaeTwSpXj+Ann0MzQwKoKN0wnbPMDjpU8j+enccX5uB5m8fJ5TJVx6O/4rR4cJaUW7LwZbIVNqc94n7tBHHt0WuQqokJKMiznSGScUDWAr4kVVdrfB9hnBSFpSUKKNlj4J2gau8AW2FaYCBxAHj4gIwqHnFpJUUM80lXHpVc/fMBaFh6//3UzpCyMd9g/TAfJ7yXRWzNDiVR6YoJ55VM6oNlz8ffZ1Tk7+/yRdTA/XZSiaFehOI1OopONAD1LfS7GqZJB+MLIgtabQFsUkQafpSdrdV9oxfB0PY/P+cP2TI4+9VMzDUh3XIxVNo3pXpSHtjoW8mFqibXnJjUYJv7bh/CHZyL1Q3jyaygoIDgLfCb0CsovdZ2zUBBVrV+0G9laIJbBSfT5GLtenSqPKGOcBdglyzpMy7p+btH6nNJzGoqinht1FeHTYG3dqwqJPjc7GNbFDN0lRcvlGGfYF5uWJX2uujHVV4ItdZyudOtXHf6Z8bLV1wdYbA68MJLxM6f5cjRwP49tDdqIXqwibAcGsdMsQV2259K9FV4zpPViFVcDe4UWh0XxBbof7+RvANeQsxzh1Xp/PAYRd6/qO5K8+zfDUfn4hnV9X+A3r1D1INS/xN6+I6JbfuasFX276FxcfrocXtKYWR/vL4ZzIPbWcsB+HG4Macsoy7Y6wtZBtVGW/wNC9KxB
+sidebar_class_name: "delete api-method"
+info_path: dev-api/easydmarc-api-dev
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Unassign Label from Domain."}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"delete"}
+  path={"/dev/v1/sender/domains/{domainName}/labels/{labelId}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Removes the assignment of a `Label` from the specified domain.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"domainName","required":true,"in":"path","description":"The domain name (e.g., example.com).","schema":{"type":"string"}},{"name":"labelId","required":true,"in":"path","description":"The unique identifier of the label.","schema":{"type":"string"}},{"name":"X-EasySender-OrganisationId","in":"header","description":"Scopes the request to the specified organisation.","required":false,"schema":{"type":"string"}},{"name":"X-EasySender-WorkspaceId","in":"header","description":"Scopes the request to the specified workspace within the organisation.","required":false,"schema":{"type":"string"}},{"name":"x-request-source","in":"header","description":"Caller-product scope. Required on Resource Registry domain add/delete and on read endpoints that source-isolate per product (search, count, composite/search). Accepted values: \"easysender\" or \"platform\" (case-insensitive).","required":false,"schema":{"type":"string","enum":["easysender","platform"]}},{"name":"workspaceIds","required":false,"in":"query","description":"Scopes the request to workspaces within the organisation.","schema":{"type":"array","items":{"type":"string"}}},{"name":"workspaceId","required":false,"in":"query","description":"Scopes the request to workspace within the organisation.","schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"The `Label` has been successfully unassigned from the domain."},"400":{"description":"Request is invalid."},"401":{"description":"Request authentication is required."},"403":{"description":"Request is not authorized."},"404":{"description":"The `Domain` or `Label` cannot be found."}}}
+>
+  
+</StatusCodes>
+
+
+      

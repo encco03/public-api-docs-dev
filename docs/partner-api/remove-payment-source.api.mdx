@@ -1,0 +1,72 @@
+---
+id: remove-payment-source
+title: "Remove a payment source"
+description: "Removes a payment method from an organization."
+sidebar_label: "Remove a payment source"
+hide_title: true
+hide_table_of_contents: true
+api: eJytVU2P0zAQ/SuWuYCUNt2FU28LW9AiEKtlEQeEkJtMWmsdO9hO2BDlvzNjJ6Vpy/Iheqlje2bezDy/6XgOLrOy8tJovuQ3UJoGHBOsEm0J2rMS/NbkrLCmZEIzYzdCy++C7s95wk0FNnxc5Whug/l1NH1vapsB3qmEFegGrOPLTx3X+IF3hwBvg3+0TtD6ay0toCNva0i41OGa3+LZFOb1FNzVJd5w2RZKwZcd921FAZy3Um943ye7mPvofx3yaw22PYq5uscMtFCTEvwu9GcK4SqjHTg6P18s6O90Ni4UjMUi5szVWQbOFbVSLe8T/mxxdmz7QYsaa2Dld7SYsSvdCCVzxMhK6RyCYHSO3mUWAXtzBzq6e3rs7qWxa5nnoNHXu/08c4Os0MazNSiDXr1h6BZZYr0GG/09+21q5KAwtc6pK9xBVlvp28AKQzjPcfmZ+rUGYdEtfWEJvdgQdfhzqRSlNGOj38gex/FS5ALGzEEh2QLvkDpLnjZn6YDTpQPrZhGQS7sDGvbUTrDNSNbaKnSx9b5yyzQVlTyfg3BtXgqbzTNTHtHkjWyAE+gxu/dEjtj95yGri5pg7bhCvo+8vAJN7wpYiziZCESIrWP1QVdH/pGvoWzJsMBulsLj/uuPt9Si9QPx/84H2f+RRTIJg/Zjn3fxh42EF8p8C2WSZaVkJj2tR3YHFn6YNKMW2V4vcmhSC0KVLt1tppU13mRGpShTWuazzGgNmU/Ja8gZ90PIeE5o4gLJY00hVRCqYZVwfOSSEMR/zKUokI/wJfaHrKcbfWD5QZloT+rChBJIH0KsEPHl24ubF0jsQFR2cX2FAYiGkRBn88V8cUQTvIVyUYAFja+rwFc/En3JEHYjyXoiWCjtOkcO4ZUkLEuhxQboMUvL1vGBJQytQOIeOlTCo+OSxB7L50UW+jII6g44nk6fyvSVYM73M2U2IesHLqay3KR0b16hfiKjRHa3saQYL4wySDv+6GX44ZlQ/hbu/QQFFbcyzmNWeyjjVNsbam4cTZNydiFBPP+XQTiw2SOiFGsmg8aGTLtBiD7x5ixOw9ChsJyIEe4sD6ciCskW8yHrrlsLB/gG+p6245QijcqlE2tFQ6wQysEDWT2+GebdE/bAODuZyh20pwYojpuaLgfJa4SVhOTfUZ0a7CfhDJtCt/sgRpiHVexxqPwcEJerN6vbFTFoqoQ7JdrNou50nCgSbBAGFuSAHbz9EUrQGE4z7aSr/ydmMRx9kEz+MuBOXEeLjRXafwl3sUx9/wNuI356
+sidebar_class_name: "delete api-method"
+info_path: partner-api/easydmarc-partner-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Remove a payment source"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"delete"}
+  path={"/v1/partners/payment-sources/{paymentMethodId}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Removes a payment method from an organization.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"paymentMethodId","required":true,"in":"path","description":"Payment method ID","schema":{"type":"string"}},{"name":"organizationId","required":true,"in":"query","description":"External organization ID","schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"Payment source removed successfully"},"401":{"description":"Unauthorized - Invalid or missing authentication token"},"403":{"description":"Forbidden - Organization does not belong to the partner"},"404":{"description":"Payment source not found"}}}
+>
+  
+</StatusCodes>
+
+
+      

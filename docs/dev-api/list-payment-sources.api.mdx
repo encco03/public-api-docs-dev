@@ -1,0 +1,72 @@
+---
+id: list-payment-sources
+title: "List payment sources for an organization"
+description: "Retrieves all payment methods (credit cards, PayPal) for a given organization."
+sidebar_label: "List payment sources for an organization"
+hide_title: true
+hide_table_of_contents: true
+api: eJy1VMtu2zAQ/BWCvSSAbNlpT77lDRcNaqQJeghyWEu0TIQiFZISogj69+5SsmPZgdEe6otJ7Wt2hrsNT4VLrCy8NJrP+L3wVopKOAZKsQLqXGjPcuHXJnXsJLEilZ4lYFMXsQXUC1CnbGUsA5bJSmhmbAZavgPlG/OIm0LYcJmnmF5J5xdd0l+mtIlw6FKABawgrOOzp4ZrvKDrbiKMjbgVr6XE+nzmbSkiLgnvaylsjcZhF9dvmE2DGqBh8yt0dMla5MBnDfd1QXUcNqwz3rbPVMIVRjtEhfazyYT+hpl/YAPMrLbMuL6LNuLfJtND/0cNJXJn5btI2YjNdQVKpoiL5dI5LMzIjplk0oH05kXoLt3Xw3Q3xi5lmiLPI/Zzt7fUoGTaeLYUymBWbximRZjWa2GxO+xcJKWVvg4kGyp7hsfnNmr4UoBFL7ohCx4yUoJfSKUI4Yj1krG77h1wdOqeBELKhA8a+jVe4lRUcTWN+7ou7nkaua3aTthqI3VpFQatvS/cLI69cB4KORbg6jQHm4wh5wRog/wXadeJcxEQn5dUdSslJTp4C7dC0wsUrEYIDBJE4TqWWbknwOZ5UK6ekqg/IPE5ePz+/fcDqbM8Uv/fclD8X0VEgzKkqNQrE8pLr8hwjcRd3Z3fX7LzxZydoBanGEVsd1RMx5Px5HBYtlGLcqlkEoKvTFKScOF1YUhi8Jx4qtbP5zYMrUMdP/RLTE6Nvo2UyQLSI46xzLOY/MYFjiMyAMlLZk2p00ujDNLEv9yEH9pA+Qfx5gcoiJDCOJ+D3kEZ5nVvWLt9NVxV+6w0oWMM+h87sdfRYwtxoUCGeQ/UNP0gPSGairSbdvsxDFM4DscJh2ONPVNA0yzBiUer2pY+d4uRhiyVDpaK9uYKlBNHGj2571fsKTuyQT9F/yLqz3Y2bruSnMMYV2AlIem2zscGub2mxw3DWdqbhNBJbwJd76TGvoPHA4009r7B0i/S57Zt/wAqNl+T
+sidebar_class_name: "get api-method"
+info_path: dev-api/easydmarc-api-dev
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"List payment sources for an organization"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/dev/v1/partners/payment-sources"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Retrieves all payment methods (credit cards, PayPal) for a given organization.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"organizationId","required":true,"in":"query","description":"External organization ID","schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"List of payment sources"},"401":{"description":"Unauthorized - Invalid or missing authentication token"},"403":{"description":"Forbidden - Organization does not belong to the partner"}}}
+>
+  
+</StatusCodes>
+
+
+      

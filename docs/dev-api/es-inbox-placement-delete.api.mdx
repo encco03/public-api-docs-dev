@@ -1,0 +1,72 @@
+---
+id: es-inbox-placement-delete
+title: "Deletes Inbox Placement Tests by IDs"
+description: "Deletes one or more Inbox Placement Tests for the authenticated user based on the provided IDs."
+sidebar_label: "Deletes Inbox Placement Tests by IDs"
+hide_title: true
+hide_table_of_contents: true
+api: eJzlV01v2zgQ/SsE95IAtuV0e/ItTdpFFthtkGSRBRwjoCTaZiORWpJy4jX83/cNJfkjVty6NXrZHBzJJGfevJl5Qy94Kl1iVeGV0XzAL2UmvXTMaMmMZbmxkl3p2Lyw60wkMpfaszvpvGNjLPupZKLEp/YqEV6mrHTSslg4PBod1gtrZirF+9Wl6/EON4W0grxdpfAn3aMi849FY/4xDRCwsxBW5Hi0jg+GC67xghN/dz8KN7+VOpW2+9lOhFausdfhioKYSoFFvG3HdpvAtwugrPynRBTMm/DqCpmosSLQGwYJLW1UVgLqWGROdrhLpjIXfLDgfl4QHuet0hO+XHbaId4b++QKBHcUfM+NNfas/FRVFB8F9Eu3dtp1prSJ/ArYC5FliA7ZTcvEM0fYe+ym9kzJv5GVITxMFBzOWWpyAcgiTaMqyUzosNXCBwNdhVHaEwMCFsPhrnImQ2UxVA1rnJ04KWwy7bDElNrTv7wwTnkZVQunPXaeJLKggpyJDEEN2AOXyIkLOXngVNsPHDXnUcY53k8S1GxXaWyAITWTpwcR2eFSlznKdMMLVXDtgI82mX5eV4RrcxJoRyrs/BtLZGXQ7auKHezCWkEuQFzu2oqjHfNxIR+EeIVsVGGAsQ8mndOONSRvSyBKjPZQE1oSRZGRPMFq9MURqMWuaRN/kYmnnFlSKK9koESl7jDGNoAMw2lA9cpntC0I6UpHSUYrub2pQqHzwYArDAoxOHjX79O/bUrvtiShXZ6nYiZZLKVmrkQvODcuswwtGBymPQ5H7/pnu7Zp4X3bwvla5/EFU441kVI+QRkVOtKIhZXE9yprv7aH0DI5cFgbH1aMVf9WtmutwGZHNVQY611t+f2u5T8Ny4VPUFOTN6h5lhhqY0hHGoZYMF+BhU0nk9IqPw8jJ4acoJEHwxFVnBcTmkT8lVXKMMbU1NA8gw6FIhJ+ijfI3CyanUWVIERh0nVXky5aTTqEPmvGXGkzUl3vCzeIIsxiLwrVI1lJc4hbT+ScwDQ4b6mQq1r5ENBSnjZKkwzt9ORvUlOGJJtDZJkI9QGmn1AtpSPi1qlp2pBs1XR06odPSLhAh/Hf7+8oHfEe/4fZWHXo1050ttxQ/qjBb9bS8PFF5AU1X93Kw6ZXR0tSrbEJUOv+pKl9+cf5zQU7v75iJ0jeKTxQZiraznr9Xn+HzPWp6zKG0ITDlyYpKcehDXglRyIJclQr6uoYVrdzvs41BhuR8tLNzCQg3bMxUvkkon29IgykWCRPE0tVfmEyA0r5L5/CH9ZEBvV58VsoiDyq3lzoDZTNfbC9k+I53epeM7JYi+9PuE/WBeART4TWwiRa1oQu6jYcAt6MEnkWWq2eza+aMQQR2hHNNaUuxrnFglz/ZbPlkr6uBhw1aYopFWcbA/BNAn5kYreG9iTnu3eIcMup1PuI4H4c2xa0Eb1YRdiCpHaau+UxGN1/jd+Ddv/viaMS+x1X+W8Ffv8G5weh/l/c6fcw2vITaIvJatdFxVf3jgytd+zcMpeb94Lrz7c0reL6tpqblM5Y8Uy3aXzCA/00ptNhlofvFjwTelKKCe2tbJJKi+0J+2o+hm5q7qt6voEQahZ23NGgh6I1YYfBD7gw/h9IhZyC
+sidebar_class_name: "post api-method"
+info_path: dev-api/easydmarc-api-dev
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Deletes Inbox Placement Tests by IDs"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/dev/v1/sender/inbox-placement/delete"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Deletes one or more Inbox Placement Tests for the authenticated user based on the provided IDs.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"X-EasySender-OrganisationId","in":"header","description":"Scopes the request to the specified organisation.","required":false,"schema":{"type":"string"}},{"name":"X-EasySender-WorkspaceId","in":"header","description":"Scopes the request to the specified workspace within the organisation.","required":false,"schema":{"type":"string"}},{"name":"x-request-source","in":"header","description":"Caller-product scope. Required on Resource Registry domain add/delete and on read endpoints that source-isolate per product (search, count, composite/search). Accepted values: \"easysender\" or \"platform\" (case-insensitive).","required":false,"schema":{"type":"string","enum":["easysender","platform"]}},{"name":"workspaceIds","required":false,"in":"query","description":"Scopes the request to workspaces within the organisation.","schema":{"type":"array","items":{"type":"string"}}},{"name":"workspaceId","required":false,"in":"query","description":"Scopes the request to workspace within the organisation.","schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"required":true,"content":{"application/json":{"schema":{"type":"object","properties":{"ids":{"type":"array","items":{"type":"string"}}},"required":["ids"],"title":"InboxPlacementTestDeleteRequest"}}}}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"The specified Inbox Placement Tests have been successfully deleted."},"201":{"description":""},"401":{"description":"Authentication is required to perform this operation."},"403":{"description":"The authenticated user is not authorized to delete these reports."},"404":{"description":"No matching Inbox Placement Tests were found for deletion."}}}
+>
+  
+</StatusCodes>
+
+
+      

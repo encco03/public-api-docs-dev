@@ -1,0 +1,72 @@
+---
+id: es-domains-assign-label
+title: "Assign Label to Domain."
+description: "Assigns an existing `Label` to the specified domain."
+sidebar_label: "Assign Label to Domain."
+hide_title: true
+hide_table_of_contents: true
+api: eJzlV21T4zYQ/isa9QvMJHYC3LWXbxzcdei0PQbSoTMcA7KsODpsyZXkQJrJf++uLOcFhxxw+VY+kMRa7T779ux6RlNhuZGlk1rRAT22VmbKEqaIeJTWSZWRu99ZIvI74jRxY0FsKbgcSZGSVBdMqoh2qC6FYajiLAUlwt7WR/aWeX23OWoAuZIZVggnjKWD6xlV8APka+E/8UeHGvFPJY0APc5UokMlwiqZG8PZOtYhgKmvElRE9kSURR3AzYoyFxHXxT5is3wsCkYHM+qmJZqzzoBbdD7vLBD83f3E7PRSqFSY7heTMSVt40+AMBYMDlsgLjn4bn1gELmwrh0nvaIwWnNxxHIr3gDxSpt7WzIudoLvodFGHqQbQzjxeCegH7vBaNfqynDxHbAnLM/Bu9LotOKOWMQekYtgmWgF32tF8CWD8jTTpgJYmsapyKG2oHa9qAEbBMJVaqkcRoCBRn+5K63OGUhC1ZLG2J4VzPBxh3BdKYcfRamtdCKuD/Yjcsy5KB0AmbAcnBqQr1RATqzPyVcKIYMnJWgeaVPA7z3OLBhTIACK5ETsvyqQHSpUVUCjrFjBHgoG6M1qpB+WFWE3GfFhh1SY6QtLZKHQbquKFnZmDEMTELjCbiqOzZh3C/lViBfIbmoMoOyjTqco8ZSLuFZOKIdHrCxzyb3W+JtFULO2ap18E9xhzgwypJPCh8SzITJlO+NthvPC5OwUHazZtGngJf0GysPw95MDfpgedcW70fvuz7986HVZwtOuGPUPDo/evccn2KErrl0v8EAAnHRez6nX7Ym/HgkF+H1RRweT6DXYUkNte5cOen38aMNvhseYWZIIoYitoIusHVV5Pg0OQUc9cQnUH/V6bY0BAZGWSAVdKNMgu8F6I8sq0KxcSBZebXwPdw+32lG6VqGN/Hdx5egZZ+uw3SETNI5zplBFIsgIiKVR8GF7tMAuy5HAnoYIDhYxAkVW8MpIN/XTNAGeAoYYXN9gKTuW4ZANmbSYXJi8Y40DGojNVyVO1QEF3pzEk35cM0wcRnc8W47leexLBInFCjNpxndlcuRy50o7iGMHAWOljJCs0gIoM2IFRSQNyEtsj7pcPnqoxxXaXzQBKmq1wK9C4WohyBSomzBfOxCKe6ikyuJ2skxv09yoK8SiE758Br5k0Lf0t6shJiDZYv91OhZ9/70bnTUzmDykjYsl4XxqmniFIF7Yz8iVI+1dCf2Lu8LpH8cXJ+T4/IzsQYb3AQFmrg5rP+pFvVawl7fOqwTozV8+1bzC7vftQ2sSZNyTYODxxTU4Xa+JZS3AOEWcj91cZx7pFsFYFlmMclHpSTFh/D4z2D0nOtcQcvrTZ/8HZyx3Q/Ho1lBgcLHEC6ZWUNY8RnyHYTOdLuhzLQizJcu/dRsOiXaAK4ZpDXNsHgIzCz13DTYnmJC+b6kw2UPnwbfB2kocmg9aaYyNC7dnswRWi79MPp/j43pIYkumMOmSfGWIPuvbj0z9jQ7ei2l7D/GbEjymOPZ3Bu7Hsa1Bu8EfRiK2VwZxr9lN98kL30Y2wmt2JzVdxdXAXqmF+Q1Ih+V5F+ne/p6yJZTbX5h2mvU3vKu8FPjVMwXxKtT/i5eWLRHd8I63Fsla6qSOV3eIipYSrTV6vrqnnH+5xMGZhHW80CneMewBXxfgv28S7XPi1wr/DMenyiqWoWytEwcCWx/2T0a176aNbQhU6yWGuHMA3TZu+x0EG3I+/w87Mfek
+sidebar_class_name: "post api-method"
+info_path: dev-api/easydmarc-api-dev
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Assign Label to Domain."}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/dev/v1/sender/domains/{domainName}/labels"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Assigns an existing `Label` to the specified domain.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"domainName","required":true,"in":"path","description":"The domain name (e.g., example.com).","schema":{"type":"string"}},{"name":"X-EasySender-OrganisationId","in":"header","description":"Scopes the request to the specified organisation.","required":false,"schema":{"type":"string"}},{"name":"X-EasySender-WorkspaceId","in":"header","description":"Scopes the request to the specified workspace within the organisation.","required":false,"schema":{"type":"string"}},{"name":"x-request-source","in":"header","description":"Caller-product scope. Required on Resource Registry domain add/delete and on read endpoints that source-isolate per product (search, count, composite/search). Accepted values: \"easysender\" or \"platform\" (case-insensitive).","required":false,"schema":{"type":"string","enum":["easysender","platform"]}},{"name":"workspaceIds","required":false,"in":"query","description":"Scopes the request to workspaces within the organisation.","schema":{"type":"array","items":{"type":"string"}}},{"name":"workspaceId","required":false,"in":"query","description":"Scopes the request to workspace within the organisation.","schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"required":true,"content":{"application/json":{"schema":{"type":"object","properties":{"labelId":{"type":"string","description":"The label ID to assign to the domain.","example":"a1b2c3d4-e5f6-7890-abcd-ef1234567890"}},"required":["labelId"],"title":"DomainLabelAssignmentRequest"}}}}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"201":{"description":"The `Label` has been successfully assigned to the domain."},"400":{"description":"Request is invalid."},"401":{"description":"Request authentication is required."},"403":{"description":"Request is not authorized."},"404":{"description":"The `Domain` or `Label` cannot be found."},"409":{"description":"The `Label` is already assigned to this domain."}}}
+>
+  
+</StatusCodes>
+
+
+      

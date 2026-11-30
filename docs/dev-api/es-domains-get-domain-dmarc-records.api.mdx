@@ -1,0 +1,72 @@
+---
+id: es-domains-get-domain-dmarc-records
+title: "Get Domain DMARC Records."
+description: "Get current and new DMARC records for a domain."
+sidebar_label: "Get Domain DMARC Records."
+hide_title: true
+hide_table_of_contents: true
+api: eJzlV11z4jYU/Ssa9SWZAZy0feItTXYz207bDEknnclmMsIWoI0tuZJMQhn/954rC7ADYTdZ3soLNtK99+jcjyOWPJMutar0ymg+5JfSs7SyVmrPhM6Ylk/s4vez0TmzMjU2c2xiLBMsM4VQesB73JTSCrL+lMFeuodmyT1MpY/PD1khbPoQPcCmFFYU0kvr+PBuyTVeYNts/oNeetzKfyplJXx6W8keV4SuFH6GtS7ki2DGdGPn0pksBB8uuV+U5NV5q/SU13VvHejv/gfhFtdSZ9L2/7RToZVbHSFGmkmBxa1Y1ymO65ifSUYApfPMm/DqSpmqiZIZMy2Hg85JJiJ38h0Qb419dKVI5UHwPa28sSflZ2COlg8C+rkfg/adqWwqvwL2XOQ5Tldak1WpZ46wD9goRmZG47lxhIepQsBFrDsmsizJZI4SClWKrRYxGOgqjdKeGBDwGIz7yplcYCcKla2CHTmJkpz1WGoq7emrKI1TXibNwvGAnaWpLD2AzEWOQw3ZZy6RExdy8pmDMvxSwjM6osD7USocgmlsgCM1l8dvIrLHpa4K9EMrCrVKDMDv20w/bSrC7QoSaEcq7OIbS2Tt0O2rii3swlpBIUBc4XYVx27Mh4X8JsRrZPeEwZUG+QrIfzw5oa8XkSsUgXOTKkdkWErUAjOT7kikOKnRHjOTPIiyzFUaECRfHLlZbsMw4y8y9ZRfSwPUqwZEHL2j4HgH6h7HQN6zitqX02YcX2h3Zc1coYx+k4udjdtKwt2L0O1AYMorn8v1rL2gcd4sulHkkHINjz/vYnEUk6YcUxoMqmzAw97T1/eKCunUPhJJpiuw0fanvXG0aVwYq/4NJrBxEmdUfhE0Z4w2R4MN7+6pEryYkhTF8zk6MvRpZkjSoGNBsiA9Q46pM0/mp0nTn0nUumS50a46CWrX36idk3a+krrK5jQQvS/dMEk80IpSDajjg9VAFJzwrKBeU900pfFLAHxWEYx1LsnRVrtcSk2SLNkC84+JUMFomEepWeWQ+ha3qw4hX5GRXnz4iKEjUND819sbYny8J/7bfKwb4msWvU6YOtT3xITwsR5JJJtePLv6xI6QnGNYEdsNFaeDk8HJFkEbq6tqjF4NxhcmrQqwEuotdrRIQ0fHAbY2w2o3j5v8QUfooM/93EwD0j0bE1VME9o3KMP8H4v0cWqhR9m5yQ1o4j98DB+sidzfyGffQUGEQLR8IXQLJd3g4pWoOeNoM6U6NCw3Q+sd176YGQ9QCTQK07uOrCxjr9wh3JyycRp6IOpZ7Bg8DTv3vW7ToAVmOBk5WS7H0NW/bF7X9HOjENRKGcb8OG8pyKun+x7J23nORxqoL0U4XBPwMyfNOxi478fWgXZPL1YRtjeSeLS6mB2z7o17J4rV/UAv2uFX6FqZr++xO14QD5HV/XfxPYzt/1Nw0OS+4z7+rcBvX8n7m1D/Ly7mexjd8T+mw2Szq4HRWtu6+NXta8TlBxI00dXPF+oXOmBn62AKhh03JOOYhCuoQdapier6P3DIfxc=
+sidebar_class_name: "get api-method"
+info_path: dev-api/easydmarc-api-dev
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get Domain DMARC Records."}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/dev/v1/sender/domains/{domainName}/dmarc-records"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Get current and new DMARC records for a domain.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"domainName","required":true,"in":"path","description":"Domain name","schema":{"type":"string"}},{"name":"X-EasySender-OrganisationId","in":"header","description":"Scopes the request to the specified organisation.","required":false,"schema":{"type":"string"}},{"name":"X-EasySender-WorkspaceId","in":"header","description":"Scopes the request to the specified workspace within the organisation.","required":false,"schema":{"type":"string"}},{"name":"x-request-source","in":"header","description":"Caller-product scope. Required on Resource Registry domain add/delete and on read endpoints that source-isolate per product (search, count, composite/search). Accepted values: \"easysender\" or \"platform\" (case-insensitive).","required":false,"schema":{"type":"string","enum":["easysender","platform"]}},{"name":"workspaceIds","required":false,"in":"query","description":"Scopes the request to workspaces within the organisation.","schema":{"type":"array","items":{"type":"string"}}},{"name":"workspaceId","required":false,"in":"query","description":"Scopes the request to workspace within the organisation.","schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"Successful retrieval of DMARC records.","content":{"application/json":{"schema":{"type":"object","properties":{"currentRecord":{"type":"string"},"newRecord":{"type":"string"},"integrationDnsProviderKey":{"type":"string"}},"required":["currentRecord","newRecord"],"title":"DomainDmarcRecordsResponse"}}}},"400":{"description":"Request is invalid."},"401":{"description":"Request authentication is required."},"403":{"description":"Request is not authorized."}}}
+>
+  
+</StatusCodes>
+
+
+      

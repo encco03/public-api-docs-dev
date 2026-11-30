@@ -1,0 +1,72 @@
+---
+id: list-dns-intelligence-profiles
+title: "List available DNS Intelligence profile operations"
+description: "Returns the wire-format (snake_case) names of every profile operation the worker registry serves. Use them as `profiles[].profile` in `POST /dns-intelligence/profiles`. Unlike checks there are no camelCase aliases — profile operations are named only by the worker."
+sidebar_label: "List available DNS Intelligence profile operations"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVV1v2zYU/SsE99ICrpTs0W9Z0hYZts5oUuwhKGyaurY5S6RGUkoMwUB/xF729/pLdi6lOLKTdtj7DNgWxftxeO65l50sKGhv6miclVP5kWLjbRBxQ+LeeHqzcr5SUbwKVm1prlWg18KqioJwK0Et+Z2ovVuZkoSrySuO03s7vyUvPK1NiLAK5FsKmfgUiPcroYJYDK7h7nM2PC6EsWIx++3mVuSFDW+MjVSWZk1WU/5ovkAYW5otCb0hvU1wPQmFr3VCA155CaRClQZ/QXz98tdzlKG3h3EhnC13YrkbAc/kRB5MrwtQU+IcVzZcjwDNBjywrZVHpEg+yOnd54n0FGrkwN60kz+enfHfMdVw0g7BbOQ9Vdel0Slb/kdgg04GnK5S/BR3NcFFea928DORqjB6D4KNXWODbFMhv1T3OJulwMiKSnk9b8kWzvPShjm4aE1BvEQCU84D6cabyLGBG78lqWKeuOezeVc0Opq2t4ikN/MQld5ica9Wc11YiSMfH2/2TBWsp8S3WHlXicX7t9+t8URQts7EYgwYhb85CBEGD0pHVE6FUeW+fvk7PMlua919ECZ+SwMb1b4sGhZANLFkfl8u+we4yH36TOSBweldJ5cE+j0LYQ9eolqzKOTVhxsxDsOcQTIbx+paU0wqihss8oLavD1P5JTObZv62zxJzo3WSsLrZONLBNjEWIdpnkdCnWqTkQq7pINMVZIxPcK9YYn1Iv0pgb5oGMFBWRxInpb2PaQF/kjsXOOF0hpCE9FtyYomQIhCIQh0DT0zupQCbgMrk+HhXZoseP/z77dy//j25fz/Lcahd/7NY3KUhsto7Mql9EPl34K4q18vPl6Ki9m1eIW6vIYXs91TcZ6dZWfPCHrymjVLtHVyvnK6qcBKEt7Q/JAvZ+OmGLth97iOT/XTruKDPkAX64T0O4a5qdY522V1mg5LtOzau8YWl67EMJjKH96lD/ZUGW/pIR6hYEJqF2Kl7AjlL2gsoVqMDbVEL52q+oUmO+Wnexp8/1844wtnUGNEIfK6VMZyqVOBu2E03IHJlhV43o/yYTwMizH2fm73IwINv0Ed2b3rlkD4yZf7Pb/+swGh/Y3VKm+4omlswQE3QJphndwSTOQF+rzmIdWqskm30emVtR8PNEx3ltVxO580Y4r+eLfZ3Sg2YCaLW54qgDoZQKQpg0SYuf8Acw8RNA==
+sidebar_class_name: "get api-method"
+info_path: dev-api/easydmarc-api-dev
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"List available DNS Intelligence profile operations"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/dev/v1/dns-lookup/dns-intelligence/profiles"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the wire-format (snake_case) names of every profile operation the worker registry serves. Use them as `profiles[].profile` in `POST /dns-intelligence/profiles`. Unlike checks there are no camelCase aliases — profile operations are named only by the worker.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"","content":{"application/json":{"schema":{"type":"array","items":{"type":"string","enum":["awareness","dmarc_vendor","dns_provider","email_security","esp","lead_intel","productivity","tech_stack","waf_cdn"],"description":"Profile operation wire name from `GET /dns-intelligence/profiles`, e.g. `dns_provider`. Snake_case, exactly as the worker’s registry knows it — profile operations have no camelCase aliases.","title":"DnsIntelligenceProfileName"}}}}}}}
+>
+  
+</StatusCodes>
+
+
+      

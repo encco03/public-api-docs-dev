@@ -1,0 +1,72 @@
+---
+id: list-dns-intelligence-lookups
+title: "List available DNS lookup types"
+description: "Returns the camelCase record-type tokens the worker can resolve. Use one as `type` in `POST /dns-intelligence/lookups`."
+sidebar_label: "List available DNS lookup types"
+hide_title: true
+hide_table_of_contents: true
+api: eJzFVE1v2zAM/SuCdtmA1E537C1r2qJDtxVtih6KAWFkLtEiS54kezWM/PeRstM63Rd2mi+2pUfy8fGjkwUG5XUVtbPyRN5grL0NIm5QKCjRnEJA4VE5XxzFtkIR3RYHwHfnt+gJZwkRnGkwE3cEdxYFBLFk/FJoK5bXn24XIi9sONI2ojF6jVZhbpzb1lVYZnIiXYUemMVlQTyMDnFuw+UIfdWDCVqBJ2oRfZAnD58nkoJXzgak306+nU75dZgWGSlHvmzkO6gqo1UKln8NDOhkUBssgb+YNZmA99CSnY5YhtF5iF7btdylZyIDqtrr2BKTTq4QPHomtSNaEdZMUM4/3opxIpLuiP7GcaJrjCmjuKGfvMAmb46TUL02v9VMcmjf9Bp0svaG7DcxVuEkzyOGCJXOEEJblOBVBqVkSnu2t5xtr9e7xHlWM4GnJNkRRTgU8QItlwhF62ovQCkMoW8HUQfSRAA5IYlJWmaXQpDZIMpk+Dh3vgQqg3x/v5C7/emv4/+bj6cy/s1ichCGq6jtF5fC62j44oyEm3+Y3ZyK2fWleE1leUNWrHYvxXE2zaY/CfRsdV2vqMOS8dypuiRVUrsNfQgq9aGF8iAY3R7W8bl+ypWc6CO1xTox/QMw1+U6Z1xWUaOSAqC2a+9qW5w640gm+eo8PXQHJi7wMR6wYEEqF2IJdsTyiiZSQAPawMqg4KbuW1GwmOGlGN3zwP3HpTLUOVKKeWVAWxYxSdcNM/dAtBuu7TFn8DR3w8/YMR3tZ48maUMCsXXXrSiZO292Oz7+VqNv+63UgNcsVVoHZIBQpN3QyS0SRM5ogCoe/gZMnTbOy7W0Gy+KizNuXDickxddnrzv95dtR76JZkIsWGiiOhlIJOEpEO2yHzN3EuM=
+sidebar_class_name: "get api-method"
+info_path: dev-api/easydmarc-api-dev
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"List available DNS lookup types"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/dev/v1/dns-lookup/dns-intelligence/lookups"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the camelCase record-type tokens the worker can resolve. Use one as `type` in `POST /dns-intelligence/lookups`.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"","content":{"application/json":{"schema":{"type":"array","items":{"type":"string"}}}}}}}
+>
+  
+</StatusCodes>
+
+
+      

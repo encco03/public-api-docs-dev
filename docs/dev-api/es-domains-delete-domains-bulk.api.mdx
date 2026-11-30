@@ -1,0 +1,72 @@
+---
+id: es-domains-delete-domains-bulk
+title: "Delete Domains in Bulk."
+description: "Delete domains in bulk by domain names."
+sidebar_label: "Delete Domains in Bulk."
+hide_title: true
+hide_table_of_contents: true
+api: eJzlV9tu2zgQ/RWC+5IAtpXs7pPfktgtsthLkXiRBVKjoCXGZi2RWpJy4hr+9z1DUb7Ejltv/dY+pJE0l8MzM2eYBc+kS60qvTKad3lP5tJLlplCKO2Y0mxU5VM2msdXTItCug5vcVNKK8jrNoOfdJ+iz6cshFg9kj/MS2Hh6aV1vPu44BQGbv+0+8LN76XOpG3/ZcdCK9cEbXFFiCZS4COetoHepwDgmJ9IZuW/lXSeeRMeXSlT9aRkxsxGQIJMhspK4H0SuZMt7tKJLATvLrifl4THeav0mC+Xrf0QH4ydulKk8iT4npto7Fn5CcilzycB/dKOSdvOVDaVXwF7I/IcpyutyarUM0fYO+wuZmZG4/c6EH4ZKyRc9YPIsqSuOBM6mFrkYKCrNEp7YkAgYnBuK2dyAUu0DmuSnTkpbDppsdRU2tN/RWmc8jKpP5x32FWaytIDyEzkOFSXfeQSNXGhJh85KMObEpGfjC3wfJYKh2QaBgikZvL8KCJbXOqqQJtuZKEOjgn4cJPp53VHuH1JAu0ohZ1/Y4usArpDXbGDXVgrKAWIK9y+5tiP+bSQj0K8QjasMSDYtcnmZLGG5G0FRKnRXmpPn0RZ5ioNUZPPjkAtdkOb0WeZeqqZJZnySgZK6pb9kxSMHgulb2u2LltH0LiB7nErJM7hlc/JvBdeBzEF0GtI4F19QooQQrjSoD9Dip8vLgK6bSGOCjwRM8lGUmpWT1nW4fD/dZ9LTMEU6TZGRTW2l2/bigq10j4ySq7N6aLvLwfzaFOHMFZ9CS7wcTKtrPLzoPMjzDCmp/s4pDJ7MSb5bw5HjGEnTAxtkPp4YVP4CZ6hKrNkdpnU85fEdZLEdeKknTW7pLI5SZv3pesmiQc0UaoOzW5WQEE6ouCUvMF1T91SM38d0F1VlHBVagq00/jvpaZ1J9kcSsYEBMlhDMwUdakcOmODyKbXKVY8fiv+8g7yIdDG/LeHAdE7OpD/uBirMfiaR2srDdWLpuhuPX/9F1GU1MSv5uWxmYHhkiTiyQTIsd9pRfb+uLq7YVcfbtkZSneOTFShmr7LzkXnYofUtdeHaoSpDs49k1YFmAwNyevZF2mY/ShfKzd83a79uubYIkTOSzs344D0gGGiinFCdp0yqP9IpNOxxTbKbkxuQC3/6V34h28i9wP54rdQEIlYWb4QegNlvEn11jcpkoHOaxIWa3E74vIVa+gBJcFegmIvIxeLOD+QJjmjGlyGaYk7LIamQ9IcYSomAE7Wi8UIS/Nvmy+X9LqWf5quDBo+yjfWw5vwv2ef7T3QVM53N2y4A+A1p4V2MnDfj20L2pAerCJsQftazc3rFIwevuQeQHv4tn1SYv/HRfdbgT+8wflRqH+IG+8BRvf8gbDFZG11U/PVHlCgtcXOHWy5uch7/d/7gz5JTLzNFSYjLyue6baJn8hBfz+Sf1jD4d2C50KPKzEm2zoqCavYXo6vVluYp+bqpucbGKFnwWJAOxqa1hw87GwARvD/ABUKN/E=
+sidebar_class_name: "delete api-method"
+info_path: dev-api/easydmarc-api-dev
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Delete Domains in Bulk."}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"delete"}
+  path={"/dev/v1/sender/domains/bulk"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Delete domains in bulk by domain names.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"X-EasySender-OrganisationId","in":"header","description":"Scopes the request to the specified organisation.","required":false,"schema":{"type":"string"}},{"name":"X-EasySender-WorkspaceId","in":"header","description":"Scopes the request to the specified workspace within the organisation.","required":false,"schema":{"type":"string"}},{"name":"x-request-source","in":"header","description":"Caller-product scope. Required on Resource Registry domain add/delete and on read endpoints that source-isolate per product (search, count, composite/search). Accepted values: \"easysender\" or \"platform\" (case-insensitive).","required":false,"schema":{"type":"string","enum":["easysender","platform"]}},{"name":"workspaceIds","required":false,"in":"query","description":"Scopes the request to workspaces within the organisation.","schema":{"type":"array","items":{"type":"string"}}},{"name":"workspaceId","required":false,"in":"query","description":"Scopes the request to workspace within the organisation.","schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"required":true,"content":{"application/json":{"schema":{"type":"object","properties":{"domainNames":{"minItems":1,"type":"array","items":{"type":"string"}}},"required":["domainNames"],"title":"DomainDeletionBulkRequest"}}}}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"Domains have been deleted."},"400":{"description":"Request is invalid."},"401":{"description":"Request authentication is required."},"403":{"description":"Request is not authorized."}}}
+>
+  
+</StatusCodes>
+
+
+      

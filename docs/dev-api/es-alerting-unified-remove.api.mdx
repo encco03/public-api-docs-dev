@@ -1,0 +1,72 @@
+---
+id: es-alerting-unified-remove
+title: "Remove an alert."
+description: "Removes an alert by its ID."
+sidebar_label: "Remove an alert."
+hide_title: true
+hide_table_of_contents: true
+api: eJzlVl1vIjcU/SuW+5JIMEPafeKNJtkqVauuElaplI0i4zFgZcae2h4Siua/91zPDIENYcMub+UFe3w/zv069opnykuny6Ct4UN+rQq7UJ4Jw0SuXGCTJdPBs6uLhPe4LZUTJHmVQVb5hyijzeyhMnqqVfbgoj5ES+FEoYJyng/vVtxgAxWd4cipfyrtFEwEV6ke1+S4FGGOMy/nqhB8uOJhWZKGDw72eV331kb+7l8Kv7xRJlOu/5ebCaN9h6q1NlcCh9htR3cjEYFnYa4YgVA+sGDj1pdKxgiY3TCYbKGdityr74B4a92jL4VUR8H31FljTzrMtYnHRwH93G+d9r2tnFTfAHsuclS/XzqbVTIwT9gTdt16ZtZg3RjCYqbhcMkyWwhAFlmWZipHe6DRoqiDD4Z0lVabQBkQsBiV+9rbXEASvcc6ZydeCSfnPSZtZQL9FaX1Oqi0OThN2EhKVQYAWYgcQQ3ZF65QEx9r8oUjZfhSwvLUugL7Eyk8nBkIwJBeqNODEtnjylQFen3DC41B64Dfb2b66aUj/C4nMe0ohVu+s0XWBv2+rniFXTgnyAUSV/hdzbEb83EhH4R4jeyeMPjSol4R+c+DAf1tex7DZENjc+HZRClqNCKoLOF1j38YnL3WuW4higqATNAygmHasy7mVveXt3UhbGxjwjr971rlwz6IUhhSmig2RVOTCnS8kpXTYRlJdILeRlcN7+4p/CBmxK181HIwxzcw7twSNzfTFXkYvDrkGLdFujhLm8ZMO95uFj5d6aymdCu36Bi7cjnNfgilH6ZpQFii1Ak1d1ZgxBJRcELRAbyhSjWl+DXCHFXkeF04MvSqM35Thi4UxZYYdSYwsR59Yh9Rp8oD3kYRumYgW20eeu3iI+ZLBHz//XZMeZ7s8X+YDdJ/l0Zvyw0VTpupje51yOmA7oOLP0fX52z06YqdoByn0KJsN6k4SwbJ4FWCXrQ+VZNcy6h8YWVVICuxMaEiLdYykLd2VtdqON2u40v9QJkU6HM/t7OIdI9gqotZSnJJGaluIuTjzFGXntvcIk38p4/xhzORh7F6DlsoKCHg51AIs4GyeWusnxrJ19GvYmQI9Jvvkjb5AX5TMC64qG4DX7UDcAfTC0r4WWzzlp27MeiWRMZDvFHQ13PAJbXVaoJ74bPL65o+NwxH85GBpib5BgO+if1HKHtnZI9q+foSidccPnPi7KOB+3FsW9DuaeM0YTswiSfdw+KUveW6u9TMctNnBwllre8h1b5mjlHC/Q/HPenZ/4I9aiW/4/H4XuC3bxT5INT/i1fknozueHRvjcv6Rr+4/ONyfElMtX2xfXUtxcbeOQlgsigxpvu1rteDEe9bmo26/g9Jgt8U
+sidebar_class_name: "delete api-method"
+info_path: dev-api/easydmarc-api-dev
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Remove an alert."}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"delete"}
+  path={"/dev/v1/sender/alerting/alerts/{id}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Removes an alert by its ID.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"id","required":true,"in":"path","schema":{"type":"string"}},{"name":"X-EasySender-OrganisationId","in":"header","description":"Scopes the request to the specified organisation.","required":false,"schema":{"type":"string"}},{"name":"X-EasySender-WorkspaceId","in":"header","description":"Scopes the request to the specified workspace within the organisation.","required":false,"schema":{"type":"string"}},{"name":"x-request-source","in":"header","description":"Caller-product scope. Required on Resource Registry domain add/delete and on read endpoints that source-isolate per product (search, count, composite/search). Accepted values: \"easysender\" or \"platform\" (case-insensitive).","required":false,"schema":{"type":"string","enum":["easysender","platform"]}},{"name":"workspaceIds","required":false,"in":"query","description":"Scopes the request to workspaces within the organisation.","schema":{"type":"array","items":{"type":"string"}}},{"name":"workspaceId","required":false,"in":"query","description":"Scopes the request to workspace within the organisation.","schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"The alert has been removed."},"401":{"description":"Request authentication is required."},"403":{"description":"Request is not authorized."},"404":{"description":"The alert cannot be found."}}}
+>
+  
+</StatusCodes>
+
+
+      

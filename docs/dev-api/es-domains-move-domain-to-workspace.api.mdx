@@ -1,0 +1,72 @@
+---
+id: es-domains-move-domain-to-workspace
+title: "Move Domains to Workspace."
+description: "Move domains from the current workspace to another workspace."
+sidebar_label: "Move Domains to Workspace."
+hide_title: true
+hide_table_of_contents: true
+api: eJzlV11T4zYU/Ssa9QVmkhjaPuWNhd0OndnuDtChMyzDKLZItNiSK8mBbCb/vefKcmyTkELJW/eBtez7cXTuZ5Y8ky61qvTKaD7mn81csswUQmnH7q0pmJ9JllbWSu3Zo7EPrhSpZN4woQ2+2fbliA+4KaUVZOs8gzXp7qKtuwKG4+HOm7u1EnRKYUUhvbSOj2+WXOMA3b+GH4VbXEqdSTv8YqdCK9dYHnBFYGdS4CNO/TtcpkDhAnAr/66k8wSXjq6UqbpXMmOmY5Bwk6CyEqDvRe7kgLt0JgvBx0vuFyXhcd4qPeWr1WA7xOvmRnvB1zL9qPxM6fB5L6CfhtHp0JnKhgDsAnsq8hy3K63JqtQzR9hH7CJ6ZkbjuTaEh6mCw0XMHyayLMlkjsgiV4KohQ8GukqjtCcGBCwG5aFyJheQRP6wxtmBk8KmswFLTaU9/VeUxikvk/rD4YidpKksPYDMRY5Ljdk3LhETF2LyjYMyvClh+d7YAueDVDg40xCAITWXh28icsClrgqkaccLZXB0wG+7TD+2GeG2OQm0IxR28coUWRt0u7JiA7uwVpALEFe4bcmxHfN+Ib8J8RrZbY0Bxj6YbEESLSRvKyBKjfZoTfRJlGWu0mA1+e4I1HLTtJl8l6mnmFnqVV7JQEmdsn+AhHAslD6v2ToevJrGQY+9TQFYMtc7JVZdym96oMCEVz4n6bPwmjr1VWvvoqaJohmsuNIgyQPOn4+OwhV74TqLPX4m0PAnUmpGHTprOpEXdip9t7fD6q/bDEXHTDmmNKpQZVH2+GVZUcGH9jFYpNpcO+r+stMPBk8wYaz6EVSg4ySGlPKLMEImaA8ozPHNLWWQF1OaLM2ViUqMm5mhCYV+EpJB+BlOaFfzZH6c1IWdxNmVEDOUptLOmyFV2Zx6pvelGyeJBzBRqhE1haxAaxqJgpPrBtUlpWEdjQ8B20lFDtcJQIY2Kuo3qWmYSrZAi2QCnc6hvswDYlU55EuHxqaIyFa8/CA+fEJfEqgP/vv1FZE72eH/bTbW9fVvGoOeG4oWledFW9gfn0RRUm4/K8SbpjJun9VW24+flVSn2JS+N+GKsWxoVp99Prk4ZSdfz9kBQn0IfYpoTffx6Gh0tBGEVutrNUF7CcpnJq0KMB/Sl9dNSKShCcU+ulbD136utDmCcUY4n4a5mQakOwQTVUwTkhuV4doTkT5MLcZidmpyg1Dwnz6Ff/gmcn8ln3wPBZFOuV4I3UEZtr2mE6Dyr7urXI+HZdto370jxmTwwJhgcmKmrCJJy1iIaH1yTsE5DmUXp2x0iadQkMiJGVUvpJfLCcb6nzZfreh1PaCoTDNMmUneGWAvXuo9E3frhR7kYnMHCFsKXnMauXsD935sPWi3dLCKsIUWOmh2w30wunsN34F29++BvRL7H1bx1wK/foHzN6H+X+zkOxjd8hOmx2QtdVrzNbwiQ63Expa46u4DX79c0ryaxG2zMBnpWPFI2zD+wgP9yCXtMM3DuyXPhZ5WYkqytU3qt6I/Y59NyFBNzWqpFx2E6GZB4opGPTpac+0w+gEXxv8BDbx+EQ==
+sidebar_class_name: "post api-method"
+info_path: dev-api/easydmarc-api-dev
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Move Domains to Workspace."}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/dev/v1/sender/domains/move"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Move domains from the current workspace to another workspace.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"X-EasySender-OrganisationId","in":"header","description":"Scopes the request to the specified organisation.","required":false,"schema":{"type":"string"}},{"name":"X-EasySender-WorkspaceId","in":"header","description":"Scopes the request to the specified workspace within the organisation.","required":false,"schema":{"type":"string"}},{"name":"x-request-source","in":"header","description":"Caller-product scope. Required on Resource Registry domain add/delete and on read endpoints that source-isolate per product (search, count, composite/search). Accepted values: \"easysender\" or \"platform\" (case-insensitive).","required":false,"schema":{"type":"string","enum":["easysender","platform"]}},{"name":"workspaceIds","required":false,"in":"query","description":"Scopes the request to workspaces within the organisation.","schema":{"type":"array","items":{"type":"string"}}},{"name":"workspaceId","required":false,"in":"query","description":"Scopes the request to workspace within the organisation.","schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"required":true,"content":{"application/json":{"schema":{"type":"object","properties":{"domainNames":{"minItems":1,"type":"array","items":{"type":"string"}},"workspaceId":{"type":"string"},"toWorkspaceId":{"type":"string"}},"required":["domainNames"],"title":"DomainMoveToWorkspaceRequest"}}}}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"Domains have been moved to the target workspace."},"400":{"description":"Request is invalid."},"401":{"description":"Request authentication is required."},"403":{"description":"Request is not authorized."}}}
+>
+  
+</StatusCodes>
+
+
+      

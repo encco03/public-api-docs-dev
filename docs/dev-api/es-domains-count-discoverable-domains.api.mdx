@@ -1,0 +1,72 @@
+---
+id: es-domains-count-discoverable-domains
+title: "Count Discoverable Domains."
+description: "Count discoverable `Domains` from Domains Hub that are not yet in EasySender."
+sidebar_label: "Count Discoverable Domains."
+hide_title: true
+hide_table_of_contents: true
+api: eJzlVlFv2zYQ/isE95IAtuRse/JblrRdBwwrkgwZkAYpTdE2F4nUSMqJavi/7ztKsuXacZvVb/OLTZN39/G7u4+35Jny0ukyaGv4mF/YygSWaS/tQjkxyRX7dGkLoY3/xKbOFqxdsV+rCQtzEZhwihkbWK0C04a9Eb6+ViZTLuEDbkt4Id/vM3hX/iFrzB8kBXroB+q2YFUKJwoVlPN8fLfkBgtY/zXc+B7+4WbCaN/5HnBN8OdKYBOr7VtdS+DwgKuYU/9UygcWbFz6Ukk91SpjtueQkNNB7RRgT0Xu1YB7OVeF4OMlD3VJeHxw2sz4ajXYD/HWukdfCqmOgu+p88aedJiDaNo+CujnYRt06G3lpPoK2AuR57hd6WxWycA8YU/YVRuZWYPfjSP8mGkErFmTWiayLM1UjswyYeJRhxgMdJVWm+CbgmqMh9rbXOAkKoh1wU68Ek7OByyWD30VpfU6qLTZOE3YuZSqDACyEDkuNWYfuUJOfMzJRw7K8E8Jz1PrCqxPpPAIZnAAjvRCnb6KyAFXpipQpr0oVMFtAH7fZ/ppUxF+X5BIO1Lh6m8skbVDf6gqdrAL5wSFAHGF31cc+zEfF/KrEK+R3RMGX1rkKyL/cTSir+3I8CCtCcoE2hNlmWsZfad/ezqw3A2AJE6QuRXdnf88Ott1etXeQVRAbELrkWnPOlISHm1/etkWh0kqyYV1+nM0gY1XsnI61FHtJqhkIBnf3dNlg5iRCPJWdjn+gjLOLcnpTIUolmGOBRprkS7O0qYE01ZM077CprFriF7lFp24Vi6nXg+h9OM0DUApSp1QMWcFWioRBSccHcRrIq6h/pcI9Lyi8GseydFOJbxThp4BxWq0NhPoUI+6sI/KsMojrz1Ou+STr5aJQfvjLfpJIKP8t9sbYnpyIP7rfKwr4msWg60wlDptpjaG1yGnDdL/y9/Pry7Y+Yf37ARJOYUVsd1QcZaMktEOQRurD9UExRqNL62sCrAS66wtaSFjSbe9uTbD7nYeN/mDRNJFn4e5nUWkBw6mupildC4po7RNhHycORRNdmFzC5r4D2/jB3siDzfqOWyhIEKgx6EQpoeymSku+zNFW83Jl0QsN3179FGkzVwA6BTyDOFatawt2x66A5gFZess9kgr5ZuxpI8l5oO6Cb0xx5XJermc4C350+WrFf3dqCL1GAzJZqOaL176e2R+7wUfVb378MSnkXSSdP5o4L4f2xa0e1o4HckmMRx0A8kxGD08+x1Ae3gIPSqx/2H++1bgty9w/irU/4tB8ACje+bmLSabUw2M3t7OOLLqv+nv3tArI7YftS+epNgB3Shn6p5vKFA8cUNvK1SogxrfWgTCdPMvXwjedw==
+sidebar_class_name: "get api-method"
+info_path: dev-api/easydmarc-api-dev
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Count Discoverable Domains."}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/dev/v1/sender/domains/discoverable/count"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Count discoverable `Domains` from Domains Hub that are not yet in EasySender.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"X-EasySender-OrganisationId","in":"header","description":"Scopes the request to the specified organisation.","required":false,"schema":{"type":"string"}},{"name":"X-EasySender-WorkspaceId","in":"header","description":"Scopes the request to the specified workspace within the organisation.","required":false,"schema":{"type":"string"}},{"name":"x-request-source","in":"header","description":"Caller-product scope. Required on Resource Registry domain add/delete and on read endpoints that source-isolate per product (search, count, composite/search). Accepted values: \"easysender\" or \"platform\" (case-insensitive).","required":false,"schema":{"type":"string","enum":["easysender","platform"]}},{"name":"workspaceIds","required":false,"in":"query","description":"Scopes the request to workspaces within the organisation.","schema":{"type":"array","items":{"type":"string"}}},{"name":"workspaceId","required":false,"in":"query","description":"Scopes the request to workspace within the organisation.","schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"","content":{"application/json":{"schema":{"type":"number"}}}},"401":{"description":"Request authentication is required."},"403":{"description":"Request is not authorized."}}}
+>
+  
+</StatusCodes>
+
+
+      

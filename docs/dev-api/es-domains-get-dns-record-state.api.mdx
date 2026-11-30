@@ -1,0 +1,72 @@
+---
+id: es-domains-get-dns-record-state
+title: "Get DNS record state aggregation."
+description: "Returns per-record-type validity distribution and DMARC policy distribution for the organization's domains (sourced from synced domain state). Omit `domainNames` to aggregate all the org's domains."
+sidebar_label: "Get DNS record state aggregation."
+hide_title: true
+hide_table_of_contents: true
+api: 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
+sidebar_class_name: "post api-method"
+info_path: dev-api/easydmarc-api-dev
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get DNS record state aggregation."}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/dev/v1/sender/domains/dns-record-state"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns per-record-type validity distribution and DMARC policy distribution for the organization's domains (sourced from synced domain state). Omit `domainNames` to aggregate all the org's domains.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"X-EasySender-OrganisationId","in":"header","description":"Scopes the request to the specified organisation.","required":false,"schema":{"type":"string"}},{"name":"X-EasySender-WorkspaceId","in":"header","description":"Scopes the request to the specified workspace within the organisation.","required":false,"schema":{"type":"string"}},{"name":"x-request-source","in":"header","description":"Caller-product scope. Required on Resource Registry domain add/delete and on read endpoints that source-isolate per product (search, count, composite/search). Accepted values: \"easysender\" or \"platform\" (case-insensitive).","required":false,"schema":{"type":"string","enum":["easysender","platform"]}},{"name":"workspaceIds","required":false,"in":"query","description":"Scopes the request to workspaces within the organisation.","schema":{"type":"array","items":{"type":"string"}}},{"name":"workspaceId","required":false,"in":"query","description":"Scopes the request to workspace within the organisation.","schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"required":true,"content":{"application/json":{"schema":{"type":"object","properties":{"domainNames":{"description":"Subset of domain names to aggregate; omit for all the org's domains.","type":"array","items":{"type":"string"}}},"title":"DnsRecordStateRequest"}}}}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"","content":{"application/json":{"schema":{"type":"object","properties":{"dnsRecordStates":{"type":"object","properties":{"dmarc":{"type":"object","properties":{"distribution":{"type":"object","properties":{"valid":{"type":"object","properties":{"count":{"type":"number"},"domainNames":{"type":"array","items":{"type":"string"}}},"required":["count","domainNames"],"title":"PolicyDistributionItem"},"haveIssues":{"type":"object","properties":{"count":{"type":"number"},"domainNames":{"type":"array","items":{"type":"string"}}},"required":["count","domainNames"],"title":"PolicyDistributionItem"},"noRecordFound":{"type":"object","properties":{"count":{"type":"number"},"domainNames":{"type":"array","items":{"type":"string"}}},"required":["count","domainNames"],"title":"PolicyDistributionItem"}},"title":"DnsRecordValidityBuckets"}},"required":["distribution"],"title":"DnsRecordTypeDistribution"},"dkim":{"type":"object","properties":{"distribution":{"type":"object","properties":{"valid":{"type":"object","properties":{"count":{"type":"number"},"domainNames":{"type":"array","items":{"type":"string"}}},"required":["count","domainNames"],"title":"PolicyDistributionItem"},"haveIssues":{"type":"object","properties":{"count":{"type":"number"},"domainNames":{"type":"array","items":{"type":"string"}}},"required":["count","domainNames"],"title":"PolicyDistributionItem"},"noRecordFound":{"type":"object","properties":{"count":{"type":"number"},"domainNames":{"type":"array","items":{"type":"string"}}},"required":["count","domainNames"],"title":"PolicyDistributionItem"}},"title":"DnsRecordValidityBuckets"}},"required":["distribution"],"title":"DnsRecordTypeDistribution"},"spf":{"type":"object","properties":{"distribution":{"type":"object","properties":{"valid":{"type":"object","properties":{"count":{"type":"number"},"domainNames":{"type":"array","items":{"type":"string"}}},"required":["count","domainNames"],"title":"PolicyDistributionItem"},"haveIssues":{"type":"object","properties":{"count":{"type":"number"},"domainNames":{"type":"array","items":{"type":"string"}}},"required":["count","domainNames"],"title":"PolicyDistributionItem"},"noRecordFound":{"type":"object","properties":{"count":{"type":"number"},"domainNames":{"type":"array","items":{"type":"string"}}},"required":["count","domainNames"],"title":"PolicyDistributionItem"}},"title":"DnsRecordValidityBuckets"}},"required":["distribution"],"title":"DnsRecordTypeDistribution"},"bimi":{"type":"object","properties":{"distribution":{"type":"object","properties":{"valid":{"type":"object","properties":{"count":{"type":"number"},"domainNames":{"type":"array","items":{"type":"string"}}},"required":["count","domainNames"],"title":"PolicyDistributionItem"},"haveIssues":{"type":"object","properties":{"count":{"type":"number"},"domainNames":{"type":"array","items":{"type":"string"}}},"required":["count","domainNames"],"title":"PolicyDistributionItem"},"noRecordFound":{"type":"object","properties":{"count":{"type":"number"},"domainNames":{"type":"array","items":{"type":"string"}}},"required":["count","domainNames"],"title":"PolicyDistributionItem"}},"title":"DnsRecordValidityBuckets"}},"required":["distribution"],"title":"DnsRecordTypeDistribution"}},"required":["dmarc","dkim","spf","bimi"],"title":"DnsRecordStates"},"dmarcPolicyData":{"type":"object","properties":{"total":{"type":"number"},"distribution":{"type":"object","properties":{"noRecord":{"type":"object","properties":{"count":{"type":"number"},"domainNames":{"type":"array","items":{"type":"string"}}},"required":["count","domainNames"],"title":"PolicyDistributionItem"},"none":{"type":"object","properties":{"count":{"type":"number"},"domainNames":{"type":"array","items":{"type":"string"}}},"required":["count","domainNames"],"title":"PolicyDistributionItem"},"quarantine":{"type":"object","properties":{"count":{"type":"number"},"domainNames":{"type":"array","items":{"type":"string"}}},"required":["count","domainNames"],"title":"PolicyDistributionItem"},"reject":{"type":"object","properties":{"count":{"type":"number"},"domainNames":{"type":"array","items":{"type":"string"}}},"required":["count","domainNames"],"title":"PolicyDistributionItem"},"invalid":{"type":"object","properties":{"count":{"type":"number"},"domainNames":{"type":"array","items":{"type":"string"}}},"required":["count","domainNames"],"title":"PolicyDistributionItem"}},"title":"DmarcPolicyBuckets"}},"required":["total","distribution"],"title":"DmarcPolicyDistributionModel"},"validCounts":{"type":"object","properties":{"dmarc":{"type":"number"},"dkim":{"type":"number"},"spf":{"type":"number"},"bimi":{"type":"number"}},"required":["dmarc","dkim","spf","bimi"],"title":"DnsValidCount"}},"required":["dnsRecordStates","dmarcPolicyData","validCounts"],"title":"DnsRecordStateResponse"}}}},"401":{"description":"Request authentication is required."},"403":{"description":"Request is not authorized."}}}
+>
+  
+</StatusCodes>
+
+
+      

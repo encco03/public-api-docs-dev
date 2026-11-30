@@ -1,0 +1,72 @@
+---
+id: delete-domain
+title: "Delete a domain"
+description: "Delete a domain"
+sidebar_label: "Delete a domain"
+hide_title: true
+hide_table_of_contents: true
+api: eJydV1tv2zYU/isE95ANsCxZlhPbe0qbZPDQrkXqYsCKoKAkymYjixpJOXEN/fedQ11sWe4ly0sY6lw+nst3TvbUsJWm80/0Rm6YyDR9GFCZc8WMkNkipnMa85QbXn2mA5ozxTZwoVBrTzP4A4SkWrFMfG20BhRk5/Tfgqsd/BFzHSmR40e4Xa45WdwQmRADp2NNIp8yka3sveJaFiriGvQV/7cQigMaowo+oDpa8w2j8z01uxzda6NADyT5M9vkKbcvAsufL6ezKArjaZB4kzBgUz8YjYPx2MNnGmFSVH7XwX4neBofLFVvAzt+GPjRbBIkVzMvufLHXjhm8YSW5aANQtzEyD4+Z2b9Auxl+YDCOpeZRvx76nsB/uoGr8oDqZISE11EECKdFGm6o+WABp7X13nFYnIPMLg2lcyoL/MxY4VZSyW+AlQrNO4L3UkVijjmWSVxBt7SZs66AnRNDskT0ySThiSyyDC4kcwMzwzqszxPRWSD737RaGTfj5EMv/DIYPUpLE4jqghpw0yhX8uYn6uFLrI6AKTSIREqdesFH/QAD+NKSfVjg7coZu1ADROUJQJCY0QiuDoxfV8H4i9p7mwI0I9RLOLYYj8L/WAeAgkuQf8R24VlMRREWKxW/SbwgmkcMzZzPP9q7AR4mjH/0pmEI+5PuR+GkVehERvwAYo/xrNsRAlU4uLDO0SzYZie+gCtwAx30OQJHN/zJ443cUaXy9FkPp7Mg+lwejn+x0KIuWEi1efy3gVwHccCjywltpKejaNzHkFoImKzRxpT0J702Tkg2NPb6kxGpwVk899mv5+yAYVXa7Y6pQwCEqQRaXP6c4HvhP3bwemE5idQNG843JVleSA8W7n3NdVgKx/HJ+YJK1LbmluWFvzlYTrEgIWRM/LHzvPuq3M1nZ177shzRsFydDWfeHPPG3qe983nNq7s5MB2u/ioubogT8KscaBcgKtgctEjm5ozdmBC2EiUNhqBPzvDX1KStyzbNXypMTyTc6S6gLpTWIEfuNpCR9qg2nrTPCqUQH8wH19xpri6Bm6FPx+Q47WVr6ZnoVIwtTYm13PXZbnwh5zpXbxhKhpGctOr/DdiCxl7OL2+seOAMNKOIBjRa3kY33ZwIwbqbkduJaXdfXUo6QH0B6TeqhKOobcdiVh7qP7gGW4MnOwgQYTZkUSMfOQZKbRlKDCC3BUxWk9AtBVaB3BTHe4a8vjz7yWGPfyO/5fZaGfKjzQGHTegLxG5f8xI1QVQXSqfbJjEBgeYqIZZPUNtS37sJLdg0VFuY751FWfpRrvtpQuFamQkUxfqNROxA9yWAf25aNW+Ge6ty+o7oqkOtsYTYZu7OUGLQm4RQfUb3pIkqcj45yo/qN29sF1xGia8E1kibQga/gDEN2+v71+T9ykzyPnk+v0CPGBdVxUxGkIv93n7/QJ2goQrnkEb4ww73v40ARrD1S/jT+TgI699DEm9ohIA1ijCkgEz6EmqR50D6+jf6w6wMzGBdxeKO4rnUhkSsTSFsmSP2CityiIe1gsJi2wO62WuBQBfu23a7VA7YFK5shH6jqArNisX5Ya5HakhDO+VQop6LVNLpb/c2R/4xlKzhKHWQYGJyKU2G5Ydoew3fifibdnijHQhksKubhbmvmaET3Q7Qr16/x/QeW0LWGYNDlFivw+Z5lDQZYnX1V6PBBYLzcIUt9uEpZr33LeLHv31vl6EfyMv/wfg7Cse+e7cfx711KKWJrdMCQT4/8F+y3t9CbPi2GeDqg5hiWvNmrMYOQgQVB+vod9yc6TW24EResvgN7dvbpe3WBZdKjwhMuvgLCrInpVYIiOXZQvSMjRiLMv/AMJ0u4E=
+sidebar_class_name: "delete api-method"
+info_path: platform-api/easydmarc-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Delete a domain"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"delete"}
+  path={"/v1/domains/{domain}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Delete a domain
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"organizationId","in":"query","description":"The ID of the organization owning the resources","required":true,"schema":{"type":"string","examples":["org_689ccbd84f05b4a824134330"],"title":"OrganizationIdField","example":"org_682b42c954f790f7230b3ad5"}},{"name":"domain","in":"path","required":true,"schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"204":{"description":"Domain deleted successfully"},"400":{"description":"Bad Request"},"401":{"description":"Unauthorized"},"403":{"description":"Forbidden"},"404":{"description":"The requested resource was not found","content":{"application/json":{"schema":{"type":"object","properties":{"statusCode":{"type":"string","description":"Request status code","examples":["404"]},"error":{"type":"string","description":"Error code or type identifier","examples":["ResourceNotFound"]},"traceId":{"type":"string","description":"Request identifier for tracking and debugging","examples":["048ddaa9-0273-4aa9-9a26-5b1e28e2bbc0"]},"timestamp":{"type":"string","description":"Timestamp in ISO format","format":"date-time","examples":["2025-05-16T15:35:48.863Z"]},"details":{"type":"object","description":"Additional context-specific error details"}},"x-examples":{"Example 1":{"statusCode":"404","error":"ResourceNotFound","message":"Organization Not Found","traceId":"048ddaa9-0273-4aa9-9a26-5b1e28e2bbc0","timestamp":"2025-05-16T15:35:48.863Z","details":{"message":"Organization Not Found","error":"Not Found"}}},"title":"ErrorResponse"},"examples":{"default":{"value":{"statusCode":"404","error":"ResourceNotFound","traceId":"abc-123-xyz-789","timestamp":"2025-10-14T17:50:00.000Z","details":{"message":"Resource of type 'User' with ID '12345' was not found","property":"id"}}}}}}},"429":{"description":"Too Many Requests"},"500":{"description":"Internal Server Error"}}}
+>
+  
+</StatusCodes>
+
+
+      

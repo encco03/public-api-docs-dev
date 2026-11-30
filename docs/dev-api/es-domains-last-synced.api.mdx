@@ -1,0 +1,72 @@
+---
+id: es-domains-last-synced
+title: "Returns the oldest last-synced timestamp across the org root domains."
+description: "MIN(`last_synced`) over every applicable (root domain × sync_type) schedule row of the org — verified roots count all sync_types, unverified roots count only the public-DNS ones (verification, dns_records). `lastSynced` is `null` when no root domain has completed an applicable sync yet."
+sidebar_label: "Returns the oldest last-synced timestamp across the org root domains."
+hide_title: true
+hide_table_of_contents: true
+api: eJztV91u2zYYfRVCu3EA2Uq2XfkuTdoiw/qDJEMKpEFCU4zNRCI1knKiGgb2EAP2QHuTPcnOR0m2XDtu0uRu60VjieT3HZ7v8HzULEqlE1YVXhkdDaN3R+97Vxl3/tJVWsj0aoeZqbRM4r+K8aLIlOCjTLKeNcaz1ORcafb3X4ymX/qqkDvMiYlMS8yx5o6Za+Ynkhk7Zv/88SdDGHWtZMpouWPClNoznmXL9S5mpd44zeisCsGKcgQY/cP3J3gnHevV0wWnTcQs1e7SSmFs6nYGLOzmpN4MU45d6TLLrtjdRGqmDetuY8IpVV5k0iM11939Ej5WST+I4sgU0oZcRykok+6yXu8uO8RhWsEtzxHKumh4Pos0HjD9U/81d9WJ1Km0/Q92zLVybbA4UlSEieQYxNNqbU4EErvAgJW/l9J55k14dIUUNV+mE5Cg0kRlAWd4zTMn44iKk/NoOIuIbER13io9jubzeDPEM2NvXcGFfBF8d200dqf8BJw34ng+6Pt+k7TvTGmF/AbYA4gOuyusSUvhoVlgH7DjJjN0hd91IPwYKySsWpnwNE1SSSKBRsJUixwMdBVGaU8McEQMi/vKmYxjJiTD2mQ9J7kVk7jWdRw0Z5zyMqkHoNp9IWRBKpzyDJsass+RRE1cqMnnCJThTYHI18bmeO4J7pBMYwICqanceRKRcSR1mUOmnSyk4CZBdNFl+m6pCLcpSaAdpbDVIyWyCOi2qWINO7eWUwoQl7tN4tiM+WUhPwnxAtkFYXCFQb0C8h93d+nPamZEEEZ7qT2NNV5EY8mNowmz9QRmdCOFp8pZMimv6vBLC9xUejJE8rho6G0JMqjiHDmjFMLte5XLNVI+ZCkRsdIpGBfWONe0iu/sD8EtPM8kfN21g7mhU01vaxu+MaPBE3y8492QRKf4511iUBKvPLEQtSe/PfiHtb3/uph83NSONIaIP+/urVfvuBELL7EF7ZvSUQdqAQAOrf3p4bWYrE0dwlj1JSzBGidFaZWvQlsZwTJwWIfnF6Qqz8fUbaIGMu0KLWhiqFGNZVAG9xM8wMGmyXQvqc960nSwhKhKiJX+oo05aadtDyttRpbqfeGGSeKBkRdqQJ6R5nCuAc8jQtECPCF91hJ8FWDul5R8IUEKtKatt6i9JcusUASISpASvLlFnUsHxXYYbc8YxWp4iJsfb1oR/3J2SjyPtuR/WozFwfvWinglDRVO6WsT0jdCozZ7+G7/+IDtfzxiPZRkB6uI7ZqKvcHuYHeNoOWqj+EiFBYfGlHmYCWorHEOLoJzNBa4WIbR1Tou64dTQxu972dmHJBumZiofJzQvEERbGTExe3YoqOlByYzoCn64U34hzGe+VN571dQECFoez7nuoPyWPrS6tpvTe0yHTkyciOILi9at2nNo3P+3eBrymZLI/3/hvuYG24jXI+aJbgEoD3OG9HMGgM5B8NTEutesIjmwtAUgF4hGv50rQTGMEG9ae1sNsJ95Tebzef0uu68ZDAp2ifALDvzg3V8zlVi4/ZuZbV+uQnXL+rFdJd4MXDPx7YC7YIerKp7OPpA3F56X4LR7d8XW9Bu/9B5UWK/4xvjscDPHuD8Saj/Ex8bWxjd8G22wmQ9q4bRGVu78s6715m3r6nF8tWO/lU/Dieg/VzQVSc2HCjMOKWLBVyohRouGkiEi92/v9IJ1A==
+sidebar_class_name: "get api-method"
+info_path: dev-api/easydmarc-api-dev
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Returns the oldest last-synced timestamp across the org root domains."}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/dev/v1/sender/domains/sync/last-synced"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+MIN(`last_synced`) over every applicable (root domain × sync_type) schedule row of the org — verified roots count all sync_types, unverified roots count only the public-DNS ones (verification, dns_records). `lastSynced` is `null` when no root domain has completed an applicable sync yet.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"X-EasySender-OrganisationId","in":"header","description":"Scopes the request to the specified organisation.","required":false,"schema":{"type":"string"}},{"name":"X-EasySender-WorkspaceId","in":"header","description":"Scopes the request to the specified workspace within the organisation.","required":false,"schema":{"type":"string"}},{"name":"x-request-source","in":"header","description":"Caller-product scope. Required on Resource Registry domain add/delete and on read endpoints that source-isolate per product (search, count, composite/search). Accepted values: \"easysender\" or \"platform\" (case-insensitive).","required":false,"schema":{"type":"string","enum":["easysender","platform"]}},{"name":"workspaceIds","required":false,"in":"query","description":"Scopes the request to workspaces within the organisation.","schema":{"type":"array","items":{"type":"string"}}},{"name":"workspaceId","required":false,"in":"query","description":"Scopes the request to workspace within the organisation.","schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"","content":{"application/json":{"schema":{"type":"object","properties":{"lastSynced":{"type":"string","nullable":true,"format":"date-time","description":"Oldest `last_synced` across every (root domain × sync_type) schedule row of the org — the staleness of the most-stale sync job. `null` when no root domain has completed a sync yet."}},"required":["lastSynced"],"title":"ResourceRegistryDomainsLastSyncedResponse"}}}},"401":{"description":"Request authentication is required."},"403":{"description":"Request is not authorized."}}}
+>
+  
+</StatusCodes>
+
+
+      

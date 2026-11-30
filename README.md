@@ -32,37 +32,18 @@
 - **Users** — Create and manage user accounts, update personal info, and control access.
 - **Webhooks** — Create, update, delete, and monitor webhook deliveries for real-time event notifications.
 
-## Preview site (stage and dev)
-
-This fork is the internal preview of the docs, published to [developers.easydmarc.am](https://developers.easydmarc.am)
-from GitHub Pages. It is rebuilt on every push to `main`, on a manual run, and every six hours, from the live
-bundles the stage API gateway (`testapi.easydmarc.am`) generates from its own routes:
-
-| Section     | Spec                                                                    | Paths                                        |
-|-------------|-------------------------------------------------------------------------|----------------------------------------------|
-| API (stage) | `https://testapi.easydmarc.am/openapi/easydmarc-public-api.json`        | `/v1/...` → stage namespace                  |
-| API (dev)   | `https://testapi.easydmarc.am/openapi/easydmarc-public-api-dev.json`    | `/dev/v1/...` → dev namespace (routes labelled `env=dev`) |
-
-Both sections are served by the same gateway host, so "Try it" calls run against stage or dev, never production.
-A dev route appears here only once it exists on the gateway with the `env=dev` and `type=public-api` labels.
-
-The spec URLs are repository variables (`EASYDMARC_PUBLIC_API_SPEC_URL`, `EASYDMARC_DEV_API_SPEC_URL`) read by
-`.github/workflows/deploy.yml`. The workflow downloads both, runs `docusaurus clean-api-docs all` (the plugin never
-overwrites an existing `sidebar.ts`, so without this step new endpoints never reach the sidebar) and regenerates.
-
 ## OpenAPI Specification
 
-The specs are checked in at [`specs/easydmarc-openapi.json`](specs/easydmarc-openapi.json) (stage) and
-[`specs/easydmarc-openapi-dev.json`](specs/easydmarc-openapi-dev.json) (dev).
+The OpenAPI specs are in [`specs/`](specs/): [Platform API](specs/easydmarc-platform-api.json), [Previous Platform API](specs/easydmarc-previous-platform-api.json) and [Partner API](specs/easydmarc-partner-api.json).
 
 ## Quick Start
 
 ```bash
-curl -X GET "https://api.easydmarc.com/v1.0/dns/dmarc?domain=example.com" \
-  -H "Authorization: Bearer YOUR_API_KEY"
+curl -X GET "https://api2.easydmarc.com/v1/dns-lookup/dmarc?domain=example.com" \
+  -H "Authorization: Bearer YOUR_ACCESS_TOKEN"
 ```
 
-All requests use the base URL `https://api.easydmarc.com` over HTTPS with `Authorization: Bearer <token>` header. Responses are JSON.
+All requests use the base URL `https://api2.easydmarc.com` over HTTPS with `Authorization: Bearer <token>` header. Responses are JSON.
 
 ---
 
@@ -80,24 +61,33 @@ This documentation site is built with [Docusaurus](https://docusaurus.io/) and [
 npm install
 ```
 
-Create a `.env` file with the OpenAPI spec source URL:
+Optionally, create a `.env` file to download the specs from another host:
 
 ```
-EASYDMARC_PUBLIC_API_SPEC_URL=<url-to-openapi-spec>
+EASYDMARC_OPENAPI_BASE_URL=https://api2.easydmarc.com/openapi   # optional; e.g. https://testapi.easydmarc.am/openapi for stage
 ```
 
 ### Generate API Docs
 
-Download the OpenAPI spec and generate documentation pages:
+Download the three OpenAPI specs (one per API reference) and generate their documentation pages:
 
 ```bash
 npm run gen
 ```
 
 This will:
-1. Download the spec to `specs/easydmarc-openapi.json`
+1. Download the gateway's bundles `easydmarc-platform-api`, `easydmarc-previous-platform-api` and `easydmarc-partner-api`
+   from `https://api2.easydmarc.com/openapi/` (override with `EASYDMARC_OPENAPI_BASE_URL`) to `specs/`
 2. Clean previously generated API docs
-3. Generate fresh documentation in `docs/public-api/`
+3. Generate fresh documentation in `docs/platform-api/`, `docs/previous-platform-api/` and `docs/partner-api/`
+
+| Reference | For | Spec |
+| --- | --- | --- |
+| Platform API | organizations on the new platform (workspaces) | `specs/easydmarc-platform-api.json` |
+| Previous Platform API | organizations on the previous platform (domain groups) | `specs/easydmarc-previous-platform-api.json` |
+| Partner API | partners: organizations, users, billing | `specs/easydmarc-partner-api.json` |
+
+Old `/public-api/...` page URLs redirect to their new place (`plugin-client-redirects` in `docusaurus.config.ts`).
 
 ### Local Development
 
@@ -116,11 +106,13 @@ npm run serve
 
 ```
 ├── docs/
-│   └── public-api/        # Generated API documentation
+│   ├── platform-api/          # Generated: Platform API reference
+│   ├── previous-platform-api/ # Generated: Previous Platform API reference
+│   └── partner-api/           # Generated: Partner API reference
 ├── scripts/
-│   └── download-spec.mjs  # Downloads OpenAPI spec from remote source
+│   └── download-spec.mjs  # Downloads the three OpenAPI specs from the gateway
 ├── specs/
-│   └── easydmarc-openapi.json  # OpenAPI specification
+│   └── easydmarc-*-api.json   # One OpenAPI spec per reference
 ├── src/
 │   └── css/               # Custom styles
 ├── static/                # Static assets (images, favicon)

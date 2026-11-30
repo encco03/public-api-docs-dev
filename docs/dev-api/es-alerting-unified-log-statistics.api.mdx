@@ -1,0 +1,72 @@
+---
+id: es-alerting-unified-log-statistics
+title: "Alert log statistics."
+description: "Returns alert log counts grouped by source."
+sidebar_label: "Alert log statistics."
+hide_title: true
+hide_table_of_contents: true
+api: eJzlV01v4zYQ/SuEekkAW0rannxzs91ii7YbJCm2QDYIaGpscyORKkk58Rr+731DSf6IHXeDuKfmYknkzDy+mXnDLJKcvHK6CtqaZJBcUaid8UIW5IIo7EQoW5vgxcTZuqJcjObC29opSpNeYityki0/5LAlfx/NtJnc10aPNeX38HDvA/b4oJWHSSWdLCmQ88ngdpEYvMD0qe/o75p86DfOsZE/aEdwPJaFp16iGd+UZE4Oy9uwL2SByP3K2bxWQXgFZKm4al0Ia/DceMbDBGDcXOS2lNoImedZTgUgCWniVocYgkxeWc0nD1MZ2jP3tbeFxE6cW3TBTjxJp6a9hin+KSvrdaCsWThNxVApqgKAzGSBUw7E54Skn3sEIfc5EdbhSwXPY+tKvJ8o6RHMYAMc6RmdMtteTamUyWCRhHnFrOEY4BorZOoSdG44ZaZbf8ndctlbMf1X/2dsuo6b+h/dRBrtuxQe5viaSWU6SLTJEsHGV1+RiunGQdYO031JfOkML0L8ZN2Dr6Sio+B77LyJRx2myD4vHwX04xqnf7F6gcrNvxH4yqE/hHUHmnROcgjUX+n3Qd6P+biQX4V4heyOMfjKouwj8u/PzvhnOzI8KGsCmcBrsqoKraLv7IvnDYtvp8SOvpAK3CmOhSzoJmyrQHva7BkHjZ7ElhYnlE7STlKY3tNkyUjrBmfrCW062lO5f8TPwo7XsusFWhf8ad9KDxfbRopuk5VQNkFAXtCh4ChDdvKbnTQAr6G+nHa2//HsfJfRqzaBska6TGjpFIjchUuTaPvDy7bYbGzjwjr9NZrAxpOqnQ7zKPUjqCEOP7i940wHOeEJ0IBlevENc2FqeZJAP2NeZJjiDfI8y2bnWaNsWTdjmoc+k5VtjRhPbtbNl9oVrBghVH6QZQFYZaVT1sm8hDinskwYTQf0mmunKYOfItxhzRBWCWRHO+n7hQyPQRJzEC4ktN6jNewDGVF7AN1gtqt/9tXy0Wsf3kOqkalB8uunG+Z7dCD+63ysmuLfLHpbYTiB2oxtDN+WFgvzu9+HVxdiePlBnCAxp7BithsqztOz9GyHoLXVZT1Cv0bjd1bVJViJ1dZ2tVSxW1p5WplhdTuP6/xh2PJBn7gMItIDGzNdTjLel1axnUdSPfC1xuQXtrCgKfnuffzDmizCDT2FLRRMCFdmKc0GyuHqprQuwvQ5BYu1aL3yitVmJABMhokOTV62bCza/rhFqBln4TzWfjv9uy7pHmOf8IZ1p6Dup9xo8LBYjHDj+NMVyyV/bkSf+yeHco+KjaHw4rHeMsX2HvKB5rtzNaotjwEeY0cD93ZsW9Du+MVpxhblrtddWV7H6P/iUnuA3j3/FBw1/YevrgeAHb5D/4cY31qwB27WW6ib3U2CN9Z2blvLzaF9+fGaR4jcnljP5k1sge5eZuYbziFBcccND07IUIc5DlJEwgXmH39IH90=
+sidebar_class_name: "post api-method"
+info_path: dev-api/easydmarc-api-dev
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Alert log statistics."}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/dev/v1/sender/alerting/alert-logs/statistics"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns alert log counts grouped by source.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"x-request-source","required":false,"in":"header","description":"Caller-product scope. Required on Resource Registry domain add/delete and on read endpoints that source-isolate per product (search, count, composite/search). Accepted values: \"easysender\" or \"platform\" (case-insensitive).","schema":{"type":"string","enum":["easysender","platform"]}},{"name":"X-EasySender-OrganisationId","in":"header","description":"Scopes the request to the specified organisation.","required":false,"schema":{"type":"string"}},{"name":"X-EasySender-WorkspaceId","in":"header","description":"Scopes the request to the specified workspace within the organisation.","required":false,"schema":{"type":"string"}},{"name":"workspaceIds","required":false,"in":"query","description":"Scopes the request to workspaces within the organisation.","schema":{"type":"array","items":{"type":"string"}}},{"name":"workspaceId","required":false,"in":"query","description":"Scopes the request to workspace within the organisation.","schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"","content":{"application/json":{"schema":{"type":"array","items":{"type":"object","properties":{"source":{"type":"string","description":"Source value (e.g. domain name)"},"count":{"type":"number","description":"Number of alert logs for this source"}},"required":["source","count"],"title":"AlertLogSourceStat"}}}}},"401":{"description":"Request authentication is required."},"403":{"description":"Request is not authorized."}}}
+>
+  
+</StatusCodes>
+
+
+      

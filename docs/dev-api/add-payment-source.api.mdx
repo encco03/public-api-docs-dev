@@ -1,0 +1,72 @@
+---
+id: add-payment-source
+title: "Add a payment source"
+description: "Adds a new payment method (credit card or PayPal) for an organization."
+sidebar_label: "Add a payment source"
+hide_title: true
+hide_table_of_contents: true
+api: eJytVU1v2zAM/SuCdmmBJE67nXLr14YOGBa0HXYYeqAtNlErS54kZ/UM//eRstPGTdFhwHpIbUt8fHrko1qpMBReV1E7KxfyRKkgQFj8JSpoSrRRlBjXTomDwqPSURTglXBeLKFZgjkUd/QMlr6swOrfwDgzOZGuQp9eLhXBglLLHu7a1b5A2lCBB4JGH+TiRystvdDGXRiKnEiPP2tNmeUi+honUjPLnzX6hhbH3C8eCc2CGXERl+e0MRRrLEEuWhmbivOE6LVdya677VNgiKdONbzjZcbC2UjEeQmqyugi4Wb3gZO2+9Auv8ci8gk9ixA10gnbbiKjjoY3jJQ48wgRr3oKxKfrmFConA0pTh7Pj/jf+KgDhAgJQ5C8qESoiwJDuKuNaSTBfJjP9yMv7QaMVmI4tJiKUodAWojoHpDrKHR/3oTwSu5vFmrqCK9/U86p2AJS4BaJ1wlhUKoH7uHe78N9dD7XxN8S1tfdwimHQVgXRY7GJX6CYKktfbToJQsVsKi9jk3qIMdpj+nxtpu0MkfwtIvfqMQRVtxm8lQbwwynYqvgl9TdQdKmvtGJUuVCqh/ENb1lCjfZ5igbEodsMMa0Fz9we6HfbBu59oaC1jFWYZFlkTSGSs8QQqNK8MUMSsmMttSvuX36Sp8myic1Z33qJgba6/RPaNldKBqiICCVfahf/aIC2+ZnrEGTyfBAypdAfS0/f7/h8uRv5P83jCdf/C1iMkrDJWVbXT0b8uIRyopdwwbS9s4laoORLkjU8y8nV2fiZHkpDqhOh4TIlehlOprNZ/P9MfEUtaxzsnMKPndFzUVNrSd700ORTD9MpqcwWh3X+Lm2hStZhMepcavE9I2NmS5XGe+bVTSISB0oHlbe1VadOeNIQvnuY/qjNTDxBh/jiAWLxY1agt1hSfObxnc1Gg8vFWifR9r/m/dDHSPRzCoDOhk+Hb8djPSDWGy4Pkf99E9mSo9jO5E51mxACmjbHAJ+86br+HM/9tlkSgfIDc/oOzAB3zjgwdUwzg/FG/fDq+wfsHntRqJxV/PmZOMNeM1M+rEj1wgqTZ12iD7riUxvOMFz7N5F0u3On+XXa7ZGPlxIpVMc4+EX34f0S7n5guXoNDjSt1YasKsaVry3x+QWgbGdX5gxMR2WwDY7DEn6tOOGpwrJv5VjGOa3BP4H14bWMQ==
+sidebar_class_name: "post api-method"
+info_path: dev-api/easydmarc-api-dev
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Add a payment source"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/dev/v1/partners/payment-sources"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Adds a new payment method (credit card or PayPal) for an organization.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"organizationId","required":true,"in":"query","description":"External organization ID","schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"required":true,"content":{"application/json":{"schema":{"type":"object","properties":{},"title":"PaymentSourceCreateRequest"}}}}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"201":{"description":"Payment source added successfully"},"400":{"description":"Invalid request - missing token or intent"},"401":{"description":"Unauthorized - Invalid or missing authentication token"},"403":{"description":"Forbidden - Organization does not belong to the partner"}}}
+>
+  
+</StatusCodes>
+
+
+      

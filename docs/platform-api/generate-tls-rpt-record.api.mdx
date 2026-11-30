@@ -1,0 +1,72 @@
+---
+id: generate-tls-rpt-record
+title: "Generate TLS-RPT record"
+description: "Generate a TLS-RPT TXT record for a domain and RUA list"
+sidebar_label: "Generate TLS-RPT record"
+hide_title: true
+hide_table_of_contents: true
+api: eJytV2tv2zYU/SuE9mUDbMsJti8JCsxN0sJb0waOsw0wioCWaJuNSGok5ccM//edS0m2ZCcpgi0IEpnifZ977vU2SoVLrMy9NDq6iD4KLSz3gnE2/nTfHd2N2fivMbMiMTZlM2PxIjWKS824TtnoYcAy6XzUiUxOgtAyTKFnXukZZ26U+1EQx6WcW66EF9ZFF5OvnciKvwvh/HuTbqKLbfgorYACbwvRiRKjvdCeXvE8z2QSDMTfHPm6jVyyEIrTk9/kAlbN9JtIyJnckjteCkdvFV8P5uLWNW7qQk2FxU2x5irPcPRLv9/vHGVjvBAMwlIVivG5YGbGPI4SDsMMKVAyQ/QITqeOTfpfuzPhkwVLteuwSfcMn61R5fVoB+UhcQ0vnLdSz5te1E+9xCgSsQUfpKkVzpWh7C9OEJXMvLmwIjfWu1+bgshsZYFbyzcwIL1Q7tTybrfrNLI+qV08Mkz6pA/+lQWtYTIq60d6giKXG115et7v0792QqP/raalo5+BprflMyDxJTFdZBmfklyJv4OaR6d83nv0mes9q3EcNL1FI9rqIP4Hz4o3yi/foUHRn8uzS4ZivXsZDpdkR1hrbBMBLyHjhXw/ic1z/rXL+7vY1D2igBy0TKsWt8P7++Hnj4/Xn+8fRzdXX0bX5Fl987vahwCOzU0G3KVsUSiuu1bwlNKzNwd93M6fjaetbGDnhQIOHSsc1HmDft6rP4qAp6kkMZ7dtXJy3Eso1wvAatv+JOY82TCxTkQ4YknGnWMkzH5coRUZeFL6DVtJv2CooDK664RdykS4n2rUKLif8lLl9yyOWvcZfhdmRUHP5DoEW8IGiUDVkU8VHRMD1f9QqyrLJ7xwW5fheV4Jfddqwlb/tLthj9lX2Kfkm4p+fn6Ocd5zTKmapXDn/Pz0zoNG1Am5TlC60bC2CQkAtRdUCESwjaaCW4wMzK0decQJZZMIWGafjHkqcvITs21haP7lJgzFnPsFPsXLsxhDoZuFizFYpGtzH9dDMiJLdllOxW1U2AwyC+9zdxHHPJfnPcHdJlXcJoF1TvAkl8jB14O/90SiJUbfB68HBfmxRwnpPtGyH/0bU2DMJ5QQQORJaLQIQMU4lKBjwNjkcDABsSotnerhg7GKg92j3/4M/DZ9xf7bdOynw/ckOi0zkDfk+XmTE8qDTjTLzCqkSSoaRbIcS3hprPwn9MpDqxgFTxq1SMUyBgNlysX7wxhQ8iYxWQym0DLtYt5pEFBMWkPMOA8my/fkTfkQGHcmA87rJ/QA8TrNsfAfscxmmdTisawPSbcPQiccp4nOaMCODuvWTc3KzfWo2oGqNaU1O49Xkdf3D9iTemZCyqvWvUGGrm8Hoyt2B4rFJqnY4G4IvYT7EoFnvX6vf8rUd0PQ00xYoRMRVlBj51xX9XFEZsRgWqzYwUZe2eix6xCNY0hELQiaw/K2MvbJ5RxZu2yutDOEVVjRLePC8pZlaAP+RCvxXmSY9qpVhicBMyXxH4LE23YbtzsY+VmDDeYhQ69cjKWax3SvlwdWn/LkaW5NodMrkxm0RPTDh/BDjJz5sVj7lhdUeKIizMqGl/tOr1d8W+/nrcxvD7vaf/heULWch2sxqgJg7arcbCt6nETLM7K9J0iSKikST3uSBL8tiFVxf7udcifQmrsdHQPUdlN+oVhicJb70oRAuMB+EDi7WmCiqzKibjVvluXedbqJ7jq1xCChKf3q3Sbx3325JwaaVt9olElJxvIVdRD+hh3YhAwHFghn2yjjel6ELSgqdVLleJs1jzgvRFUvc3rT8BDpCTfGRN5IUacKJZA53IXyfwE3H9Or
+sidebar_class_name: "post api-method"
+info_path: platform-api/easydmarc-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Generate TLS-RPT record"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v1/dns-lookup/tls-rpt/generate"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Generate a TLS-RPT TXT record for a domain and RUA list
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"required":true,"content":{"application/json":{"schema":{"type":"object","properties":{"maxAgeMs":{"type":"number","example":5000,"description":"The maximum age of the cache in milliseconds [0]-fetch dns, [-1]-from cache"},"domain":{"type":"string","example":"example.com"},"ruaAddresses":{"example":["mailto:reports@example.com"],"type":"array","items":{"type":"string"}}},"required":["domain","ruaAddresses"],"title":"TlsRptGenerateRequest"}}}}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"","content":{"application/json":{"schema":{"type":"object","properties":{"domainName":{"type":"string","example":"example.com"},"recordName":{"type":"string","nullable":true,"example":"_smtp._tls.example.com"},"recordType":{"type":"string","nullable":true,"example":"TXT"},"recordValue":{"type":"string","nullable":true,"example":"v=TLSRPTv1; rua=mailto:reports@example.com;"},"errors":{"type":"array","items":{"type":"object","properties":{"key":{"type":"string","description":"Key of the message","example":"MISSING_DNS_RECORD"},"message":{"type":"string","description":"Interpolated human-readable message"},"args":{"type":"object","description":"Arguments used to interpolate the message","additionalProperties":{"type":"string"}},"name":{"type":"string","description":"Legacy exception class name (wire parity with common-services)"},"recommendation":{"type":"string","description":"Recommendation on how to fix the reported problem"}},"required":["key","message","args"],"title":"TlsRptMessage"}}},"required":["domainName","recordName","recordType","recordValue","errors"],"title":"TlsRptGenerateResponse"}}}},"400":{"description":"Bad Request"},"422":{"description":"Unprocessable Entity"}}}
+>
+  
+</StatusCodes>
+
+
+      

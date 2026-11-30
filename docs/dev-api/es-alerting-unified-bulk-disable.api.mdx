@@ -1,0 +1,72 @@
+---
+id: es-alerting-unified-bulk-disable
+title: "Bulk disable alerts."
+description: "Disables multiple alerts by their IDs."
+sidebar_label: "Bulk disable alerts."
+hide_title: true
+hide_table_of_contents: true
+api: eJzlV1tv4jgY/SuW96WVgMDuPvFG25lRV1pN1XbVlRhUOYkLHhI7aztQFvHf53xOwmWgTNnhbfvQxPF3OT7fzSx5Kl1iVeGV0bzPb5QTcSYdy8vMqyKTTGTSesfiBfMTqSy7vXEd3uKmkFaQ0m0KNemeg5zS4+dSqxcl0+e4zKbPaWUPCoWwIpdeWsf7wyXXWEDx7/YH4RYPUqfStj/bsdBQqM22uCJIEymwidUu0ocEEByBYlb+U0rnmTdh6QqZBAjMbBkk0CSorATiF5E52eIumchc8P6S+0VBeJy3OANfrVqHIT4ZO3WFSORZ8M0ba2yu/ETpsH0W0K/t2mnbmdIm8gdgr0WG8LULa9Iy8cwR9g67rz0zo/FeGcLLWMHhgqUmF4As0jRKZYbIMqGDqIUPBroKo7QnBgQsBuW2ciYTkETysMbZhZPCJpMWS0ypPT3ywjjlZVRtXHbYIElk4QFkJjIcqs++cImYuBCTLxyU4UsByy/G5lhfJMLBmYYADKmZvDyJyBaXusyRplteKINrB3y0zfR8kxHukJNAO0JhF+9MkbVBdywr9rALawW5AHG5O5QchzGfF/JJiNfIRhUGGLsy6YIkNpC8LYEoMdpL7WlLFEWmkmA1+uoI1HLftIm/ysRTzCw1Kq9koESl4ZErfVux1GudQN8WqmEwBdxe+YzEBtT9rtDxkAX31Vk+IdHnsLmqdV1hkJDB9q/dLj12qX2crJvtRMwki6XUrO6faYfDxu/d3r5a7Y2JEqRrX1PDlGMN3Fr3t7d1IaxNZcJY9W9QgY6TSWmVX4SGHaMYUQb94Yji5cWY+nh1biII39DdJ4amAco3cC/8BCt0h1k060VVHUXNnKheXERjor0ZE07aWTMjSptRy/K+cP0o8kAqCtWhmkxzdIaOyDlhaWA+UBZUBF8FsIOSAKxDSYb2EvqT1DTIJFugQzGBRuOQ3mYK7ksHmFu8NjlMtmo2WvXLR7QFgfTkfzw9EtvxEf+n2Vin9480WjtuKHxUHfebuvrwKvKCkrWug2GT26MVlfyLCVDrfKaRd/Pn4P6aDe5u2QVCeAkPFJmKtl6n2+nukbnRuitjVGlQvjFJmYPBkJe8qmWRhFqu29FaDbu7Md/EGlOBSHltZ2YckB4RjFQ+jkiuU4RuHotkOraYLum1yQwo5b98DH/YE5l/lK9+BwWRRzmcC72Fkqq7qce6UDvfM7DcdKr3X6XquHnAiDBj0H1XNQ/LuoaG8DIj/nuhQup51FRS80rjZ6eaUBsTKkXoL5cxRuJfNlut6HPV3KnGmgazbv5vnudnptXBI07lYn9+hgmPz5zG1dnA/Ty2HWgjWlgVSKaG2GruVedg9PgV9gja43fpsxL7H66x7wX+9AbnJ6H+X9xnjzB64Pq/w2QldV3x1X4kQxuJvRvWanu4331+oGET1ze13KSkY8WcbpL4Dw/065C0wygO35Y8E3pcijHJVjapyYrdAfndeAvV1FzP9GILIbpZkHikOY2O1hw7zG3AhfFvSa8s+g==
+sidebar_class_name: "post api-method"
+info_path: dev-api/easydmarc-api-dev
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Bulk disable alerts."}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/dev/v1/sender/alerting/alerts/bulk-disable"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Disables multiple alerts by their IDs.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"X-EasySender-OrganisationId","in":"header","description":"Scopes the request to the specified organisation.","required":false,"schema":{"type":"string"}},{"name":"X-EasySender-WorkspaceId","in":"header","description":"Scopes the request to the specified workspace within the organisation.","required":false,"schema":{"type":"string"}},{"name":"x-request-source","in":"header","description":"Caller-product scope. Required on Resource Registry domain add/delete and on read endpoints that source-isolate per product (search, count, composite/search). Accepted values: \"easysender\" or \"platform\" (case-insensitive).","required":false,"schema":{"type":"string","enum":["easysender","platform"]}},{"name":"workspaceIds","required":false,"in":"query","description":"Scopes the request to workspaces within the organisation.","schema":{"type":"array","items":{"type":"string"}}},{"name":"workspaceId","required":false,"in":"query","description":"Scopes the request to workspace within the organisation.","schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"required":true,"content":{"application/json":{"schema":{"type":"object","properties":{"ids":{"minItems":1,"type":"array","items":{"type":"string"}}},"required":["ids"],"title":"AlertBulkIdsRequestGateway"}}}}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"The alerts have been disabled."},"401":{"description":"Request authentication is required."},"403":{"description":"Request is not authorized."}}}
+>
+  
+</StatusCodes>
+
+
+      

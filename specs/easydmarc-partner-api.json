@@ -1,0 +1,3073 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "EasyDMARC Partner API",
+    "version": "1.0.0",
+    "description": "API reference for partners: provision organizations and users, and manage their billing, on either platform.",
+    "contact": {
+      "name": "EasyDMARC",
+      "url": "https://easydmarc.com"
+    },
+    "x-logo": {
+      "url": "https://easydmarc.com/img/logo.png",
+      "backgroundColor": "#FFFFFF",
+      "altText": "EasyDMARC"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://api2.easydmarc.com",
+      "description": "Live"
+    }
+  ],
+  "tags": [
+    {
+      "name": "Organizations",
+      "x-displayName": "Organizations"
+    },
+    {
+      "name": "Billing - Subscriptions & Pricing",
+      "x-displayName": "Billing - Subscriptions & Pricing"
+    },
+    {
+      "name": "Billing - Billing Information",
+      "x-displayName": "Billing - Billing Information"
+    },
+    {
+      "name": "Billing - Invoices",
+      "x-displayName": "Billing - Invoices"
+    },
+    {
+      "name": "Billing - Payment Methods",
+      "x-displayName": "Billing - Payment Methods"
+    },
+    {
+      "name": "Organizations - Users",
+      "x-displayName": "Organizations - Users"
+    },
+    {
+      "name": "Partner - Profile",
+      "x-displayName": "Partner - Profile"
+    },
+    {
+      "name": "Users",
+      "x-displayName": "Users"
+    }
+  ],
+  "paths": {
+    "/v1/organizations": {
+      "post": {
+        "description": "Creates a new organization within the partner tenant with the specified name.",
+        "operationId": "createOrganization",
+        "parameters": [],
+        "requestBody": {
+          "required": true,
+          "description": "Organization object that needs to be added",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateOrganization"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Organization created successfully",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ShortOrganization"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid request parameters - Required parameter is missing or invalid"
+          },
+          "401": {
+            "description": "Unauthorized - Invalid or missing authentication token"
+          },
+          "403": {
+            "description": "Forbidden - Insufficient permissions to create organizations"
+          },
+          "429": {
+            "description": "Too Many Requests - Rate limit exceeded"
+          },
+          "500": {
+            "description": "Internal Server Error"
+          }
+        },
+        "security": [
+          {
+            "oauth2": []
+          },
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "Create a new organization",
+        "tags": [
+          "Organizations"
+        ]
+      },
+      "get": {
+        "description": "Retrieves a paginated list of organizations within the partner tenant. Use page and limit parameters to control pagination.",
+        "operationId": "getOrganizations",
+        "parameters": [
+          {
+            "name": "order",
+            "required": false,
+            "in": "query",
+            "schema": {
+              "$ref": "#/components/schemas/OrderEnum_2"
+            }
+          },
+          {
+            "name": "page",
+            "required": false,
+            "in": "query",
+            "description": "Page number for pagination",
+            "schema": {
+              "minimum": 1,
+              "default": 1,
+              "example": 1,
+              "type": "number"
+            }
+          },
+          {
+            "name": "limit",
+            "required": false,
+            "in": "query",
+            "description": "Number of items per page",
+            "schema": {
+              "minimum": 1,
+              "maximum": 100,
+              "default": 10,
+              "example": 20,
+              "type": "number"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "A list of organizations with pagination metadata",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "data": {
+                      "type": "array",
+                      "description": "Array of items for the current page",
+                      "items": {
+                        "$ref": "#/components/schemas/ShortOrganization"
+                      }
+                    },
+                    "meta": {
+                      "$ref": "#/components/schemas/PageMeta_2",
+                      "description": "Pagination metadata including total count, page count, and navigation flags"
+                    }
+                  },
+                  "required": [
+                    "data",
+                    "meta"
+                  ]
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid request parameters"
+          },
+          "401": {
+            "description": "Unauthorized - Invalid or missing authentication token"
+          },
+          "403": {
+            "description": "Forbidden - Insufficient permissions"
+          },
+          "429": {
+            "description": "Too Many Requests - Rate limit exceeded"
+          },
+          "500": {
+            "description": "Internal Server Error"
+          }
+        },
+        "security": [
+          {
+            "oauth2": []
+          },
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "List organizations",
+        "tags": [
+          "Organizations"
+        ]
+      }
+    },
+    "/v1/organizations/{organizationId}": {
+      "patch": {
+        "description": "Updates the organization with the specified fields. Only provided fields will be updated.",
+        "operationId": "patchOrganization",
+        "parameters": [
+          {
+            "name": "organizationId",
+            "required": true,
+            "in": "path",
+            "description": "Unique identifier of the organization",
+            "schema": {
+              "example": "org_68231dcfeb8e9f092a052b88",
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "description": "Organization object with fields to be partially updated",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UpdateOrganization"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Organization updated successfully",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ShortOrganization"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid request parameters"
+          },
+          "401": {
+            "description": "Unauthorized - Invalid or missing authentication token"
+          },
+          "403": {
+            "description": "Forbidden - Insufficient permissions to update this organization"
+          },
+          "404": {
+            "description": "Organization not found"
+          },
+          "429": {
+            "description": "Too Many Requests - Rate limit exceeded"
+          },
+          "500": {
+            "description": "Internal Server Error"
+          }
+        },
+        "security": [
+          {
+            "oauth2": []
+          },
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "Partially update existing organization",
+        "tags": [
+          "Organizations"
+        ]
+      },
+      "get": {
+        "description": "Retrieves the organization details by the specified ID.",
+        "operationId": "getOrganizationById",
+        "parameters": [
+          {
+            "name": "organizationId",
+            "required": true,
+            "in": "path",
+            "description": "Unique identifier of the organization",
+            "schema": {
+              "example": "org_68231dcfeb8e9f092a052b88",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Organization details retrieved successfully",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ShortOrganization"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized - Invalid or missing authentication token"
+          },
+          "403": {
+            "description": "Forbidden - Insufficient permissions to view this organization"
+          },
+          "404": {
+            "description": "Organization not found"
+          },
+          "429": {
+            "description": "Too Many Requests - Rate limit exceeded"
+          },
+          "500": {
+            "description": "Internal Server Error"
+          }
+        },
+        "security": [
+          {
+            "oauth2": []
+          },
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "Get organization details",
+        "tags": [
+          "Organizations"
+        ]
+      },
+      "delete": {
+        "description": "Deletes the organization by the specified ID. This action is irreversible.",
+        "operationId": "deleteOrganization",
+        "parameters": [
+          {
+            "name": "organizationId",
+            "required": true,
+            "in": "path",
+            "description": "Unique identifier of the organization to delete",
+            "schema": {
+              "example": "org_68231dcfeb8e9f092a052b88",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Organization deleted successfully"
+          },
+          "401": {
+            "description": "Unauthorized - Invalid or missing authentication token"
+          },
+          "403": {
+            "description": "Forbidden - Insufficient permissions to delete this organization"
+          },
+          "404": {
+            "description": "Organization not found"
+          },
+          "500": {
+            "description": "Internal Server Error"
+          }
+        },
+        "security": [
+          {
+            "oauth2": []
+          },
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "Delete an organization",
+        "tags": [
+          "Organizations"
+        ]
+      }
+    },
+    "/v1/partners/plans": {
+      "get": {
+        "description": "Returns all plans available to the partner, including pricing information, feature sets, and billing details. Use this endpoint to discover sellable plans and prices for subscription assignment.",
+        "operationId": "listPlans",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "List of plans with their prices and features",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/PlanV2"
+                  }
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized - Invalid or missing authentication token"
+          }
+        },
+        "security": [
+          {
+            "oauth2": []
+          },
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "List plans",
+        "tags": [
+          "Billing - Subscriptions & Pricing"
+        ]
+      }
+    },
+    "/v1/partners/me": {
+      "get": {
+        "description": "Returns the partner the credentials belong to, including its billing-management type. Use this to discover whether the partner manages customer plans itself (RESELLER) or may only provision Trial (0 cost) plans (STANDARD) — this endpoint is the source of truth for that flag.",
+        "operationId": "getCurrentPartner",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "The partner the credentials belong to",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PartnerProfileV2"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized - Invalid or missing authentication token"
+          }
+        },
+        "security": [
+          {
+            "oauth2": []
+          },
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "Get the current partner",
+        "tags": [
+          "Partner - Profile"
+        ]
+      }
+    },
+    "/v1/partners/subscriptions": {
+      "get": {
+        "description": "Retrieves all subscriptions for a given organization, including expired and cancelled subscriptions.",
+        "operationId": "listSubscriptions",
+        "parameters": [
+          {
+            "name": "organizationId",
+            "required": true,
+            "in": "query",
+            "description": "External organization ID",
+            "schema": {
+              "maxLength": 128,
+              "example": "org_88xy77",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "List of subscriptions",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/SubscriptionV2"
+                  }
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized - Invalid or missing authentication token"
+          },
+          "403": {
+            "description": "Forbidden - Organization does not belong to the partner"
+          },
+          "422": {
+            "description": "Unprocessable Entity - Invalid organization ID format"
+          }
+        },
+        "security": [
+          {
+            "oauth2": []
+          },
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "List subscriptions for an organization",
+        "tags": [
+          "Billing - Subscriptions & Pricing"
+        ]
+      }
+    },
+    "/v1/partners/subscriptions/bulk": {
+      "post": {
+        "description": "Retrieves subscriptions for multiple organizations in a single request, grouped by organization, including expired and cancelled subscriptions. Organizations that do not belong to the partner are omitted from the response.",
+        "operationId": "bulkListSubscriptions",
+        "parameters": [],
+        "requestBody": {
+          "required": true,
+          "description": "External organization IDs to retrieve subscriptions for",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GetPartnerSubscriptionsBulkRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Subscriptions grouped by organization",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/OrganizationSubscriptionsV2"
+                  }
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized - Invalid or missing authentication token"
+          },
+          "403": {
+            "description": "Forbidden - You don't have a partner account"
+          },
+          "422": {
+            "description": "Unprocessable Entity - Invalid request body"
+          }
+        },
+        "security": [
+          {
+            "oauth2": []
+          },
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "List subscriptions for multiple organizations",
+        "tags": [
+          "Billing - Subscriptions & Pricing"
+        ]
+      }
+    },
+    "/v1/partners/subscriptions/{subscriptionId}/cancel": {
+      "post": {
+        "description": "Cancels a subscription immediately. Cannot be applied to an already cancelled subscription.",
+        "operationId": "cancelSubscription",
+        "parameters": [
+          {
+            "name": "subscriptionId",
+            "required": true,
+            "in": "path",
+            "description": "Subscription ID",
+            "schema": {
+              "example": "sub_12ab34",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Subscription cancelled successfully",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SubscriptionV2"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized - You don't have a partner account"
+          },
+          "403": {
+            "description": "Forbidden - Organization or price does not belong to the partner"
+          },
+          "404": {
+            "description": "Subscription not found"
+          },
+          "422": {
+            "description": "Unprocessable Entity - Subscription already cancelled"
+          }
+        },
+        "security": [
+          {
+            "oauth2": []
+          },
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "Cancel a subscription",
+        "tags": [
+          "Billing - Subscriptions & Pricing"
+        ]
+      }
+    },
+    "/v1/partners/subscriptions/{subscriptionId}/renew": {
+      "post": {
+        "description": "Updates the expiration date of an active subscription based on the assigned price billing period. Cannot be applied to a cancelled subscription.",
+        "operationId": "renewSubscription",
+        "parameters": [
+          {
+            "name": "subscriptionId",
+            "required": true,
+            "in": "path",
+            "description": "Subscription ID",
+            "schema": {
+              "example": "sub_12ab34",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Subscription renewed successfully",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SubscriptionV2"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid request or renewal not allowed"
+          },
+          "401": {
+            "description": "Unauthorized - Invalid or missing authentication token"
+          },
+          "403": {
+            "description": "Forbidden - Organization does not belong to the partner"
+          },
+          "404": {
+            "description": "Subscription not found"
+          },
+          "422": {
+            "description": "Unprocessable Entity - Subscription is cancelled"
+          }
+        },
+        "security": [
+          {
+            "oauth2": []
+          },
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "Renew the subscription",
+        "tags": [
+          "Billing - Subscriptions & Pricing"
+        ]
+      }
+    },
+    "/v1/partners/subscriptions/{subscriptionId}/auto-renew": {
+      "patch": {
+        "description": "Toggles automatic renewal for a subscription. When enabled, a scheduled job extends the expiration date based on the assigned price billing period once the term ends. Cannot be applied to a cancelled subscription.",
+        "operationId": "updateSubscriptionAutoRenew",
+        "parameters": [
+          {
+            "name": "subscriptionId",
+            "required": true,
+            "in": "path",
+            "description": "Subscription ID",
+            "schema": {
+              "example": "sub_12ab34",
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "description": "Automatic renewal setting",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UpdateSubscriptionAutoRenewRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Automatic renewal setting updated successfully",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SubscriptionV2"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid request"
+          },
+          "401": {
+            "description": "Unauthorized - Invalid or missing authentication token"
+          },
+          "403": {
+            "description": "Forbidden - Organization does not belong to the partner"
+          },
+          "404": {
+            "description": "Subscription not found"
+          },
+          "422": {
+            "description": "Unprocessable Entity - Subscription is cancelled"
+          }
+        },
+        "security": [
+          {
+            "oauth2": []
+          },
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "Enable or disable automatic renewal",
+        "tags": [
+          "Billing - Subscriptions & Pricing"
+        ]
+      }
+    },
+    "/v1/partners/subscriptions/assign": {
+      "post": {
+        "description": "Assigns a subscription for an organization using a priceId the partner is allowed to sell. Payment is handled by the partner; this endpoint only registers the assignment.",
+        "operationId": "assignSubscription",
+        "parameters": [],
+        "requestBody": {
+          "required": true,
+          "description": "Subscription assignment data",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PartnerSubscriptionAssignRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Subscription assigned successfully",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SubscriptionV2"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Validation error - Price not allowed for partner or would be a downgrade"
+          },
+          "401": {
+            "description": "Unauthorized - Invalid or missing authentication token"
+          },
+          "403": {
+            "description": "Forbidden - Organization does not belong to the partner"
+          },
+          "404": {
+            "description": "Organization or price not found"
+          },
+          "409": {
+            "description": "Conflict - Organization already has an active incompatible subscription"
+          }
+        },
+        "security": [
+          {
+            "oauth2": []
+          },
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "Assign a subscription (partner-admin flow)",
+        "tags": [
+          "Billing - Subscriptions & Pricing"
+        ]
+      }
+    },
+    "/v1/partners/subscriptions/{subscriptionId}": {
+      "post": {
+        "description": "Creates a new subscription with a new Plan/Price. The current active subscription is cancelled and replaced with the new one.",
+        "operationId": "updateSubscriptionPrice",
+        "parameters": [
+          {
+            "name": "subscriptionId",
+            "required": true,
+            "in": "path",
+            "description": "Subscription ID",
+            "schema": {
+              "example": "sub_12ab34",
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "description": "New price information for the subscription upgrade/downgrade",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UpdatePartnerSubscriptionRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Subscription updated successfully",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SubscriptionV2"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized - You don't have a partner account"
+          },
+          "403": {
+            "description": "Forbidden - Organization or price does not belong to the partner"
+          },
+          "404": {
+            "description": "Subscription with given ID does not exist"
+          },
+          "422": {
+            "description": "Unprocessable Entity - Subscription already cancelled or price ID is required"
+          }
+        },
+        "security": [
+          {
+            "oauth2": []
+          },
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "Upgrade/downgrade plan",
+        "tags": [
+          "Billing - Subscriptions & Pricing"
+        ]
+      }
+    },
+    "/v1/partners/payment-sources": {
+      "get": {
+        "description": "Retrieves all payment methods (credit cards, PayPal) for a given organization.",
+        "operationId": "listPaymentSources",
+        "parameters": [
+          {
+            "name": "organizationId",
+            "required": true,
+            "in": "query",
+            "description": "External organization ID",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "List of payment sources"
+          },
+          "401": {
+            "description": "Unauthorized - Invalid or missing authentication token"
+          },
+          "403": {
+            "description": "Forbidden - Organization does not belong to the partner"
+          }
+        },
+        "security": [
+          {
+            "oauth2": []
+          },
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "List payment sources for an organization",
+        "tags": [
+          "Billing - Payment Methods"
+        ]
+      },
+      "post": {
+        "description": "Adds a new payment method (credit card or PayPal) for an organization.",
+        "operationId": "addPaymentSource",
+        "parameters": [
+          {
+            "name": "organizationId",
+            "required": true,
+            "in": "query",
+            "description": "External organization ID",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PaymentSourceCreateRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Payment source added successfully"
+          },
+          "400": {
+            "description": "Invalid request - missing token or intent"
+          },
+          "401": {
+            "description": "Unauthorized - Invalid or missing authentication token"
+          },
+          "403": {
+            "description": "Forbidden - Organization does not belong to the partner"
+          }
+        },
+        "security": [
+          {
+            "oauth2": []
+          },
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "Add a payment source",
+        "tags": [
+          "Billing - Payment Methods"
+        ]
+      }
+    },
+    "/v1/partners/payment-sources/{paymentMethodId}": {
+      "delete": {
+        "description": "Removes a payment method from an organization.",
+        "operationId": "removePaymentSource",
+        "parameters": [
+          {
+            "name": "paymentMethodId",
+            "required": true,
+            "in": "path",
+            "description": "Payment method ID",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "organizationId",
+            "required": true,
+            "in": "query",
+            "description": "External organization ID",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Payment source removed successfully"
+          },
+          "401": {
+            "description": "Unauthorized - Invalid or missing authentication token"
+          },
+          "403": {
+            "description": "Forbidden - Organization does not belong to the partner"
+          },
+          "404": {
+            "description": "Payment source not found"
+          }
+        },
+        "security": [
+          {
+            "oauth2": []
+          },
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "Remove a payment source",
+        "tags": [
+          "Billing - Payment Methods"
+        ]
+      }
+    },
+    "/v1/partners/invoices": {
+      "get": {
+        "description": "Retrieves all invoices for a given organization.",
+        "operationId": "listInvoices",
+        "parameters": [
+          {
+            "name": "organizationId",
+            "required": true,
+            "in": "query",
+            "description": "External organization ID",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "limit",
+            "required": false,
+            "in": "query",
+            "description": "Maximum number of invoices to return",
+            "schema": {
+              "type": "number"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "List of invoices"
+          },
+          "401": {
+            "description": "Unauthorized - Invalid or missing authentication token"
+          },
+          "403": {
+            "description": "Forbidden - Organization does not belong to the partner"
+          }
+        },
+        "security": [
+          {
+            "oauth2": []
+          },
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "List invoices for an organization",
+        "tags": [
+          "Billing - Invoices"
+        ]
+      }
+    },
+    "/v1/partners/invoices/{invoiceId}": {
+      "get": {
+        "description": "Retrieves a specific invoice by ID.",
+        "operationId": "getInvoice",
+        "parameters": [
+          {
+            "name": "invoiceId",
+            "required": true,
+            "in": "path",
+            "description": "Invoice ID",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "organizationId",
+            "required": true,
+            "in": "query",
+            "description": "External organization ID",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Invoice details"
+          },
+          "401": {
+            "description": "Unauthorized - Invalid or missing authentication token"
+          },
+          "403": {
+            "description": "Forbidden - Organization does not belong to the partner"
+          },
+          "404": {
+            "description": "Invoice not found"
+          }
+        },
+        "security": [
+          {
+            "oauth2": []
+          },
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "Get invoice details",
+        "tags": [
+          "Billing - Invoices"
+        ]
+      }
+    },
+    "/v1/partners/invoices/{invoiceId}/pdf": {
+      "get": {
+        "description": "Returns a URL to download the invoice as PDF.",
+        "operationId": "getInvoicePdfUrl",
+        "parameters": [
+          {
+            "name": "invoiceId",
+            "required": true,
+            "in": "path",
+            "description": "Invoice ID",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "organizationId",
+            "required": true,
+            "in": "query",
+            "description": "External organization ID",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Invoice PDF URL",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized - Invalid or missing authentication token"
+          },
+          "403": {
+            "description": "Forbidden - Organization does not belong to the partner"
+          },
+          "404": {
+            "description": "Invoice not found"
+          }
+        },
+        "security": [
+          {
+            "oauth2": []
+          },
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "Get invoice PDF URL",
+        "tags": [
+          "Billing - Invoices"
+        ]
+      }
+    },
+    "/v1/partners/billing/info": {
+      "get": {
+        "description": "Retrieves billing address and payment details for a given organization.",
+        "operationId": "get_getBillingInfo",
+        "parameters": [
+          {
+            "name": "organizationId",
+            "required": true,
+            "in": "query",
+            "description": "External organization ID",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Billing information",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BillingInfo"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized - Invalid or missing authentication token"
+          },
+          "403": {
+            "description": "Forbidden - Organization does not belong to the partner"
+          }
+        },
+        "security": [
+          {
+            "oauth2": []
+          },
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "Get billing information for an organization",
+        "tags": [
+          "Billing - Billing Information"
+        ]
+      },
+      "post": {
+        "description": "Creates or updates billing address and payment details for an organization.",
+        "operationId": "upsertBillingInfo",
+        "parameters": [
+          {
+            "name": "organizationId",
+            "required": true,
+            "in": "query",
+            "description": "External organization ID",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Billing information updated",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BillingInfo"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid request body"
+          },
+          "401": {
+            "description": "Unauthorized - Invalid or missing authentication token"
+          },
+          "403": {
+            "description": "Forbidden - Organization does not belong to the partner"
+          }
+        },
+        "security": [
+          {
+            "oauth2": []
+          },
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "Create or update billing information",
+        "tags": [
+          "Billing - Billing Information"
+        ]
+      }
+    },
+    "/v1/partners/organizations/{organizationId}/users": {
+      "get": {
+        "description": "Returns the users that belong to one of the partner's organizations (across organisation, workspace and partner memberships). Used to determine whether an organization has any users.",
+        "operationId": "listOrganizationUsers",
+        "parameters": [
+          {
+            "name": "organizationId",
+            "required": true,
+            "in": "path",
+            "description": "External organization ID",
+            "schema": {
+              "example": "org_88xy77",
+              "type": "string"
+            }
+          },
+          {
+            "name": "page",
+            "required": false,
+            "in": "query",
+            "schema": {
+              "minimum": 1,
+              "default": 1,
+              "type": "number"
+            }
+          },
+          {
+            "name": "limit",
+            "required": false,
+            "in": "query",
+            "schema": {
+              "minimum": 1,
+              "maximum": 50,
+              "default": 10,
+              "type": "number"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Paginated list of the organization users.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "allOf": [
+                    {
+                      "$ref": "#/components/schemas/Page_2"
+                    },
+                    {
+                      "properties": {
+                        "data": {
+                          "type": "array",
+                          "items": {
+                            "$ref": "#/components/schemas/PartnerOrganizationUser"
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized - Invalid or missing authentication token"
+          },
+          "403": {
+            "description": "Forbidden - Organization does not belong to the partner"
+          },
+          "422": {
+            "description": "Unprocessable Entity - Invalid organization ID format"
+          },
+          "503": {
+            "description": "Service Unavailable - the authorization server could not be reached, so the members of a migrated organization could not be determined (`details.code: 'authorization_server_unavailable'`). This is a temporary failure and NOT an empty result — retry the request."
+          }
+        },
+        "security": [
+          {
+            "oauth2": []
+          },
+          {
+            "bearer": []
+          }
+        ],
+        "summary": "List users of an organization",
+        "tags": [
+          "Organizations - Users"
+        ]
+      }
+    },
+    "/v1/users/invite": {
+      "post": {
+        "description": "Invites one or more users to join an organization by sending them invitation emails. The invited users will receive an email with a link to accept the invitation and set up their account.\n\n**Features:**\n- Bulk user invitation support\n- Role assignment during invitation\n- Custom redirect URL after invitation acceptance\n- Automatic email notification to invited users\n\n**Permissions Required:**\n- Must have admin role in the organization\n- Must have user management permissions",
+        "operationId": "invite",
+        "parameters": [],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PublicInviteUsersV1"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "User invitation(s) sent successfully. Invitation emails have been dispatched to all specified addresses."
+          },
+          "400": {
+            "description": "Bad request - Invalid input parameters, malformed email addresses, or missing required fields"
+          },
+          "401": {
+            "description": "Unauthorized - Missing or invalid authentication token"
+          },
+          "403": {
+            "description": "Forbidden - Authenticated but lacking permission to invite users to this organization"
+          }
+        },
+        "security": [
+          {
+            "oauth2": []
+          }
+        ],
+        "summary": "Invite user",
+        "tags": [
+          "Users"
+        ]
+      }
+    },
+    "/v1/users": {
+      "post": {
+        "description": "Creates one or more new users in the organization with specified roles and permissions. Unlike the invite endpoint, this creates users directly without requiring them to accept an invitation.\n\n**Key Differences from Invite:**\n- Creates users immediately without invitation flow\n- Users are active immediately\n- No email invitation is sent\n\n**Use Cases:**\n- Bulk user import from external systems\n- Automated user provisioning via integrations\n- Pre-creating accounts for known team members\n\n**Permissions Required:**\n- Must have admin role in the organization\n- Must have user creation permissions",
+        "operationId": "create",
+        "parameters": [],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateUsers"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "User(s) created successfully. Returns a mapping of email addresses to their newly created user IDs.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CreateUsersResponse"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Bad request - Invalid input parameters, malformed email addresses, or missing required fields"
+          },
+          "401": {
+            "description": "Unauthorized - Missing or invalid authentication token"
+          },
+          "403": {
+            "description": "Forbidden - Authenticated but lacking permission to create users in this organization"
+          },
+          "409": {
+            "description": "Conflict - One or more users already exist with the provided email addresses"
+          }
+        },
+        "security": [
+          {
+            "oauth2": []
+          }
+        ],
+        "summary": "Create user",
+        "tags": [
+          "Users"
+        ]
+      }
+    },
+    "/v1/users/{userId}": {
+      "get": {
+        "description": "Retrieves detailed information about a specific user by their user ID within an organization context. Returns comprehensive user profile data including personal information, verification status, and avatar details.\n\n**Returned Information:**\n- User identification (ID, username, email)\n- Personal details (first name, last name)\n- Account status (email verification)\n- Profile customization (avatar, avatar color)\n\n**Permissions Required:**\n- Must have access to the specified organization (organization owner, the owning partner, or an API key granted member read)\n- The user must be a member of the specified organization; any other user ID is reported as not found\n- A user may always read their own profile within an organization they belong to",
+        "operationId": "getUser",
+        "parameters": [
+          {
+            "name": "userId",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "organizationId",
+            "required": true,
+            "in": "query",
+            "description": "The unique identifier (UUID) of the organization context. Used to verify the user's membership and access permissions.",
+            "schema": {
+              "format": "uuid",
+              "example": "8a7b9c2d-1e3f-4a5b-9c8d-7e6f5a4b3c2d",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "User information retrieved successfully. Returns complete user profile data.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UserBasicInfo"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Bad request - Invalid user ID or organization ID format"
+          },
+          "401": {
+            "description": "Unauthorized - Missing or invalid authentication token"
+          },
+          "403": {
+            "description": "Forbidden - Authenticated but lacking permission to view this user's information"
+          },
+          "404": {
+            "description": "Not found - User does not exist or is not a member of the specified organization"
+          }
+        },
+        "security": [
+          {
+            "oauth2": []
+          }
+        ],
+        "summary": "Get User",
+        "tags": [
+          "Users"
+        ]
+      }
+    },
+    "/v1/users/revoke-organization-access": {
+      "post": {
+        "description": "Revokes organization access for one or more specified users. This removes users from the organization and terminates their access to all organization resources.\n\n**Important Notes:**\n- This action is immediate and cannot be undone\n- Users will lose access to all organization resources\n- User accounts are not deleted, only their organization membership is removed\n- Users can be re-invited or re-added to the organization later\n\n**Permissions Required:**\n- Must have admin role in the organization\n- Cannot revoke access for yourself\n- Cannot revoke access for the organization owner",
+        "operationId": "post_revokeOrganizationAccess",
+        "parameters": [],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PublicRevokeOrganizationAccessRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Access revoked successfully. The specified users no longer have access to the organization."
+          },
+          "400": {
+            "description": "Bad request - Invalid input parameters, malformed user IDs, or empty user list"
+          },
+          "401": {
+            "description": "Unauthorized - Missing or invalid authentication token"
+          },
+          "403": {
+            "description": "Forbidden - Authenticated but lacking permission to revoke access, or attempting to revoke own access"
+          },
+          "404": {
+            "description": "Not found - One or more specified users or the organization does not exist"
+          }
+        },
+        "security": [
+          {
+            "oauth2": []
+          }
+        ],
+        "summary": "Revoke org access",
+        "tags": [
+          "Users"
+        ]
+      }
+    },
+    "/v1/users/info": {
+      "patch": {
+        "description": "Updates personal information for a specific user. This endpoint allows modification of user profile details such as first name and last name.\n\n**Updatable Fields:**\n- First name\n- Last name\n\n**Non-Updatable Fields:**\n- Email address (requires separate verification flow)\n- User ID\n- Username\n- Email verification status\n\n**Organization Context:**\n- `organizationId` is required: in the request body, or as the `organizationId` query parameter\n- When both are given they must name the same organization\n\n**Permissions Required:**\n- Must be the user themselves, as a member of the specified organization, or\n- Must have access to the specified organization (organization owner, the owning partner, or an API key granted member update)\n- The user must be a member of the specified organization; any other user ID is reported as not found",
+        "operationId": "patch_changePersonalInfo",
+        "parameters": [
+          {
+            "name": "organizationId",
+            "required": false,
+            "in": "query",
+            "description": "The organization the update is authorized on. The caller must be authorized on this organization and the user must be one of its members. Required: give it here in the body or as the `organizationId` query parameter; when both are given they must name the same organization.",
+            "schema": {
+              "example": "org_8a7b9c2d1e3f4a5b9c8d7e6f",
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PublicChangePersonalInfo"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "User information updated successfully. Returns the updated user data."
+          },
+          "400": {
+            "description": "Bad request - Invalid input parameters, empty update object, or validation errors"
+          },
+          "401": {
+            "description": "Unauthorized - Missing or invalid authentication token"
+          },
+          "403": {
+            "description": "Forbidden - Authenticated but lacking permission to update this user's information"
+          },
+          "404": {
+            "description": "Not found - User does not exist or is not a member of the specified organization"
+          }
+        },
+        "security": [
+          {
+            "oauth2": []
+          }
+        ],
+        "summary": "Update User Info",
+        "tags": [
+          "Users"
+        ]
+      }
+    }
+  },
+  "components": {
+    "parameters": {},
+    "securitySchemes": {
+      "BearerAuth": {
+        "type": "http",
+        "description": "Generate your access token using authentica",
+        "scheme": "bearer",
+        "bearerFormat": "JWT"
+      },
+      "bearerAuth": {
+        "type": "http",
+        "scheme": "bearer",
+        "bearerFormat": "JWT"
+      },
+      "bearer": {
+        "scheme": "bearer",
+        "bearerFormat": "JWT",
+        "type": "http"
+      },
+      "oauth2": {
+        "type": "oauth2",
+        "flows": {
+          "implicit": {
+            "authorizationUrl": "https://uac.easydmarc.dev/realms/easydmarc/protocol/openid-connect/auth",
+            "scopes": {
+              "openid": "openid",
+              "profile": "profile",
+              "email": "email",
+              "offline_access": "offline_access"
+            }
+          }
+        },
+        "scheme": "bearer"
+      }
+    },
+    "responses": {},
+    "schemas": {
+      "VendorEnum": {
+        "type": "string",
+        "enum": [
+          "stripe_eu",
+          "stripe",
+          "chargebee",
+          "chargebee_eu",
+          "azure",
+          "huawei"
+        ]
+      },
+      "BillingInfo": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "nullable": true
+          },
+          "email": {
+            "type": "string",
+            "nullable": true
+          },
+          "billingEmail": {
+            "type": "string",
+            "nullable": true
+          },
+          "addressLine": {
+            "type": "string",
+            "nullable": true
+          },
+          "addressCountry": {
+            "type": "string",
+            "nullable": true
+          },
+          "addressCity": {
+            "type": "string",
+            "nullable": true
+          },
+          "addressState": {
+            "type": "string",
+            "nullable": true
+          },
+          "addressZip": {
+            "type": "string",
+            "nullable": true
+          },
+          "misc": {
+            "type": "string",
+            "nullable": true
+          },
+          "customerVendor": {
+            "nullable": true,
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/VendorEnum"
+              }
+            ]
+          },
+          "customerId": {
+            "type": "string",
+            "nullable": true
+          },
+          "billingDay": {
+            "type": "number",
+            "nullable": true
+          },
+          "createdAt": {
+            "format": "date-time",
+            "type": "string"
+          },
+          "updatedAt": {
+            "format": "date-time",
+            "type": "string"
+          }
+        },
+        "required": [
+          "name",
+          "email",
+          "billingEmail",
+          "addressLine",
+          "addressCountry",
+          "addressCity",
+          "addressState",
+          "addressZip",
+          "misc",
+          "customerVendor",
+          "customerId",
+          "billingDay",
+          "createdAt",
+          "updatedAt"
+        ]
+      },
+      "PartnerType": {
+        "type": "string",
+        "enum": [
+          "standard",
+          "reseller"
+        ]
+      },
+      "PageMeta_2": {
+        "type": "object",
+        "properties": {
+          "page": {
+            "type": "number",
+            "description": "Current page number",
+            "example": 1
+          },
+          "limit": {
+            "type": "number",
+            "description": "Maximum number of items per page",
+            "example": 20
+          },
+          "total": {
+            "type": "number",
+            "description": "Total number of items across all pages",
+            "example": 123
+          },
+          "pageCount": {
+            "type": "number",
+            "description": "Total number of pages",
+            "example": 7
+          },
+          "hasPreviousPage": {
+            "type": "boolean",
+            "description": "Whether there is a previous page available",
+            "example": false
+          },
+          "hasNextPage": {
+            "type": "boolean",
+            "description": "Whether there is a next page available",
+            "example": true
+          }
+        },
+        "required": [
+          "page",
+          "limit",
+          "total",
+          "pageCount",
+          "hasPreviousPage",
+          "hasNextPage"
+        ]
+      },
+      "Page_2": {
+        "type": "object",
+        "properties": {
+          "data": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          },
+          "meta": {
+            "$ref": "#/components/schemas/PageMeta_2"
+          }
+        },
+        "required": [
+          "data",
+          "meta"
+        ]
+      },
+      "OrderEnum_2": {
+        "type": "string",
+        "enum": [
+          "ASC",
+          "DESC"
+        ]
+      },
+      "CreateOrganization": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "maxLength": 128,
+            "description": "Name of the organization",
+            "example": "Acme Inc."
+          },
+          "countryCode": {
+            "type": "string",
+            "maxLength": 2,
+            "description": "Country code of the organization in ISO 3166-1 alpha-2 format",
+            "example": "US",
+            "minLength": 2
+          }
+        },
+        "required": [
+          "name"
+        ]
+      },
+      "ShortOrganization": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "Unique identifier of the organization",
+            "example": "org_68231dcfeb8e9f092a052b88"
+          },
+          "name": {
+            "type": "string",
+            "description": "Name of the organization",
+            "example": "Acme Inc."
+          },
+          "createdAt": {
+            "format": "date-time",
+            "type": "string",
+            "description": "Timestamp when the organization was created",
+            "example": "2025-05-13T10:24:15.408Z"
+          },
+          "updatedAt": {
+            "format": "date-time",
+            "type": "string",
+            "description": "Timestamp when the organization was last updated",
+            "example": "2025-05-17T11:35:15.567Z"
+          },
+          "ownerUserId": {
+            "type": "string",
+            "description": "User objectId of the organization owner",
+            "example": "user_68231dcfeb8e9f092a052b88",
+            "nullable": true
+          }
+        },
+        "required": [
+          "id",
+          "name",
+          "createdAt",
+          "updatedAt",
+          "ownerUserId"
+        ]
+      },
+      "UpdateOrganization": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "maxLength": 128,
+            "description": "New name of the organization",
+            "example": "Acme Inc. Updated"
+          },
+          "partnerId": {
+            "type": "string",
+            "description": "Partner object ID to link to this organization",
+            "example": "partner_abc123"
+          }
+        },
+        "required": [
+          "name"
+        ]
+      },
+      "PaymentSourceCreateRequest": {
+        "type": "object",
+        "properties": {}
+      },
+      "PlanFeatures_2": {
+        "type": "object",
+        "properties": {
+          "domain_count": {
+            "type": "number",
+            "description": "Maximum number of domains that can be monitored under this plan",
+            "example": 10
+          },
+          "email_volume_count": {
+            "type": "number",
+            "description": "Maximum email volume count allowed per month (in millions or total emails)",
+            "example": 1000000
+          },
+          "verification_count": {
+            "type": "number",
+            "description": "Number of email verifications available per month",
+            "example": 500
+          },
+          "data_retention_days": {
+            "type": "number",
+            "description": "Number of days the user can look back when viewing data. Does not affect data retention — only limits the visible date range (e.g., 30, 90, 365)",
+            "example": 90
+          },
+          "public_api": {
+            "type": "boolean",
+            "description": "Whether public API access is enabled for programmatic integration",
+            "example": true
+          },
+          "bimi_reporting": {
+            "type": "boolean",
+            "description": "Whether BIMI reporting is enabled",
+            "example": true
+          },
+          "saml": {
+            "type": "boolean",
+            "description": "Whether SAML-based Single Sign-On authentication is available",
+            "example": true
+          },
+          "alerting": {
+            "type": "boolean",
+            "description": "Whether email alerting and notification features are enabled",
+            "example": true
+          },
+          "api_access": {
+            "type": "boolean",
+            "description": "Whether API access is granted for this plan (legacy field, prefer public_api)",
+            "example": true
+          },
+          "reputation_monitoring": {
+            "type": "boolean",
+            "description": "Whether reputation monitoring and blacklist checking features are available",
+            "example": true
+          },
+          "mailbox_count": {
+            "type": "number",
+            "description": "Number of mailboxes that can be configured for inbox placement testing",
+            "example": 5
+          },
+          "inbox_placement_test_count": {
+            "type": "number",
+            "description": "Number of inbox placement tests that can be run per month",
+            "example": 50
+          },
+          "email_preview_count": {
+            "type": "number",
+            "description": "Number of email previews available per month",
+            "example": 200
+          },
+          "easy_spf": {
+            "type": "boolean",
+            "description": "Whether EasySPF feature for simplified SPF record management is enabled",
+            "example": true
+          },
+          "managed_mta_sts": {
+            "type": "boolean",
+            "description": "Whether Managed MTA-STS is enabled",
+            "example": true
+          },
+          "tls_reports": {
+            "type": "boolean",
+            "description": "Whether TLS reporting (TLS-RPT) is enabled",
+            "example": true
+          },
+          "domain_access": {
+            "type": "boolean",
+            "description": "Whether domain-level access control and permissions are available",
+            "example": true
+          },
+          "audit_log": {
+            "type": "boolean",
+            "description": "Whether audit logging functionality for compliance and security tracking is enabled",
+            "example": true
+          },
+          "audit_log_duration": {
+            "type": "number",
+            "description": "Duration in days that audit logs are retained (e.g., 30, 90, 365)",
+            "example": 365
+          },
+          "email_investigation": {
+            "type": "boolean",
+            "description": "Whether email investigation and forensics features are available",
+            "example": true
+          },
+          "touchpoint": {
+            "type": "boolean",
+            "description": "Whether touchpoint tracking and engagement analytics are available",
+            "example": true
+          },
+          "touchpoint_limit": {
+            "type": "number",
+            "description": "Touchpoint usage limit",
+            "example": 10000
+          },
+          "email_investigation_report_count": {
+            "type": "number",
+            "description": "Number of email investigations allowed"
+          },
+          "custom_dashboards": {
+            "type": "boolean",
+            "description": "Whether custom dashboards feature is enabled"
+          },
+          "reputation_intelligence_integrations": {
+            "type": "boolean",
+            "description": "Whether reputation intelligence integrations feature is enabled"
+          },
+          "email_preview_suite": {
+            "type": "boolean",
+            "description": "Whether email preview suite feature is enabled"
+          },
+          "alert_management": {
+            "type": "boolean",
+            "description": "Whether alert management feature is enabled"
+          },
+          "sso": {
+            "type": "boolean",
+            "description": "Whether SSO (Single Sign-On) feature is enabled"
+          },
+          "esp_integrations": {
+            "type": "boolean",
+            "description": "Whether ESP integrations (Amazon SES, SendGrid, Mailgun) are enabled"
+          },
+          "managed_dmarc": {
+            "type": "boolean",
+            "description": "Whether Managed DMARC is enabled"
+          },
+          "managed_dkim": {
+            "type": "boolean",
+            "description": "Whether Managed DKIM is enabled"
+          },
+          "managed_bimi": {
+            "type": "boolean",
+            "description": "Whether Managed BIMI is enabled"
+          },
+          "aggregate_reports": {
+            "type": "boolean",
+            "description": "Whether DMARC aggregate (RUA) reports are enabled"
+          },
+          "failure_reports": {
+            "type": "boolean",
+            "description": "Whether DMARC failure (RUF) reports are enabled"
+          },
+          "uptime_monitoring": {
+            "type": "boolean",
+            "description": "Whether uptime monitoring is enabled"
+          },
+          "dns_monitoring": {
+            "type": "boolean",
+            "description": "Whether DNS monitoring is enabled"
+          },
+          "vmc_monitoring": {
+            "type": "boolean",
+            "description": "Whether VMC monitoring is enabled"
+          },
+          "ssl_certificate_monitoring": {
+            "type": "boolean",
+            "description": "Whether SSL certificate monitoring is enabled"
+          },
+          "dns_management": {
+            "type": "boolean",
+            "description": "Whether DNS management is enabled"
+          },
+          "dns_insights": {
+            "type": "boolean",
+            "description": "Whether DNS insights are enabled"
+          },
+          "sender_reporting": {
+            "type": "boolean",
+            "description": "Whether sender reporting is enabled"
+          },
+          "threat_intelligence": {
+            "type": "boolean",
+            "description": "Whether threat intelligence is enabled"
+          },
+          "blocklist_monitoring": {
+            "type": "boolean",
+            "description": "Whether blocklist monitoring is enabled"
+          },
+          "reputation_intelligence": {
+            "type": "boolean",
+            "description": "Whether reputation intelligence is enabled"
+          },
+          "ai_assistant": {
+            "type": "boolean",
+            "description": "Whether the AI assistant is enabled"
+          },
+          "event_logs": {
+            "type": "boolean",
+            "description": "Whether event logs are enabled"
+          },
+          "ip_safelisting": {
+            "type": "boolean",
+            "description": "Whether IP safelisting is enabled"
+          },
+          "dns_integrations": {
+            "type": "boolean",
+            "description": "Whether DNS provider integrations are enabled"
+          },
+          "messaging_integrations": {
+            "type": "boolean",
+            "description": "Whether messaging (e.g. Slack, Teams) integrations are enabled"
+          },
+          "mailgun_integration": {
+            "type": "boolean",
+            "description": "Whether the Mailgun integration is enabled"
+          },
+          "sendgrid_integration": {
+            "type": "boolean",
+            "description": "Whether the SendGrid integration is enabled"
+          },
+          "amazon_ses_integration": {
+            "type": "boolean",
+            "description": "Whether the Amazon SES integration is enabled"
+          }
+        }
+      },
+      "PlanFeaturesV2": {
+        "type": "object",
+        "properties": {
+          "domainCount": {
+            "type": "number",
+            "description": "Number of domains included in the plan",
+            "example": 2
+          },
+          "emailVolumeCount": {
+            "type": "number",
+            "description": "Monthly email volume limit",
+            "example": 100000
+          },
+          "verificationCount": {
+            "type": "number",
+            "description": "Number of verifications allowed"
+          },
+          "dataRetentionDays": {
+            "type": "number",
+            "description": "Data retention period in days"
+          },
+          "publicApi": {
+            "type": "boolean",
+            "description": "Whether public API access is enabled"
+          },
+          "bimiReporting": {
+            "type": "boolean",
+            "description": "Whether BIMI reporting is enabled"
+          },
+          "saml": {
+            "type": "boolean",
+            "description": "Whether SAML SSO is enabled"
+          },
+          "alerting": {
+            "type": "boolean",
+            "description": "Whether alerting features are enabled"
+          },
+          "apiAccess": {
+            "type": "boolean",
+            "description": "Whether API access is enabled"
+          },
+          "reputationMonitoring": {
+            "type": "boolean",
+            "description": "Whether reputation monitoring is enabled"
+          },
+          "mailboxCount": {
+            "type": "number",
+            "description": "Number of mailboxes included"
+          },
+          "inboxPlacementTestCount": {
+            "type": "number",
+            "description": "Number of inbox placement tests allowed"
+          },
+          "easySpf": {
+            "type": "boolean",
+            "description": "Whether EasySPF feature is enabled"
+          },
+          "domainAccess": {
+            "type": "boolean",
+            "description": "Whether domain access feature is enabled"
+          },
+          "auditLog": {
+            "type": "boolean",
+            "description": "Whether audit log feature is enabled"
+          },
+          "auditLogDuration": {
+            "type": "number",
+            "description": "Audit log retention duration in days"
+          },
+          "emailInvestigation": {
+            "type": "boolean",
+            "description": "Whether email investigation feature is enabled"
+          },
+          "touchpoint": {
+            "type": "boolean",
+            "description": "Whether touchpoint feature is enabled"
+          },
+          "touchpointLimit": {
+            "type": "number",
+            "description": "Touchpoint usage limit"
+          },
+          "espIntegrations": {
+            "type": "boolean",
+            "description": "Whether ESP integrations (Amazon SES, SendGrid, Mailgun) are enabled"
+          }
+        }
+      },
+      "PriceV2": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "The unique identifier of the price",
+            "example": "price_plus_monthly_001"
+          },
+          "name": {
+            "type": "string",
+            "description": "The display name of the price",
+            "example": "Plus — Monthly"
+          },
+          "amount": {
+            "type": "number",
+            "description": "The price amount",
+            "example": 99
+          },
+          "currency": {
+            "type": "string",
+            "description": "ISO 4217 currency code",
+            "example": "USD",
+            "enum": [
+              "USD",
+              "EUR",
+              "GBP"
+            ]
+          },
+          "frequency": {
+            "type": "string",
+            "description": "Billing frequency (month or year)",
+            "example": "month",
+            "enum": [
+              "m",
+              "y",
+              "d"
+            ]
+          },
+          "minimumBillableItems": {
+            "type": "object",
+            "description": "Minimum number of billable items required for this price. Used for MSP/volume-based pricing.",
+            "example": 10,
+            "nullable": true
+          },
+          "billingCycles": {
+            "type": "object",
+            "description": "Number of billing cycles for the price. If null, the subscription renews indefinitely.",
+            "example": 1,
+            "nullable": true
+          },
+          "billingPeriod": {
+            "type": "number",
+            "description": "The billing period value combined with frequency. For example, 1 with frequency \"month\" means monthly billing.",
+            "example": 1
+          },
+          "deprecated": {
+            "type": "boolean",
+            "description": "Indicates whether the price has been soft-deleted (deprecated). Deprecated prices remain assigned to the partner and are still returned, but should no longer be offered for new subscriptions.",
+            "example": false
+          },
+          "createdAt": {
+            "format": "date-time",
+            "type": "string",
+            "description": "Timestamp when the price was created",
+            "example": "2023-03-08T08:37:05.000Z"
+          },
+          "updatedAt": {
+            "format": "date-time",
+            "type": "string",
+            "description": "Timestamp when the price was last updated",
+            "example": "2023-03-08T08:37:05.000Z"
+          }
+        },
+        "required": [
+          "id",
+          "name",
+          "amount",
+          "currency",
+          "frequency",
+          "billingPeriod",
+          "deprecated",
+          "createdAt",
+          "updatedAt"
+        ]
+      },
+      "PlanV2": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "The unique identifier of the plan",
+            "example": "plan_plus"
+          },
+          "name": {
+            "type": "string",
+            "description": "The display name of the plan",
+            "example": "Plus"
+          },
+          "features": {
+            "description": "The feature set of the plan including domain limits, email volume, and feature flags",
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/PlanFeaturesV2"
+              }
+            ]
+          },
+          "prices": {
+            "description": "The list of prices associated with the plan. Each price represents a different billing cycle (monthly, yearly) with its amount, currency, and billing period.",
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/PriceV2"
+            }
+          },
+          "createdAt": {
+            "format": "date-time",
+            "type": "string",
+            "description": "Timestamp when the plan was created",
+            "example": "2023-03-08T08:37:05.000Z"
+          },
+          "updatedAt": {
+            "format": "date-time",
+            "type": "string",
+            "description": "Timestamp when the plan was last updated",
+            "example": "2023-03-08T08:37:05.000Z"
+          }
+        },
+        "required": [
+          "id",
+          "name",
+          "features",
+          "prices",
+          "createdAt",
+          "updatedAt"
+        ]
+      },
+      "PartnerProfileV2": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "The unique identifier of the partner",
+            "example": "partner_123"
+          },
+          "name": {
+            "type": "string",
+            "description": "The display name of the partner",
+            "example": "Acme Security"
+          },
+          "partnerType": {
+            "description": "Billing-management mode of the partner. RESELLER partners manage their customers’ plans themselves; STANDARD partners may only provision Trial (0 cost) plans and the end customer upgrades in EasyDMARC.",
+            "example": "reseller",
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/PartnerType"
+              }
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "name",
+          "partnerType"
+        ]
+      },
+      "SubscriptionItemV2": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "Unique identifier of the subscription item",
+            "example": "si_aa11"
+          },
+          "quantity": {
+            "type": "number",
+            "description": "The quantity of the subscription item. Default is 1, mainly used for MSP prices.",
+            "example": 1,
+            "minimum": 1
+          },
+          "features": {
+            "description": "The feature set of the subscription item. This is denormalized from the plan features but can be changed during subscription updates.",
+            "example": {
+              "domainCount": 10,
+              "emailVolumeCount": 100000
+            },
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/PlanFeatures_2"
+              }
+            ]
+          },
+          "priceId": {
+            "type": "string",
+            "description": "The unique identifier of the price this subscription item belongs to",
+            "example": "price_9f39c0b7"
+          },
+          "planName": {
+            "type": "string",
+            "description": "The name of the plan this subscription item is priced under. Returned so a partner can name the plan even when the price is not in its own catalogue — which is the case whenever the customer changed its own plan in EasyDMARC. Null if the price is not linked to a plan.",
+            "example": "Plus",
+            "nullable": true
+          },
+          "amount": {
+            "type": "number",
+            "description": "The price amount for this subscription item, as a number — 0 for a trial. Returned so a partner can tell a paid plan from a trial without looking the price up in its own catalogue. Null if the amount is unknown; never assume 0 in that case. Note this is a real JSON number, unlike the amount on the plans endpoint, which is still serialised as a decimal string.",
+            "example": 99,
+            "nullable": true
+          },
+          "createdAt": {
+            "format": "date-time",
+            "type": "string",
+            "description": "Timestamp when the subscription item was created",
+            "example": "2023-03-08T08:37:05.000Z"
+          },
+          "updatedAt": {
+            "format": "date-time",
+            "type": "string",
+            "description": "Timestamp when the subscription item was last updated",
+            "example": "2023-03-08T08:37:05.000Z"
+          }
+        },
+        "required": [
+          "id",
+          "quantity",
+          "features",
+          "priceId",
+          "planName",
+          "amount",
+          "createdAt",
+          "updatedAt"
+        ]
+      },
+      "SubscriptionV2": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "The unique identifier of the subscription",
+            "example": "sub_12ab34"
+          },
+          "expireDate": {
+            "format": "date-time",
+            "type": "string",
+            "description": "When the subscription will expire",
+            "example": "2026-01-01T00:00:00Z"
+          },
+          "cancelledAt": {
+            "type": "object",
+            "description": "Timestamp when the subscription was cancelled. If null, the subscription is active.",
+            "example": null,
+            "format": "date-time",
+            "nullable": true
+          },
+          "autoRenew": {
+            "type": "boolean",
+            "description": "Whether the subscription renews automatically when its term ends. When true, a scheduled job extends the expiration date based on the assigned price billing period.",
+            "example": true,
+            "nullable": true
+          },
+          "items": {
+            "description": "The list of subscription items. Each subscription has at least one item.",
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/SubscriptionItemV2"
+            }
+          },
+          "createdAt": {
+            "format": "date-time",
+            "type": "string",
+            "description": "Timestamp when the subscription was created",
+            "example": "2023-03-08T08:37:05.000Z"
+          },
+          "updatedAt": {
+            "format": "date-time",
+            "type": "string",
+            "description": "Timestamp when the subscription was last updated",
+            "example": "2023-03-08T08:37:05.000Z"
+          }
+        },
+        "required": [
+          "id",
+          "expireDate",
+          "items",
+          "createdAt",
+          "updatedAt"
+        ]
+      },
+      "GetPartnerSubscriptionsBulkRequest": {
+        "type": "object",
+        "properties": {
+          "organizationIds": {
+            "description": "External organization IDs to retrieve subscriptions for",
+            "example": [
+              "org_88xy77",
+              "org_45zz12"
+            ],
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "organizationIds"
+        ]
+      },
+      "OrganizationSubscriptionsV2": {
+        "type": "object",
+        "properties": {
+          "organizationId": {
+            "type": "string",
+            "description": "External organization ID",
+            "example": "org_88xy77"
+          },
+          "subscriptions": {
+            "description": "Subscriptions for this organization, including expired and cancelled ones. Empty if the organization has none.",
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/SubscriptionV2"
+            }
+          }
+        },
+        "required": [
+          "organizationId",
+          "subscriptions"
+        ]
+      },
+      "UpdateSubscriptionAutoRenewRequest": {
+        "type": "object",
+        "properties": {
+          "autoRenew": {
+            "type": "boolean",
+            "description": "Whether the subscription should be renewed automatically when its term ends. When true, a scheduled job extends the expiration date based on the assigned price billing period.",
+            "example": true
+          }
+        },
+        "required": [
+          "autoRenew"
+        ]
+      },
+      "PartnerSubscriptionAssignRequest": {
+        "type": "object",
+        "properties": {
+          "priceId": {
+            "type": "string",
+            "description": "The unique identifier of the price to assign to the organization",
+            "example": "price_9f39c0b7"
+          },
+          "organizationId": {
+            "type": "string",
+            "description": "The unique identifier of the organization to assign the subscription to",
+            "example": "org_88xy77"
+          },
+          "autoRenew": {
+            "type": "boolean",
+            "description": "Whether the subscription should be renewed automatically when its term ends. When true, a scheduled job extends the expiration date based on the assigned price billing period. Defaults to true.",
+            "example": true,
+            "default": true
+          }
+        },
+        "required": [
+          "priceId",
+          "organizationId"
+        ]
+      },
+      "UpdatePartnerSubscriptionRequest": {
+        "type": "object",
+        "properties": {
+          "priceId": {
+            "type": "string",
+            "description": "The unique identifier of the new price for the subscription upgrade/downgrade",
+            "example": "price_premium_monthly_123"
+          }
+        },
+        "required": [
+          "priceId"
+        ]
+      },
+      "PartnerOrganizationUser": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "Unique identifier of the user.",
+            "example": "4a3d6dd3-6694-a41b-9abc-a46fa810a298"
+          },
+          "email": {
+            "type": "string",
+            "description": "Email address of the user.",
+            "example": "jane.doe@example.com"
+          },
+          "name": {
+            "type": "object",
+            "description": "Display name of the user. May be empty if not set.",
+            "example": "Jane Doe",
+            "nullable": true
+          }
+        },
+        "required": [
+          "id",
+          "email",
+          "name"
+        ]
+      },
+      "UserAvatar_5": {
+        "type": "object",
+        "properties": {
+          "url": {
+            "type": "string",
+            "description": "URL to the user's avatar image",
+            "format": "uri"
+          }
+        }
+      },
+      "UserAvatarColorRgb_4": {
+        "type": "string",
+        "enum": [
+          "#DA6969",
+          "#FFC04D",
+          "#FFB185",
+          "#75CAA9",
+          "#90E4EA",
+          "#5C85FF",
+          "#8DC0FF",
+          "#FDA1E3",
+          "#A57AF2",
+          "#B2A9D0",
+          "#ABB0CB"
+        ]
+      },
+      "UserAvatarColor_4": {
+        "type": "object",
+        "properties": {
+          "color": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/UserAvatarColorRgb_4"
+              }
+            ]
+          }
+        }
+      },
+      "UserPersonalInfoChange_2": {
+        "type": "object",
+        "properties": {
+          "firstName": {
+            "type": "string",
+            "description": "Updated first name for the user",
+            "minLength": 1,
+            "maxLength": 100,
+            "example": "Jonathan"
+          },
+          "lastName": {
+            "type": "string",
+            "description": "Updated last name for the user",
+            "minLength": 1,
+            "maxLength": 100,
+            "example": "Smith"
+          }
+        },
+        "required": [
+          "firstName",
+          "lastName"
+        ]
+      },
+      "Permission_2": {
+        "type": "string",
+        "enum": [
+          "owner",
+          "admin",
+          "editor",
+          "no_access",
+          "viewer"
+        ]
+      },
+      "UserPermissionUser_2": {
+        "type": "object",
+        "properties": {
+          "email": {
+            "type": "string"
+          },
+          "userId": {
+            "type": "string",
+            "format": "uuid"
+          }
+        }
+      },
+      "OrganizationInvitedPermission_2": {
+        "type": "string",
+        "enum": [
+          "admin",
+          "no_access"
+        ]
+      },
+      "UserPermissionOrganization_2": {
+        "type": "object",
+        "properties": {
+          "role": {
+            "example": "admin",
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/OrganizationInvitedPermission_2"
+              }
+            ]
+          },
+          "organizationName": {
+            "type": "string",
+            "example": "EasyDMARC"
+          }
+        },
+        "required": [
+          "role"
+        ]
+      },
+      "ProductInvitedPermissionRole_2": {
+        "type": "string",
+        "enum": [
+          "admin",
+          "editor",
+          "no_access"
+        ]
+      },
+      "ProductType_6": {
+        "type": "string",
+        "enum": [
+          "dmarc",
+          "sender",
+          "inguard"
+        ]
+      },
+      "UserPermissionProduct_2": {
+        "type": "object",
+        "properties": {
+          "role": {
+            "example": "admin",
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/ProductInvitedPermissionRole_2"
+              }
+            ]
+          },
+          "productId": {
+            "type": "string",
+            "example": "dmarc_666a8f2eef097adfee1272d7"
+          },
+          "type": {
+            "example": "dmarc",
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/ProductType_6"
+              }
+            ]
+          },
+          "productName": {
+            "type": "string",
+            "example": "DMARC"
+          }
+        },
+        "required": [
+          "role",
+          "productId",
+          "type"
+        ]
+      },
+      "UserPermissionResourceGroup_2": {
+        "type": "object",
+        "properties": {
+          "resourceGroupId": {
+            "type": "string",
+            "example": "resourceGroupId"
+          },
+          "role": {
+            "example": "admin",
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/Permission_2"
+              }
+            ]
+          },
+          "resourceGroupName": {
+            "type": "string",
+            "example": "Resource Group Title"
+          }
+        },
+        "required": [
+          "resourceGroupId",
+          "role"
+        ]
+      },
+      "UserPermissionResource_2": {
+        "type": "object",
+        "properties": {
+          "role": {
+            "example": "admin",
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/Permission_2"
+              }
+            ]
+          },
+          "resourceGroupId": {
+            "type": "string",
+            "example": "resourceGroupId"
+          },
+          "resourceId": {
+            "type": "string",
+            "example": "resourceId"
+          },
+          "resourceName": {
+            "type": "string",
+            "example": "Resource Title"
+          }
+        },
+        "required": [
+          "role",
+          "resourceGroupId",
+          "resourceId"
+        ]
+      },
+      "UserPermissionV1_2": {
+        "type": "object",
+        "properties": {
+          "users": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/UserPermissionUser_2"
+            }
+          },
+          "organization": {
+            "$ref": "#/components/schemas/UserPermissionOrganization_2"
+          },
+          "products": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/UserPermissionProduct_2"
+            }
+          },
+          "resourceGroups": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/UserPermissionResourceGroup_2"
+            }
+          },
+          "resources": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/UserPermissionResource_2"
+            }
+          }
+        },
+        "required": [
+          "users"
+        ]
+      },
+      "UserBasicInfo": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "Unique identifier of the user",
+            "format": "uuid",
+            "example": "358ffecc-fd82-493e-862e-2047dcc450d4"
+          },
+          "username": {
+            "type": "string",
+            "description": "Username for the user account, typically the email address or a unique identifier",
+            "example": "jillian_price@example.net"
+          },
+          "firstName": {
+            "type": "string",
+            "description": "First name of the user. May be \"No name\" if not set.",
+            "example": "Jillian"
+          },
+          "lastName": {
+            "type": "string",
+            "description": "Last name of the user. May be \"No name\" if not set.",
+            "example": "Price"
+          },
+          "email": {
+            "type": "string",
+            "description": "Email address of the user",
+            "format": "email",
+            "example": "jillian_price@example.net"
+          },
+          "emailVerified": {
+            "type": "boolean",
+            "description": "Indicates whether the user's email address has been verified",
+            "example": true
+          },
+          "avatar": {
+            "description": "Avatar image information for the user. May contain URL or image data.",
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/UserAvatar_5"
+              }
+            ]
+          },
+          "avatarColor": {
+            "description": "Color scheme for the user's avatar when no image is set. Used for generating colored initials.",
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/UserAvatarColor_4"
+              }
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "username",
+          "firstName",
+          "lastName",
+          "email",
+          "emailVerified"
+        ]
+      },
+      "PublicInviteUsersV1": {
+        "type": "object",
+        "properties": {
+          "organizationId": {
+            "type": "string",
+            "description": "The unique identifier of the organization to which users are being invited",
+            "format": "uuid",
+            "example": "8a7b9c2d-1e3f-4a5b-9c8d-7e6f5a4b3c2d"
+          },
+          "permissions": {
+            "description": "Permission configuration including user list and role assignments",
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/UserPermissionV1_2"
+              }
+            ]
+          },
+          "redirectUrl": {
+            "type": "string",
+            "description": "URL to redirect users to after they accept the invitation and complete onboarding. Must be a valid HTTPS URL.",
+            "format": "uri",
+            "example": "https://app.easydmarc.com"
+          }
+        },
+        "required": [
+          "organizationId",
+          "permissions"
+        ]
+      },
+      "CreateUsers": {
+        "type": "object",
+        "properties": {
+          "organizationId": {
+            "type": "string",
+            "description": "The unique identifier of the organization in which to create the users",
+            "format": "uuid",
+            "example": "8a7b9c2d-1e3f-4a5b-9c8d-7e6f5a4b3c2d"
+          },
+          "permissions": {
+            "description": "Permission configuration including user details and role assignments",
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/UserPermissionV1_2"
+              }
+            ]
+          },
+          "requirePasswordChange": {
+            "type": "boolean",
+            "example": false,
+            "description": "Whether the user should be required to change their password upon first login. Defaults to false."
+          }
+        },
+        "required": [
+          "organizationId",
+          "permissions",
+          "requirePasswordChange"
+        ]
+      },
+      "CreateUsersResponse": {
+        "type": "object",
+        "properties": {
+          "users": {
+            "type": "object",
+            "description": "Map of user email addresses to their newly created user IDs",
+            "example": {
+              "john.doe@example.com": "4fd475a0-e60a-43a0-82ff-6d9532cc3e9b",
+              "jane.smith@example.com": "7c8d9e0f-2a3b-4c5d-8e9f-0a1b2c3d4e5f"
+            }
+          }
+        },
+        "required": [
+          "users"
+        ]
+      },
+      "PublicRevokeOrganizationAccessRequest": {
+        "type": "object",
+        "properties": {
+          "organizationId": {
+            "type": "string",
+            "description": "The unique identifier of the organization from which to revoke user access",
+            "format": "uuid",
+            "example": "8a7b9c2d-1e3f-4a5b-9c8d-7e6f5a4b3c2d"
+          },
+          "userIds": {
+            "description": "Array of user IDs whose access should be revoked. All users must be members of the specified organization.",
+            "example": [
+              "4fd475a0-e60a-43a0-82ff-6d9532cc3e9b",
+              "7c8d9e0f-2a3b-4c5d-8e9f-0a1b2c3d4e5f"
+            ],
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "organizationId",
+          "userIds"
+        ]
+      },
+      "PublicChangePersonalInfo": {
+        "type": "object",
+        "properties": {
+          "userId": {
+            "type": "string",
+            "description": "The unique identifier of the user whose information should be updated",
+            "format": "uuid",
+            "example": "4fd475a0-e60a-43a0-82ff-6d9532cc3e9b"
+          },
+          "info": {
+            "description": "Object containing the user information fields to update. Only provided fields will be updated.",
+            "example": {
+              "firstName": "Jonathan",
+              "lastName": "Smith"
+            },
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/UserPersonalInfoChange_2"
+              }
+            ]
+          },
+          "organizationId": {
+            "type": "string",
+            "description": "The organization the update is authorized on. The caller must be authorized on this organization and the user must be one of its members. Required: give it here in the body or as the `organizationId` query parameter; when both are given they must name the same organization.",
+            "example": "org_8a7b9c2d1e3f4a5b9c8d7e6f"
+          }
+        },
+        "required": [
+          "userId",
+          "info"
+        ]
+      }
+    },
+    "examples": {},
+    "headers": {},
+    "requestBodies": {}
+  },
+  "x-tagGroups": [
+    {
+      "name": "Partner API",
+      "tags": [
+        "Organizations",
+        "Billing - Subscriptions & Pricing",
+        "Billing - Billing Information",
+        "Billing - Invoices",
+        "Billing - Payment Methods",
+        "Organizations - Users",
+        "Partner - Profile",
+        "Users"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+---
+id: dns-lookup-for-mta-sts-mx-records
+title: "MX records for MTA-STS"
+description: "Resolve, normalize, and sort the MX records used for MTA-STS policy generation"
+sidebar_label: "MX records for MTA-STS"
+hide_title: true
+hide_table_of_contents: true
+api: eJytVttu4kgQ/ZWW9yWRAJNo9yVvTG5id8hGwGhXQtGosAvTE7vb090mMIh/36q2wTbksiNNFCUG1/1UnaptEKONjMyd1Cq4CsZodbrCjlDaZJDKH/QIKhZWGyfcEsXoX2Ew0ia2orAYi4U2YjQddCfTich1KqONSFChAW+wE+i8eh7GZD5W9rPWz0V+p83IwcTZ0XpcmiPZHAxk6NDY4Gq2DRR9IJ0M1oMERyxg8HshDZKlBaQWO4HkmL8XaDb0tp3JlIIlVZkVmYAEhV74+COI6K9UIpNpKi35VpTKrP/UXaCLloIi7IhZ94I+G52V4mTb0r8MgqttgGvI8pQC+6Pf73cCt8k5SFVkczTBbtc5xB3rDKRqRe1McRz0K4b3T71IZ8HBg3VGqoQ8PLFFm2tl0bLeZb/P/9rZkx5l5lA5fgd5Tsh4GMJvlgW2DceVAz3/hpFjGAyD5mRpvkL71MXDvkNicZbqFzQRUEN0hDMgUwq1G2vX5ajzHOPzQxeReN1DdXpgDHA9pMPMfhzVUlvXkKqK03mjiDt+ES1BJfi+EiGW9o40cyO1kW7T0KzQbmhe9An6BtKzMsKG34YhQtBJ5x22h2BIyXMPBWiMNs0y/GR5nnHzWqJtAP/CzX4qMrQWfJB1LUbDyWT4cP/15mHydXx7/ff4hquxl/zQ+pC6zxAjACO+LDJQXYMQwzyt3ZE9MMmr+bSNDUxSZNTMFek4TRN8MH+UAcSxZDVIH1s1OZ6jTjWoHyXyGRMgViMg0X8lohSsFawszl4IbkG8RbCKF+mWgpom06pr0axkhPY88G3B36KKS1L80OO4JS/od6lfOOmFXPtkDeblJBHqVM+yZ5rNx/jXWFVVPm27PQzH6vV0Vo34ZsfacUVFbISs/P4aGX2CWIzJPNJEsMzl5anMF0W5RBwQN8itcjwobJEouijHj1bCHMHQ4F3NnpgGHXDvzALqUFGuFQ6UNshS87JJ0A8GuCV9CGNchauLkPi9m3rZMHNA/GTDbN2tE2bg9guoMClpLp3L7VUYOgofctlDsJs4AxP1gAr/VEc4YUYte+2Tj3NQsOsD2mzoBOv7clmi2OjCCIi4BAT1MypqdWoOAWSEOp/oe78t2FZViE71cMdcTIQY/PnPlEs8f8f/z9k4rIqPNDotN4ycVAvt3Vedc0uFuxkNxtdi8DgUZwTIOWlxtctSXPT6vf5JgWqtx2JOW8wr3+jI88H+yuBdB5HfCNX2PajR2zaONX4Vwa+pIRIf6TuCocySkOV6uZ/YOUTPidGFiq91qqlMwW93/oenLXVTXLtWFFyQnFYC8WAjysY11TikjmuwrXf5rz/QKtQcBRzmKV8su6pi22p2ZhTNipG64MAO88MEU04QP9UzRBNRbudZsN3O6Sb4YtLdjr8ubx6erFj6Oa8PuTfz/bVn3KvJ+mXZPDNXkBYsFvA19/9DPRtXFHou3nd1uAxrR0/8wUj25NmNakjL0lNdtc2DQcQLqKF1ctXtmux3f8szCW0KOBpgb31/YahNwzYh5yWmzESE3j50z0zkiMj+P3eBMcA=
+sidebar_class_name: "get api-method"
+info_path: dev-api/easydmarc-api-dev
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"MX records for MTA-STS"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/dev/v1/dns-lookup/mta-sts/mx-records"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Resolve, normalize, and sort the MX records used for MTA-STS policy generation
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"maxAgeMs","required":false,"in":"query","description":"The maximum age of the cache in milliseconds [0]-fetch dns, [-1]-from cache","schema":{"example":5000,"type":"number"}},{"name":"domain","required":true,"in":"query","schema":{"example":"example.com","type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"","content":{"application/json":{"schema":{"type":"object","properties":{"records":{"description":"Normalized (lowercased, trailing-dot-stripped) and sorted MX records","type":"array","items":{"type":"object","properties":{"host":{"type":"string","example":"example.com"},"exchange":{"type":"string","example":"mail.example.com"},"priority":{"type":"number","example":10}},"required":["host","exchange","priority"],"title":"MtaStsMxRecordItem"}},"errors":{"type":"array","items":{"type":"object","properties":{"key":{"type":"string","description":"Key of the message","example":"MISSING_DNS_RECORD"},"message":{"type":"string","description":"Interpolated human-readable message"},"args":{"type":"object","description":"Arguments used to interpolate the message","additionalProperties":{"type":"string"}},"name":{"type":"string","description":"Legacy exception class name (wire parity with common-services)"},"recommendation":{"type":"string","description":"Recommendation on how to fix the reported problem"}},"required":["key","message","args"],"title":"MtaStsMessage"}}},"required":["records","errors"],"title":"MtaStsMxRecordsResponse"}}}},"400":{"description":"Bad Request"},"422":{"description":"Unprocessable Entity"}}}
+>
+  
+</StatusCodes>
+
+
+      

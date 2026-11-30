@@ -1,0 +1,72 @@
+---
+id: es-inbox-placement-download-seed-list
+title: "Downloads the seed list as CSV."
+description: "Downloads recurring assessment recipient email addresses as a CSV file with a single column."
+sidebar_label: "Downloads the seed list as CSV."
+hide_title: true
+hide_table_of_contents: true
+api: eJzlV1FzGjcQ/iua64s9A5yd9ok3Bycdd9qJx7h1ZxzGI+4EKNZJV0mHTRn+e7/V6Q4wmMQNfWoeYo5b7X76dvfbZZnkwmVWll4anfSTS/OkleG5Y1ZklbVSTxl3TjhXCO3pS1lK+iQKLhXjeW4FvYYR42ww/INNpBLsSfoZnh2O4ykzqip0L+kkphSWU6irHMGEe5B6bJ4fSsUzQQEe8hj/wQmRPyjpPE6V3PJCeGFd0r9fJhoPOP1n9wN3i6HQubDdT3bKtXSN704i6TYzwfEST9uXHGbA4ZifCVzor0o4z7wJj67EBSdS5MxsOCTkZCitAOwJV050EpfNwEHSXyZ+URIe54mtZLXq7Id4Z+yjK3HRo+B7arwFrqUOr48C+rkbg3adqWwmvgJ2wJXC7Upr8irzzBH2HruJkZnR+Fw7wocpEmoXLDeoHk3Vk+ZCIbOM62BqEYOBrtJI7YkBDo/hcFc6ozgsUUGsCXbiBLfZrIMKq7SnP0VpnPQirV+c9thFlonSA8icK1yqzz4nAjlxISefE1CGb1B/fmJsgeeTjDsE0zCAIzkXp28ispMIXRUo040oVMExQDLaZPppXRFuX5BAO1JhF99YIq1Dd6gqdrBzazmFAHGF21cc+zEfF/KbELfIRjUGOHtv8gVZrCF5WwFRZrSHstArXpZKZsFr+sURqOWuazP+IrKgOpbUykvhardR+dzbiNvAc7/pBMC99Iqsr0gDrxsJHEL4fkWbNEp8U1+PnAVvrjQozhDt3dkZ/XlBc4WKd25SKbVgU6FJcFH+QT3gmpGmtkJN5L5CkMm8gAR4tGSxl6i24qmwOc4nY6k5El8jfXd2vgsuwYuf9qGOt2TSManRqjLv1bZ7nDS2vMKltI+A6WjDdTz748E42tQujJV/hyM442joSb8Ic2YMDUH39u9HVGaeT2n81NlibbookZhNM0MDDeJTzys/wxO0bZ7Oz9NaBdIw6rrtqEvbAZtSXrqUl7QZf1Tzws6biVdZRQLsfen6aepxAV7KHilMXkDnesgQQWzQDylVdYm8D3e4qAhQmzlytNOeP8dSYQvoLeOhiNCgj0KzyoU1oKW76UjyFUnqxA8fm1r45e6WkjA+EP9tPtoa/NqJzlYYyir1+s1aJT4886Kkztvu6vumokcr0rGJCYhjj9Icv/zt4mbALq6v2Akye4pAlKCavfPeWe9sh9P1qetqjM4Khy9NVlEBhKqN/cez0H9RY9tjeLud+nXKMeqIm+euMtOA9IBhKotpSna9MjTsmGePU4uRmQ+MMmA2+eFj+Id3XPlb8ey3UBCHVNoF1xso16vitrZgE4S89F6SsVwLzX+9Zcb8e9wjRb9hJq0ikcvYm/fANqcEnodOi1P6RYeG+RbhBbPYpXSzpk/RdTNqenhcLsdYHX63arWir+shSN2bY5KN1caQfJWX75nqey/9KBa7e0bYhGoxPiK478e2BW1ED1YStqDAnWb/PAajh1f9A2gP/+Y4KrH/Yt3/VuB3r3D+JtT/i73/AKN7fiZtMVlbDWq+urfkaG2xs4muT9TAX7HdWspWm6vH9achjb5x3IILk9NZy59IxfA/UNHPb/JS77P03TJRXE8rPiXbGgdpPd8e1y+GbejAZgHWiw2kUMBgcUtbA1SwoSpsEYAL5/8AjMjAuA==
+sidebar_class_name: "post api-method"
+info_path: dev-api/easydmarc-api-dev
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Downloads the seed list as CSV."}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/dev/v1/sender/inbox-placement/recurring/seed-list/download"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Downloads recurring assessment recipient email addresses as a CSV file with a single column.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"X-EasySender-OrganisationId","in":"header","description":"Scopes the request to the specified organisation.","required":false,"schema":{"type":"string"}},{"name":"X-EasySender-WorkspaceId","in":"header","description":"Scopes the request to the specified workspace within the organisation.","required":false,"schema":{"type":"string"}},{"name":"x-request-source","in":"header","description":"Caller-product scope. Required on Resource Registry domain add/delete and on read endpoints that source-isolate per product (search, count, composite/search). Accepted values: \"easysender\" or \"platform\" (case-insensitive).","required":false,"schema":{"type":"string","enum":["easysender","platform"]}},{"name":"workspaceIds","required":false,"in":"query","description":"Scopes the request to workspaces within the organisation.","schema":{"type":"array","items":{"type":"string"}}},{"name":"workspaceId","required":false,"in":"query","description":"Scopes the request to workspace within the organisation.","schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"required":true,"content":{"application/json":{"schema":{"type":"object","properties":{"recipients":{"type":"array","items":{"type":"string"}}},"required":["recipients"],"title":"InboxPlacementSeedListDownloadRequest"}}}}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"Successfully generated the seed list CSV file.","content":{"application/octet-stream":{"schema":{"type":"string","format":"binary"}}}},"201":{"description":""},"400":{"description":"Request is invalid."},"401":{"description":"Request authentication is required."},"403":{"description":"Request is not authorized."}}}
+>
+  
+</StatusCodes>
+
+
+      

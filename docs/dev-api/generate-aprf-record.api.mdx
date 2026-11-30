@@ -1,0 +1,72 @@
+---
+id: generate-aprf-record
+title: "Generate APRF record"
+description: "Generate an APRF TXT record for a domain, an optional DKIM selector, a RUA list and an optional SDI declaration"
+sidebar_label: "Generate APRF record"
+hide_title: true
+hide_table_of_contents: true
+api: eJzFV21v4kYQ/isr90srGUyi9gvRSSUhOdFrchGQthJKo8W72L7YXnd3zWEh/ntndtfGBhIUqVIjFPwy7/PsM8PWY1yFMil0InJv6H3mOZdUc0JzMnqc3pH5X3MieSgkIyshCSVMZDTJfRQQRoumZPxlck8UT3mohYRXZPo0ImmiNEixjuRsPCGMhykFJ+jR90TB7fWEgf/I+R8VcjU1bkGkAOmMay6VN1w8+57k/5Rc6WvBKm+4NbeJ5KCuZcl9LxS55rnGV7Qo0iQ05oNvCjPceiqMeUbxSlcFB59i+Q0CRz8Sg9EJV/g2o5tRxO9VSzIvsyWXIMk3NCtSePTLYDDwD2o4jzkB5SQrM0IjTsSKaHgUUnBMkpxkSQq1geRypshi8NxbcR3GhOXKJ4veBdxLkVlxbwfGTcFbUSgtkzxqR1Ff9UORoUrdiveVaqkL7zCDTj+JFkSFUBmThcOCFldEZInGl0W5hHxiaLt7GYo1R2+Ew3fVGMLIZElHjEmulC1yE80C2lgIqdWv7Vyg2S5+KiWtINBE80wd57XDrFlyvqsxp4yfKcwsiQCFvUm+EraaCMCz5fzbBLEH46L21baACSXayCPEZxDyoZbr90GtDhTrczq1RwGMWDOqELkr7eVggF/dznr/2fGwYT7AwfwQNC1E3lLLyzSlS9SzR/kEWPsvFPLvv1j/r7zqn/QwN5Y/4gGYbq/+B03LD+qvPyFhri+uCDTuEwSXajE8Aeor9MKlFLKN47fw/Ub1Ie9T0XWb/YVXNflkgCLgok5n7iez2eTh88v4YfYyvb35Oh1jZLXkWesTgJEsRAooZCQuM5r3JAAei9O4A3tURifz6RobyajMAJWKlIojvQBRNuYPMqCMJXacPHZqcswI2MsMzDI7bM6mNO3IE/jE4jsGs0o2jv2wnRAgdAPyzI4OL/ZlX0OX/cHZva+Lc/rkm7PROSgdTHcR2iDpTX6wjOAI4udTnHBNGWl4BGQuL49lnnLIOMTAsb23OfiqLOnysJR4M1xsvSWnEsl18bzDeCh2fuEBvsjvQryWBUYJgzwWOOoLoQyuqY7hLmB8HawvApiCvdQIB3jOg3ohMCwq13YH2HqlTEEp1rpQwyDQEDotkj6nqmIZlWGfQmue99HNkNQsSq5NjKMSvTZ4QENHaGh2oUqUsPmEmD6A4ZXnAFIcbxSMAGaBQTE64wLUXBF8d3EnZEaBbb3f/jT8snzH/8dsNGx9TsPvuMGuIdlP91vUbc0J7a3HrTZu++jweHvD6KwR3fH+5kx3k7qexZ2B25m3bqgm+AKr5RB+C30e34+mN7CjTsiPAJ2fQA/BYTt30R/0B0f93Gs94sYSGuWxCA3x1OsoTkcamumYmyG1V4O3Xdjt4eZGzwagG5lI3xEMkiwKUK5fGApa0vA1kqLM2Y1ITdI/3Jk/pI9Uz/lGd6LAguDZAcJtRdmA1Wztsl6dOxXY7mf//7DoOwxqyCcoUgTVzhV060gAGJCvsZFmI22IAOsAVABfDRkAhmKkD1DZbpdU8SeZ7nb4GDAtK/szYU1lYkc18JHfoG3hpqd3Y4vRc7S6tiP/eCna+bXGCDig0O/Kthnu8esMD9/S/U7JBEMdSb/jSYH/Zh2zFTPUZJ5tvZTmUWlGsGdtYsdplzAOjrvJqt4k8qoVIZTHSMyRt6BEvkvF8BiEC8b/Bajxz+g=
+sidebar_class_name: "post api-method"
+info_path: dev-api/easydmarc-api-dev
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Generate APRF record"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/dev/v1/dns-lookup/aprf/generate"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Generate an APRF TXT record for a domain, an optional DKIM selector, a RUA list and an optional SDI declaration
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"required":true,"content":{"application/json":{"schema":{"type":"object","properties":{"maxAgeMs":{"type":"number","example":5000,"description":"The maximum age of the cache in milliseconds [0]-fetch dns, [-1]-from cache"},"domain":{"type":"string","example":"example.com"},"selector":{"type":"string","example":"selector1","description":"DKIM selector to scope the record to; omit to publish a record covering every selector"},"ruaAddresses":{"example":["reports@example.com"],"type":"array","items":{"type":"string"}},"sdi":{"type":"object","properties":{"header":{"type":"string","example":"Signer-Info"},"separator":{"type":"string","example":"^"}},"required":["header","separator"],"title":"AprfSdi"}},"required":["domain","ruaAddresses"],"title":"AprfGenerateRequest"}}}}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"","content":{"application/json":{"schema":{"type":"object","properties":{"domainName":{"type":"string","example":"example.com"},"recordName":{"type":"string","nullable":true,"example":"selector1._aprf._domainkey.example.com"},"recordType":{"type":"string","nullable":true,"example":"TXT"},"recordValue":{"type":"string","nullable":true,"example":"v=APRFv1; rua=mailto:reports@example.com;"},"errors":{"type":"array","items":{"type":"object","properties":{"key":{"type":"string","description":"Key of the message","example":"MISSING_DNS_RECORD"},"message":{"type":"string","description":"Interpolated human-readable message"},"args":{"type":"object","description":"Arguments used to interpolate the message","additionalProperties":{"type":"string"}},"recommendation":{"type":"string","description":"Recommendation on how to fix the reported problem"}},"required":["key","message","args"],"title":"AprfMessage"}}},"required":["domainName","recordName","recordType","recordValue","errors"],"title":"AprfGenerateResponse"}}}},"400":{"description":"Bad Request"},"422":{"description":"Unprocessable Entity"}}}
+>
+  
+</StatusCodes>
+
+
+      

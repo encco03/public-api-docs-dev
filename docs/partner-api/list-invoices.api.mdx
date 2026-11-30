@@ -1,0 +1,72 @@
+---
+id: list-invoices
+title: "List invoices for an organization"
+description: "Retrieves all invoices for a given organization."
+sidebar_label: "List invoices for an organization"
+hide_title: true
+hide_table_of_contents: true
+api: eJytVVFv2zYQ/isE97IBiuVke/Jb2qZFhhYrshZ7KIKClk4yEYpUScqLa/i/7ztKsq04NbJhfrFIHu++u/v43VaWFAqv26idlQt5R9FrWlMQyhih7drpAovKeaFErddkhfO1svq74hszmUnXkk+L2xIOjA7xdriGw1Z51VAkH+Tiy1ZaLGB07AK3MunpW6c9wUH0HWVSM5ZvHfkNDqcIbx7hzSozwSFu38AwFCtqlFxsZdy0HCcgGVvL3S7bhza60XESsVImnA/5QT3qpmuE7ZoleeGqQ2GiE55i5+1z4Xt7hL/neKF1NqAoOL+az/lvGuU9KnfsW+4y+dv88tTws1VdXDmvv1MpLgSqrYwuUQ/R6BCQsOBzslEXfXGieyDbu/v11N1b55e6LNHZC/HHcU1LhwSti2JJxsErcoVbgZZGm9JCylR0XsdNaq7jsFf4vOd6L0l5WPEK6UdVMwPkK20MI0yw+zRxCoasHLOnpphIE1dY5OvLfAgWcn3gVCC/HgnVeQPLVYxtWOS5avXVjFTYlI3yxaxwzUkv34PDkhGN0P/krvVteZUgX3ccfd9E9n3i5R1ZJj2JjevwMgoAC32ZRfekAyMx2NdQk2z4QOUbFbH/+1+fuD3LM/H/nQ++/6Ib2SQM7o9N3McfNjJZGfd3KpNuWqMLvCJ8j0xMjPk8aUaniqNelLTOPSnThHy/mbfeRVc4k0NDrC4vCmctFTFnryln7KeQ/Tmj6T/AEe8qbRjg+JVJvD7NCPp/5FJVIBt97fvDt6cbu0ThJ2XiPW0rl0qgYwpxA8RvPlzfvRYfez6K64+3CMA07AlxOZvP5ic0gRXkoSJPtqAkoiOfFwKw15pvT4QMumtLcAgmWfpslFU18cPTXiz715MJ3CKNPTg0KsJxw0qM8kVVpL4MarcHjtPpU5m+EuT8eGFcnbI+Y5jrps7ZbtZCV8EoVTzU3nW2fO2MA+3kT2/TD2fKxE/0GCcouLitCxFZHaFMyjedNdOqPC3sNqWK9/XfJtbA7Ah0OeqnkzamrLeD9nyR68t+eqVuSabEQa5WyIBtttulCgTW73a83Q8PVqVSB7U0R8Plh+h/vhvm0C/izGB7FvADbZ4bpRgGHRtLFuGXA3nhjDuDZJysBwD3vPCaEfRT4SD0725Ye9RU6vZSs58k+yNlN0euexUQw8sX6b2LJ497hJVEJBXjWVf/n1r14XjBOvjDgHv1HG/UXtn4Ndnu7iFJ/wDVklDk
+sidebar_class_name: "get api-method"
+info_path: partner-api/easydmarc-partner-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"List invoices for an organization"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/v1/partners/invoices"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Retrieves all invoices for a given organization.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"organizationId","required":true,"in":"query","description":"External organization ID","schema":{"type":"string"}},{"name":"limit","required":false,"in":"query","description":"Maximum number of invoices to return","schema":{"type":"number"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"List of invoices"},"401":{"description":"Unauthorized - Invalid or missing authentication token"},"403":{"description":"Forbidden - Organization does not belong to the partner"}}}
+>
+  
+</StatusCodes>
+
+
+      

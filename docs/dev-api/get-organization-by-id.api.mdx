@@ -1,0 +1,72 @@
+---
+id: get-organization-by-id
+title: "Get organization details"
+description: "Retrieves the organization details by the specified ID."
+sidebar_label: "Get organization details"
+hide_title: true
+hide_table_of_contents: true
+api: eJy1Vttu2zgQ/RWC+9ICji07cevozW0u8ALdFo6DBTYIFpQ0stlIpEpSTlxB/94ZWkkk20iyu1i/mJLmcnhm5pAVT8DGRhZOasVDPgdnJKzBMrcCps1SKPlT0EeWgBMysyza+G+2gFimEhI2O+vzHtcFGG84SzDOEtzXlvOnDb7t8UIYkYMDY3l4U3GFD2jbzuLNDPwopQGM40wJPS4JWSHcCr914V4r+aMEJhNQjsAYptM95Ohl4xXkgocVhweRF1mT9u8Pk9HxMIlTiCZwmganIxGMR9Fkgi5uU5CVRT7Uktf1LeGyhVYWLAUaBQH9dfF8PUSYaThNmC3jGKxNyyzbYIpYK4fAKYwoikzG3m/w3VKsqgW6waKj7xA74tEQ205ukcikZdPg/bdEvZGeutcU77W8f6DVq6mmMRrNVNynuLEB4SCZelpSbXKBK57guyMnMeVuZXYzLtDIOgzN7leg9tv4XljW5OiAGAWj8VEwPhoeL4ZBODoJh+P+STD5izCVRfK/Y8qEdaxJdBjYx8VwGB6PCdj4w0cPTN8rMNcWzOwtPWCp7L6HZsmhojAfrpO8RJ+XpkRhK4uITGlU67o9vDfUmU2jtOva5rO7BZwxJ51PfLXSpiMhOIIU/iQY7o/dtRKlQwf5E4fsCFtpLTKJWzQsl9YiF4y+U+tvR4w5fQeK+3DH++EutIlkgqPiY9kyTWUs0Zvh0PmAKAIYgq0l3COJ0nZb24c9eUUclHYs1aVKvPnodN98oTX7ItSGzZFRbB+LaOZIG8tkLh2DhxggAe8/PqRFMxQXo0TGrsCssfLnxmjDiUMLcWmk23gR1kTNCJe3da/iEQiDLUBPVAyxJKXuILdUJRTxlW503us6anPIBwmsB+vhoM2GHVRdfa9Jjj2i7SFQmgxdV84VNhwMHM1JIfsg7CbJhYn7IucE5RHzFYniVvc+eazTknI/9T4F2uv8S1B0OAHb6NIw4UV42wOs3GmPx8OCYjVk9JrFxePg//7ngliPXsj/z2I8qf1rHr1OGqqlVKn26Zu5OUfizr5M55/Z9NuMvcOKvEcvYntLxbAf9IM9gp69vpURHkTe+UzHZY6sPAo2HVci9hrYnNxPbjTTnTo+1y/WOW304SjTS4/0BcOBzJcDsusXXr8iEd8tDU3JZ51h84b8twv/w28icwt4cB0UREihrcuFaqG8BHfwJrPLQvV8IP+He1BTIIfYBkUmpNcDv+eqmZMbTLumogxJ/jqj1ePhzm0IW3+FOyKvqoqEhWuT1TW9RlEwNMK4XAsjtyqMA5VIS2uczlRkFl7Y5Lt5o9Xv2VvvBwd317xEraJdiaykJ1zewWb/elejzvAViMTLTNUYTXEmC9dy37sQ1W3ZuTynWRDd0dsZHB/9IDQk0lssSAHq+glpcyrc4kHzCzdLy3s=
+sidebar_class_name: "get api-method"
+info_path: dev-api/easydmarc-api-dev
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get organization details"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/dev/v1/organizations/{organizationId}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Retrieves the organization details by the specified ID.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"organizationId","required":true,"in":"path","description":"Unique identifier of the organization","schema":{"example":"org_68231dcfeb8e9f092a052b88","type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"Organization details retrieved successfully","content":{"application/json":{"schema":{"type":"object","properties":{"id":{"type":"string","description":"Unique identifier of the organization","example":"org_68231dcfeb8e9f092a052b88"},"name":{"type":"string","description":"Name of the organization","example":"Acme Inc."},"createdAt":{"format":"date-time","type":"string","description":"Timestamp when the organization was created","example":"2025-05-13T10:24:15.408Z"},"updatedAt":{"format":"date-time","type":"string","description":"Timestamp when the organization was last updated","example":"2025-05-17T11:35:15.567Z"},"ownerUserId":{"type":"string","description":"User objectId of the organization owner","example":"user_68231dcfeb8e9f092a052b88","nullable":true}},"required":["id","name","createdAt","updatedAt","ownerUserId"],"title":"ShortOrganization"}}}},"401":{"description":"Unauthorized - Invalid or missing authentication token"},"403":{"description":"Forbidden - Insufficient permissions to view this organization"},"404":{"description":"Organization not found"},"429":{"description":"Too Many Requests - Rate limit exceeded"},"500":{"description":"Internal Server Error"}}}
+>
+  
+</StatusCodes>
+
+
+      

@@ -1,0 +1,72 @@
+---
+id: create-organization
+title: "Create a new organization"
+description: "Creates a new organization within the partner tenant with the specified name."
+sidebar_label: "Create a new organization"
+hide_title: true
+hide_table_of_contents: true
+api: eJy1Vltv2zYU/isE97IBvkhKnTp6c91k8LAuQexgwIJioCTaYiORGknZcQX/951DybFku8mGdXlwbPJcvnP7DiuacBNrUVihJA3pVHNmuSGMSL4hSq+YFF8ZXpKNsKmQxKacFExbyTWxXDJp3Y07NwWPxVLwhEiW8wHtUVVw7dRnCViPnfXbllUQAWMgbLk2NHz83KOa/1VyYz+oZEvDyv0UmoO61SXvHeFt2yIq+sJjC0iYBfg8McQqEnHCkgT0ezRWEhBbtMqKIhOxUxt+MWiqoiZOec7wm90WHIzX9hCixjis4AZvMbaWlLFayBVI5ez5Vy5XNqWhH4yPkf4GWkQtXZ5UNwP8meVFhrYmMQjNZDygO4RbSqu3U5W85S44djatVUkMuuecEijkbH5LLvzLy75PWFakrB+QpdI5sx1ED3N0JeSLq92u16rJY50NKJsV1ilMT2u829VKplDS1DkMPB//vVLMulcSYso45sYsyyzbfr8aiuRcSrtwHqSATiQiAX/Y1frN8sHFn5fj4MJP4iWPxvxq6V0FzBsF0XiMFf1W5/znTqlzNXFpaYoY0gTO+laAy94bHhcgZCyYJpuUy9Nu2TCzr0cHROAFo7436vsXC98Lg3ehPxq888Z/IKaySP53TBkzljSOzgN7v/D98GKEwEaX7x0wtQHqejBcz/5JDxgsu+uhWXJ2kpy5jvMSdL7dBtAF0MosQlFktON5EhiJa5R2Xdv57IbQGr15qrQ9M3nvPO902GZyzTKRkIZuyYGGSZ/cN4AOp0QYkgtjIEkQP/CH06bO+plRfpCstABHfAUjfbJ3Bpp7I3iPg1UPMDD1E5e1uYtTczdKRwJYXDpbplwuRSxAm8BIO4NALEj2dcI6BTLOaHB1anShFPnE5NZFCylwgaN6JnJhCX+OYYdwF+PofAYhL5JlZM71GjJ0rbXSFBNueFxqYWF/PVZUYaQB7rZdr6IRZxr6BX9h5dgKt16H+QyWFHKeKlyZhTKOvRiSLx0mfD1c+8NugOgQERjnr9QZSKbWFiYcDi0OUSEGnJltkjMdD1hO0fUe4xwZsybFDw7bpERXL4OBhk7G4mcuca9zslWlJswxdF1CUh5VF9E5F6DWBN9rvtzsWeGX3xeY5egV///OxssqeEuj13GDtcNNcn94glzvx3q/91vMe7SicVeCASGXyuFvpvIaMv/x0+R+SiZ3M/IjVPAn0MRy1bn0B97AO8nwQeuujGDNOeWPKi5zSOt+HeAyZLFtgXtRQ8boNMKhAWKVI87nfqZWDukrgkORr4YoNygcO0YsflppiDqZqgy6PaQ/3Lg/uGOZXfBn20GBGcUWzplsoazfCGcemcdpqA77/rs/TZvCW4A8LDImHPu4VFTNuD0CmDXWykfOPR7RFCcTZKoqYoY/6Gy3w2PoHL2tX7JrpkVN9Dj7NOUscaNf0Se+da80F1t/gUhQPCsR0cm7Bnmj1pjApBX2Vdk2edzdzrHFo+YpnddtqtkGDvEzpO6JXoeEb208q2jG5KpkK5StbWIVWXcsj4bKRdVcAaW2EEJ6nMQC2QFS1GtCaQj/Mxj/Gx7MSUQ=
+sidebar_class_name: "post api-method"
+info_path: dev-api/easydmarc-api-dev
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Create a new organization"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/dev/v1/organizations"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Creates a new organization within the partner tenant with the specified name.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"required":true,"description":"Organization object that needs to be added","content":{"application/json":{"schema":{"type":"object","properties":{"name":{"type":"string","maxLength":128,"description":"Name of the organization","example":"Acme Inc."},"countryCode":{"type":"string","maxLength":2,"description":"Country code of the organization in ISO 3166-1 alpha-2 format","example":"US","minLength":2}},"required":["name"],"title":"CreateOrganization"}}}}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"201":{"description":"Organization created successfully","content":{"application/json":{"schema":{"type":"object","properties":{"id":{"type":"string","description":"Unique identifier of the organization","example":"org_68231dcfeb8e9f092a052b88"},"name":{"type":"string","description":"Name of the organization","example":"Acme Inc."},"createdAt":{"format":"date-time","type":"string","description":"Timestamp when the organization was created","example":"2025-05-13T10:24:15.408Z"},"updatedAt":{"format":"date-time","type":"string","description":"Timestamp when the organization was last updated","example":"2025-05-17T11:35:15.567Z"},"ownerUserId":{"type":"string","description":"User objectId of the organization owner","example":"user_68231dcfeb8e9f092a052b88","nullable":true}},"required":["id","name","createdAt","updatedAt","ownerUserId"],"title":"ShortOrganization"}}}},"400":{"description":"Invalid request parameters - Required parameter is missing or invalid"},"401":{"description":"Unauthorized - Invalid or missing authentication token"},"403":{"description":"Forbidden - Insufficient permissions to create organizations"},"429":{"description":"Too Many Requests - Rate limit exceeded"},"500":{"description":"Internal Server Error"}}}
+>
+  
+</StatusCodes>
+
+
+      

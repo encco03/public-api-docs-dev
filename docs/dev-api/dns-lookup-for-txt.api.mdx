@@ -1,0 +1,72 @@
+---
+id: dns-lookup-for-txt
+title: "DNS lookup for txt record"
+description: "DNS lookup for txt record type"
+sidebar_label: "DNS lookup for txt record"
+hide_title: true
+hide_table_of_contents: true
+api: eJztV9tu2zgQ/RWC+9ICji/ZtAUM9MGNnSKLJi5spS1gGAUt0bYaSVRJyrVhaL99Zyhaoi0l8QL7skDzEEviXM6cGQ6Hexpw5csw1aFIaJ8O76ckEuIxS8lSSKK3mkjuCxkQvUs5bVGRcslQ+DYA8SBRn4z0jZDeVsN6yiSLueZS0f5sTxN4AbmYbQcrfqdAQPKfWSg5aC9ZpHiLhuj3Z8blDlaP0XhrTkA1jLOYsBUnYkk0fPKZD//DhMRhFIUK8CWBIrPu/GLJtb8mgKpFZhc9eJciLsTBtoKfmNH+nvIti9MIgL3pdrstakLr0ySLF1zSPG+VuAMRM8DnotYyOwXdYPjw1PZFTEsPSsswWYGHOVpUqUgUV6h32e3iz3H0oAeRaZ5oXGNpGoW+ob7zQ6HA3nFsHYjFD+6bNEhMlA4L8zaMSs4CaUHMUcQWiNhmo56AQpkgI4cEeN88WxZtsNEcdA4hsl/o8wwfIOkYVUdWZzO6ea/SZQ8y7kdZwPvf4a29EmJV8vs3iyI6b81o8fVChZpfbLgMl5ay92zhB3zZu/zz6g2dz8uMMCkZphDkY1UnCGrhwGktPYgbql3xwIFOCmkMACCNl2YTPJ8cG/P/nqnc3SWzMiy0EGpTHtAhJubruGAin4POhkVhwIoImyiu1pur71yauZRCqhd9xFwpaDWqaH+whh2x8vYCGU/4fuS7ps1XBwKChyjrmNq4p+zzeeacL3WzbXqaMoRZeXAS96VUurOLqPqLyQQ8P8GpXf1N6PmEhslSNJOJK7+ZPJfJE127852CtVQ7ZoaJqixNuMoi257MGT/VTGdP1Lkya/XeZMeo4wNy+nB9PZpOm9pWyRWHOQRhV7L34+HAG5gH72b8cD+ER+/2bjR+8OBpNJmMJ/A7HU2+3AxuP6Hct+H4bnB7jxG+hHjgllDFRtGobeCGCR0C/RoicRJsR6YmL6X4edT03nWvum/fwSAEf6cZrMYwmChaVSk7Z8dxply0TQcQFgn4uGoauz6wgEzAOahTI3NVl7kXmtyILAmMxOVlXeIhgX3mY0nCeU5GCUDYmaqGcTWT+IK5X3Amgb/+bI4joWbYTGdmCC/GagQP0/Ra4LC94sWArdfw0gn4prPpdWDWvSjo7GgzgCsuN4fpO5MRiK61TlW/09FISBq2OVO7IGbSbzMY0+YVpCmOk0Vb+GCADTL0VWYbDdVy/ZEneCPgZCcySZiPMRMtHnlCMoUHAAMjMMPCeHEYldGWjbxlH+D+EDMYsuhfXz3kdPGM/39no5yTX9JoHblx+/GhfEZA3PBuMLkmg8+35BVk4DUWIbBdUNFrd9vdGkGV1udsASO8UR4KP4uBlUPx4qDPiinTXj1KNVg9zmOVPztnb6ECVgbpM4KdMF51UK6dmjazYP7jSmINX4tIAE30jxvzZ5qT9vhWH6FAQlKhdMwSB+WT98VTGvbVXeblS6ZNhAYMnTTCrZ9bEva2/qEn8A2S30NH5R5AXcANNb0GqCi23y+Y4g8yynP8XFzZcG8EodmaQfOs7cL9b2+hjbGZU9i9JUNny1CM4mX0fKivJrZrvibPuyo7auVoji8yLO4fM+z4a84C053smEAHsLtT7WjVLqW527A+jnBXseNNfLIF3SOQJTvHNmTOSHjYSyB7B+imt+CRlOf/ABs8svU=
+sidebar_class_name: "get api-method"
+info_path: dev-api/easydmarc-api-dev
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"DNS lookup for txt record"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/dev/v1/dns-lookup/txt"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+DNS lookup for txt record type
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"maxAgeMs","required":false,"in":"query","description":"The maximum age of the cache in milliseconds [0]-fetch dns, [-1]-from cache","schema":{"example":5000,"type":"number"}},{"name":"domain","required":true,"in":"query","schema":{"example":"example.com","type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"","content":{"application/json":{"schema":{"type":"object","properties":{"domain":{"type":"string","nullable":false,"description":"The domain name of the TXT record.","example":"example.com"},"raw":{"nullable":false,"description":"The raw TXT records.","example":[["v=spf1 include:_spf.google.com","~all"],["google-site-verification=abcdef12345"]],"type":"array","items":{"type":"string"}},"object":{"description":"The parsed TXT record object.","allOf":[{"type":"object","properties":{"records":{"nullable":false,"description":"The raw TXT records.","example":[["v=spf1 include:_spf.google.com","~all"],["google-site-verification=abcdef12345"]],"type":"array","items":{"type":"string"}}},"required":["records"],"title":"TxtRecordObject"}]},"validation":{"description":"The validation of the TXT record.","allOf":[{"type":"object","properties":{"errors":{"description":"The validation messages for the DNS record.","type":"array","items":{"type":"object","properties":{"key":{"type":"string","description":"The key of the validation message."},"message":{"type":"string","description":"The description of the validation."}},"required":["key","message"],"title":"ValidationMessage"}},"warnings":{"description":"The warning messages for the DNS record.","type":"array","items":{"type":"object","properties":{"key":{"type":"string","description":"The key of the validation message."},"message":{"type":"string","description":"The description of the validation."}},"required":["key","message"],"title":"ValidationMessage"}},"info":{"description":"The info messages for the DNS record.","type":"array","items":{"type":"object","properties":{"key":{"type":"string","description":"The key of the validation message."},"message":{"type":"string","description":"The description of the validation."}},"required":["key","message"],"title":"ValidationMessage"}}},"required":["errors","warnings","info"],"title":"DnsValidationResult"}]},"queryStatus":{"description":"The status of the TXT record lookup.","example":"SUCCESS","allOf":[{"type":"string","enum":["SUCCESS","NODATA","NOTFOUND","TIMEOUT","ERROR","SERVFAIL","NXDOMAIN"],"description":"The status of the A record.","title":"DnsRecordStatus"}]},"timestamp":{"type":"number","description":"The timestamp of the TXT record lookup.","example":1704067200000}},"required":["domain","raw","object","validation","queryStatus","timestamp"],"title":"TxtRecord"}}}},"400":{"description":"Bad Request"},"404":{"description":"Not Found"},"422":{"description":"Unprocessable Entity"}}}
+>
+  
+</StatusCodes>
+
+
+      

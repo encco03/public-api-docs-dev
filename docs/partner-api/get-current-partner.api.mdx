@@ -1,0 +1,72 @@
+---
+id: get-current-partner
+title: "Get the current partner"
+description: "Returns the partner the credentials belong to, including its billing-management type. Use this to discover whether the partner manages customer plans itself (RESELLER) or may only provision Trial (0 cost) plans (STANDARD) — this endpoint is the source of truth for that flag."
+sidebar_label: "Get the current partner"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVs1u4zYQfhWCvSSAYjlpT+nJm2SDFGkbJE57WCwCmhrZ3FCklqS88RoC9iF66evtk3SGlGwr7qYp0GN9McWfmY8z33zDNS/AS6fqoKzhp/wWQuOMZ2EBrBYuGHBxLB0UYIIS2rMZaGvmLNiMKSN1Uyj8UgEXlNY4PqqEEXOocD8LqxpG7N4DWlFo1rJCeWmXaPbTAtCyG7hKJz2TjQ+2wolaC0SDxkGX7OD24u7i+vri9pBZ2rti1ugVq51dKo/42dQhQHYwZtL6cNgdPribTn45n9yeH7KvX/5IOMAUtVWIT6Wrets4CcyWLLgmLFhpCZcIrNRiPuIZtzU4QTG6KjBKcwhnjXN4wZsEHHfgFUQFAZznp+/eZ9yBr63xgJ9rfjIe098w1tPXxBgtS2sCzpMBUddayQgk/+DJypp7uYBK0IiCjXbt7APIQJAcwQ4qYVDFzh4fHGYK9+xDaoz62ABTEUupEByFZYsVD8GTqGpNdrq5h+OT73mbcYMheJ0XpAGmZ8XoxEsOJhLX70A2ToUVueg2TaOH5yF9s8/AyhbPHYxYT6R+xnfMo13Kbejnv375s2MRLlRIwiX4H1lPqN3Tr+OiMEUEgvzbcryp507gPbCa2IXwq/OfJ7dno0EUkEygdQyN0PrXEim2H2QwTYULOIFuhCt4tj2HhAwqRFs3OwFs37ct7frYKCQfHVZ0LKZxGOp9AzfOlkrDbye8bcnKD+Pj/YTcG4H1ZJ36DAU7YldmKbQqYvkq70k4aJ2YlliNjH8Ew8me75NOd7W07YQqq83WfAbC4aXoi3CJOdVcjwvddNAINJbkwnY1G68UFviRL4/zPnl5vKsHt0y1u+aN07hnEULtT/Nc1OpkBJiXohJOjqSt9gh9rZYUyy3mO6rJVHZvItZJQ343OSPbe1YuwZDIAFuhGjEhJXif4sGaZ6EiwNEFHuuCkXWDt9ZVAsWC//T7lOpl9oL/f2djIzb/dCIbuMHzffa2EpUmMl5q+ympU0XKppLKdZSJjLgfJKMRcicXBSxzB0JXPt9M5liCwUqrcxQ/o4ojlE+DepiT1XhnnI8u0zqhSYMomJE3p5sRVlUlFCFI/3iXskSJgYeUHzo9nIi18DxMNKdMaWMIujLalDrriTu5uUIHRMNEiOPReDTeownuYg5KwPaDLYs6Vc/k0x35sW4uTBfCpDsNUtxncTgQu65rZyhgDFRsyShWAQ1Xo677CBnzktR9CxxXh6UyrBK889ORtvN46xc25qqa57RvVEcdmwn5OHe2McWZ1RZpx797G39R/cIUnsIABQW3RpHFW+2gvISQumpq1DvNZRDO9ba9/v/4+cbjpyvagIHP0awylNqY0HUnqO/48njbMDwn3SX1XSAUWl2vZ8IDlnLb0jS+L9wqPZOWAmHPqCBI2vkCsBO6qMKPsIr9X0JNyo2NoyEUe0+gdlflLy9IfsRQ7TZqs+kimyVhVju2kxCwrvhZLHn2rL6zDljUEU7d6G9N/XeCldzRB0nhNx1uBLQ/gY8KEx5C3+bbvwDtYSdp
+sidebar_class_name: "get api-method"
+info_path: partner-api/easydmarc-partner-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get the current partner"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/v1/partners/me"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the partner the credentials belong to, including its billing-management type. Use this to discover whether the partner manages customer plans itself (RESELLER) or may only provision Trial (0 cost) plans (STANDARD) — this endpoint is the source of truth for that flag.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"The partner the credentials belong to","content":{"application/json":{"schema":{"type":"object","properties":{"id":{"type":"string","description":"The unique identifier of the partner","example":"partner_123"},"name":{"type":"string","description":"The display name of the partner","example":"Acme Security"},"partnerType":{"description":"Billing-management mode of the partner. RESELLER partners manage their customers’ plans themselves; STANDARD partners may only provision Trial (0 cost) plans and the end customer upgrades in EasyDMARC.","example":"reseller","allOf":[{"type":"string","enum":["standard","reseller"],"title":"PartnerType"}]}},"required":["id","name","partnerType"],"title":"PartnerProfileV2"}}}},"401":{"description":"Unauthorized - Invalid or missing authentication token"}}}
+>
+  
+</StatusCodes>
+
+
+      

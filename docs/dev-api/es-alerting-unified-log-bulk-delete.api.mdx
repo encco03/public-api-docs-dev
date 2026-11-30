@@ -1,0 +1,72 @@
+---
+id: es-alerting-unified-log-bulk-delete
+title: "Bulk delete alert logs."
+description: "Deletes multiple alert logs by their IDs."
+sidebar_label: "Bulk delete alert logs."
+hide_title: true
+hide_table_of_contents: true
+api: eJzlV8tu2zgU/RWCs0kAW4pnZuWdk7RFCgwaJB5kgDQwKImx2UikhqTseAz/e8+lJD9qx62n3jWLiJTu4/DcF73gmXSpVaVXRvM+v5a59NKxosq9KnPJRC6tZ7kZO5bMmZ9IZdnNtYt4h5tSWkF6Nxk0pRsFWaXHo0qrZyWzEdRGSZW/jLJgFjqlsKLA0jref1xwjQ10/+m+E25+L3UmbfeTHQutXGu5wxUBm0iBj9ht471PgcIRLmblv5V0nnkTtq6UaUDBzIZBwk2CykqAfha5kx3u0oksBO8vuJ+XhMd5i2Pw5bKzH+KDsS+uFKk8Cb5Za43NlJ8oHT6fBPRrt3HadaayqfwO2CuRI4Ld0pqsSj1zhD1id41nZjTWtSEsxgoO5ywzhQBkkWVxHWQmdBC18MFAV2mU9sSAgMWg3FXO5AKSyB/WOjtzUth00mGpqbSnR1Eap7yM6w/nERukqSw9gExFjkP12WcuERMXYvKZgzK8KWH52dgC+7NUODjTEIAhNZXnRxHZ4VJXBdJ0wwtlcOOAP20yPVtnhNvnJNCOUNj5D6bIyqA7lBU72IW1glyAuMLtS479mE8L+SjEK2RPNQYYuzTZnCTWkLytgCg12kvt6ZMoy1ylwWr8xRGoxa5pk3yRqaeYWepVXslAicrCo1D6pmap1zmCvg1Uj8EUcHvlcxIbUAO8RMNDFtzVZ/mARJ/B5rLRdaVBQgbbv19c0GOb2uFkq+dOxFSyRErN6urKIg4zf170djUbh0xU4F37hh2mHGsRN7p/vK0LYW1qE8aq/4IKdJxMK6v8PPTsBPWISug/PlHIvBhTK6+PThzhHRr8xNBMQAUH+oWfYIcGMY2nvbgupbidFvWiS8eNaVh0V8PCSTttJ0Vlc2pc3peuH8cYUV6UKqLKzAr0h0gUnOC0SO8pF2qaLwPeQUUYVgElQztp/UFqmmiSzdGnmEC7cUhy8wL2KwekG9S2mUy2GkI6zeI9moNAkvKPD0MiPDng/zgbqyT/nkZnyw1FkGrkbl1d715FUVLKNtXw2Gb405IK/9kEqE1W0+C7/mtwd8UGtzfsDFE8hweKTE1bL7qILnbIXGvdVglqNShfm7QqwGBITV5XtEhDRTdNaaWGr9sxX8cas4FIeaWcCUgPCMaqGMckF5WhpycifRlbzJjsyuQGlPLf3oc/fBO5H8pXv4WCyKM0LoTeQEk1ztp5t6rW6FsSFuuWddTNqomeB5gY8wadeNmwsWiK6RGOphSFXqiTZja1JdUuQ1HRoTfKCkUyobKEicUiwYT82+bLJb2uez0VW4aGneQbs+DNU/3M8Np7yhc53x2nYeDjNafpdTJwP49tC9oTbawibKE5dtpr1ikYPXyjPYD28NX6pMT+j1vtjwJ/eIPzo1D/EtfbA4zu+TWwxWQtdVXz1R2SobXEzoVruTnobz/d09RJmotbYTLSsWJGF0v8hwf6vUjaYSaHdwueCz2uxJhka5vUbcX2pPxmzoVqam9rer6BEN0sSAxpYKOjtccOAxxwYfwrHyo0Wg==
+sidebar_class_name: "post api-method"
+info_path: dev-api/easydmarc-api-dev
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Bulk delete alert logs."}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/dev/v1/sender/alerting/alert-logs/bulk-delete"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Deletes multiple alert logs by their IDs.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"X-EasySender-OrganisationId","in":"header","description":"Scopes the request to the specified organisation.","required":false,"schema":{"type":"string"}},{"name":"X-EasySender-WorkspaceId","in":"header","description":"Scopes the request to the specified workspace within the organisation.","required":false,"schema":{"type":"string"}},{"name":"x-request-source","in":"header","description":"Caller-product scope. Required on Resource Registry domain add/delete and on read endpoints that source-isolate per product (search, count, composite/search). Accepted values: \"easysender\" or \"platform\" (case-insensitive).","required":false,"schema":{"type":"string","enum":["easysender","platform"]}},{"name":"workspaceIds","required":false,"in":"query","description":"Scopes the request to workspaces within the organisation.","schema":{"type":"array","items":{"type":"string"}}},{"name":"workspaceId","required":false,"in":"query","description":"Scopes the request to workspace within the organisation.","schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"required":true,"content":{"application/json":{"schema":{"type":"object","properties":{"ids":{"minItems":1,"type":"array","items":{"type":"string"}}},"required":["ids"],"title":"AlertBulkIdsRequestGateway"}}}}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"The alert logs have been deleted."},"401":{"description":"Request authentication is required."},"403":{"description":"Request is not authorized."}}}
+>
+  
+</StatusCodes>
+
+
+      

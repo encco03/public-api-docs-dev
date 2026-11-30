@@ -1,0 +1,72 @@
+---
+id: get-invoice
+title: "Get invoice details"
+description: "Retrieves a specific invoice by ID."
+sidebar_label: "Get invoice details"
+hide_title: true
+hide_table_of_contents: true
+api: eJydVU1v2zAM/SuCdmkBL066nnLrNzJgWNG12KHoQbaZRKgsuZJs1DX830fKdj6aNOuWSxyTfHzkI5mGZ+BSKwsvjeZTfgfeSqjAMcFcAamcy5RJXRmZAktqNrsc8YibAqygiFmGMQvws84DTYWwIgcP1vHpY8M1/kCXHgHdI27hpZQWMNLbEiK0oUMh/BJt22R6VEyKJpcuIRd82nBfF4TpkKle8LaNVmmMXQgt3wZqH+R6KcHWO8muXpG0Foptgvwt9ROlcIXRDhzZT8Zj+tpfRgZeSOV4G/HT8WTX70GL0i+NlW+Qsa8Mw4SSGfJhuXQOEzKyg/Yy7ch58wy6g/u2C3dtbCKzDDRi/dysKTMorzaeJaAMonrDEJahcl6D7fBOPy6DIuem1Bm1njtISyt9HdQ2RPAEH59IlASERTz6hX3yYkEjwc+lUlRLKJAAHUcrjszS9MMUpgjHYcrjDKq4msQ9NRf3c+TiZjVRLQkEthomrrQKI5feF24axx6cF4UcgXB1lgubjkTOic7A+xdp24l3HvielZR6JTUB7czKDWhaAGC1KS0TKTJynRqsfCfUMD6E1Tck6h9QoFx4fP/99z11PTmQ/98wKP5TEdFWGtJT6rkJ6aVXZLjCxl3+OLu7YGe3M3aEghxjFHW7a8VkNB6Nd5dpFXVbJgpPCAVfmrTMsSthCjEkNficesrW7+8qDK3bOq71S01Ohb5+VWYRmB5wjGW+iMlvVOC6YgdE+rywNLsXRhlsE/9yHT5oE8rfw6vfYkENKYzzudAbLG/Ar07isNPvGtCE4rDWT5/UXgePFOJCCRn2OpTW9NvwiCkq6v2kO7NhI3g03FZ6nK7vLI74EplTWNMkwsGDVW1Lr7vzR6uSSScSRddxLpSDAzUc3fWH9JgduJN7a3iGet9lxttWknNYxkpYSUz+n9XWX8VeHv1LoevN7AO/deNavF3rc3RzRUsitnfy3UYF1nvhsfPB455OQ9uusvWH+6lt2z8fx44F
+sidebar_class_name: "get api-method"
+info_path: dev-api/easydmarc-api-dev
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get invoice details"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/dev/v1/partners/invoices/{invoiceId}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Retrieves a specific invoice by ID.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"invoiceId","required":true,"in":"path","description":"Invoice ID","schema":{"type":"string"}},{"name":"organizationId","required":true,"in":"query","description":"External organization ID","schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"Invoice details"},"401":{"description":"Unauthorized - Invalid or missing authentication token"},"403":{"description":"Forbidden - Organization does not belong to the partner"},"404":{"description":"Invoice not found"}}}
+>
+  
+</StatusCodes>
+
+
+      

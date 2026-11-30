@@ -1,0 +1,72 @@
+---
+id: es-alerting-unified-enable
+title: "Enable an alert."
+description: "Enables an alert by its ID."
+sidebar_label: "Enable an alert."
+hide_title: true
+hide_table_of_contents: true
+api: eJzlVl1v2zYU/SsE95IAtuRsffKbl7RDBgwNkgwZkAYBTdE2EYnUSMqJZ+i/91xKcuzacePWb/OLJfF+nPt1Lpc8U146XQZtDR/yj0aMc+WZMEzkygU2XjAdPLu8SHiP21I5QZKXGWSVf4wy2kwfK6MnWmWPKupDtBROFCoo5/nwfskNXqCiMxw59W+lnYKJ4CrV45oclyLMcOblTBWCD5c8LErS8MHBPq/r3srIP/2Pwi9ulMmU6392U2G071C11mZK4BBvm9HdSETgWZgpRiCUDyzY+OpLJWMEzK4ZTDbQTkTu1Q9AvLPuyZdCqqPge+6ssWcdZtrE46OAfum3TvveVk6q74A9Fzmq3y+dzSoZmCfsCbtuPTNr8NwYwsNUw+GCZbYQgCyyLM1UjvZAo0VRBx8M6SqtNoEyIGAxKve1t7mAJHqPdc5OvBJOznpM2soE+itK63VQaXNwmrCRlKoMADIXOYIasi9coSY+1uQLR8rwpYTliXUF3k+k8HBmIABDeq5OD0pkjytTFej1NS80Bq0D/rCe6efXjvC7nMS0oxRu8c4WWRn0+7piC7twTpALJK7wu5pjN+bjQj4I8QrZA2HwpUW9IvJfBwP62/R8C5MNjc2EZ2OlDGsIKkt43eMfBmfbOtctRFEBkAlaRjBMe9bF3Or+9rYuhI1tTFin/1upfNgHUQpDSmPFJmhqUoGOV7JyOiwiiY7R2+iq4f0DhR/ElLiVj1oO5vgGxp1Z4mZMQ4gsDFYdcgzbPJ2fpU1bph1rNw8+XeqsTlfM7ZWbd7RduZwIIITSD9M0IDZR6oQ6PCswZ4koOEHpUN5QuZp6/B6xjiryv6oeGdpqjz+Uoa2i2ALzzgTG1qNZ7BOKVXmgXKtE1xFkq01Gr334hCETAd//vLulZI/3+D/MBum/S6O34Yaqp83ERvc65HRAS+Hir9H1ORtdXbITVOUUWpTtJhVnySAZbCXoVeuqGudaRuULK6sCWYndCRVp8SwDeWsHdqWG0806vtYPvEmBvvRzO41I9wimupimJJeUke/GQj5NHbXquc0t0sR/+RR/OBN5uFUvYQMFJYTashBmHWVsu9V9I/k2+mWMDIF+93LSJj/AbwraBSHVbeDLdg7uYXpOCT+Lbd5SdDcN3SMx8jBeVNqRQIPPaJygv1yOsSX+dnld0+eG72hQMpAW8cqKD98M4mcIfGeIT2qxvVLi0sNnTgx+NHA/j20D2gO9OB2TfFgST7prxil7y3W34sxi3WcHCfWtHyDV3m2OUcL918g96dl/nz1qJX/gKvle4HdvFPkg1P+LO+WejO64gm+My2q/X32+oYUjNvfbN9sptvXOOQCPRYlbWrPgss5/XLs0GXX9Fa4B4qQ=
+sidebar_class_name: "post api-method"
+info_path: dev-api/easydmarc-api-dev
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Enable an alert."}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/dev/v1/sender/alerting/alerts/{id}/enable"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Enables an alert by its ID.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"id","required":true,"in":"path","schema":{"type":"string"}},{"name":"X-EasySender-OrganisationId","in":"header","description":"Scopes the request to the specified organisation.","required":false,"schema":{"type":"string"}},{"name":"X-EasySender-WorkspaceId","in":"header","description":"Scopes the request to the specified workspace within the organisation.","required":false,"schema":{"type":"string"}},{"name":"x-request-source","in":"header","description":"Caller-product scope. Required on Resource Registry domain add/delete and on read endpoints that source-isolate per product (search, count, composite/search). Accepted values: \"easysender\" or \"platform\" (case-insensitive).","required":false,"schema":{"type":"string","enum":["easysender","platform"]}},{"name":"workspaceIds","required":false,"in":"query","description":"Scopes the request to workspaces within the organisation.","schema":{"type":"array","items":{"type":"string"}}},{"name":"workspaceId","required":false,"in":"query","description":"Scopes the request to workspace within the organisation.","schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"The alert has been enabled."},"401":{"description":"Request authentication is required."},"403":{"description":"Request is not authorized."},"404":{"description":"The alert cannot be found."}}}
+>
+  
+</StatusCodes>
+
+
+      

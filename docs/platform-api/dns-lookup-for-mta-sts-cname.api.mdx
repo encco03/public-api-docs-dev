@@ -1,0 +1,72 @@
+---
+id: dns-lookup-for-mta-sts-cname
+title: "CNAME lookup for MTA-STS record"
+description: "Resolve the _mta-sts CNAME record for a domain and validate its target"
+sidebar_label: "CNAME lookup for MTA-STS record"
+hide_title: true
+hide_table_of_contents: true
+api: eJztV29v2kYY/yon700rATao26TsFU3Siq20EaSbNBRFh33ANfadd3eGMMR33+85G2NDmmxStVeNUDDn5//f3+2CRNjYyNxJrYKLYCKsTteCuZVg95njXessu/w4HF8zI2JtErbQhnGW6IxLxbhK2JqnMuFOMAlSx81SuKAT6FwYTkJHCcQmyn7Q+qHI32kzdnzq7KXimQBdzg0enDA2uJjtAn96EWT8cbgUYwsCI/4qpBGQsuCpFZ1Akp1/FcJs8bZt/S2sBqvMiozxpWB64R2JeYz/MDeTaSot/FCJZbPorrsQLl4xWNdhs24fv43OSnLItvjKeHCxC8Qjz/IUhv0YRVEncNucjFRFNhcm2O87td1lWFpWO1OcGv2E4MNTL9ZZUGuwzki1hIY7kmhzraywxDeIIvpqew8+eOaEcvSO53kqY5+C8Islgl1DcaVAz7+ImNKVG0qYk6V4wzcNosqKDhxOUz4nc8mpfefADtL2q86ZfJ6mnxY+w89rXqMQZGnsqfZjrKa303U/gH6ZPE84iAY/RT/3oz7iFUV/UqoamZnV2rwkxNhJ5/nKEr1SduJr/neeFiLY34FbGKONbWjlxnDKqXQisy9H9kFsnzK5ncjfxPZQupmwFpXc8mo8mk5HH9/fX32c3k+uLz9NrigWB8oXpY9QIibXKVo2Yasi46prBE8oe7U6yEMjP+lPW9jQLIsMFWdZYSHOabRZLf7EA54kkth4etOKyWmxd6puesmRD2LJ4y0Tj7HwRyxOubWMmNmrDXLMMFyk27KNdCuGxsq06lph1jIW9nXga4FOhUq4+0rRnU7HJj3DZ6U35PRCPnpnjci1obgi64hndlZxlP9jrqoon1Xe+JAGcG+4UbDle819r7n/qeZO2GkZ1IOvUY9nEvxKn1RriuRA0JunFtVbnrAJNAjrKCJvBoNzms8K7sRkE9XItYKqrfcM67ugCPtlMhfcYAVfzO5oRTpO5TMLUKSshBtkJNDFShMIKYFJzt0KP8J1P8Te76aeLqygThhXsIRSdsAkhUnBsHIutxdhyHM56Alut0nGTVzt65MikWtaF0dbp7R3y8J76y0eFmREnXqSfSblvVAEoQTb6gKQK6ZgIO8PQqHukQHGIQRtgCV/wBQkqwpJp3oA4Mo4VnTw6x+3FOz5M/r/m4waULzE0WmpIdhAlg+ajV4edIJFqjc+TDIj9CJLJIOX2si/fQN8biWj4HEjF4lYhxgraWbD+jBEGTkd6zRE+yuZdAGRFKZKSFK9zzj3Ksv3ZE354MfoQvoCPzyhDwDwyILyG74sFqlU4r7MD3G3D3wXnIaJzqRaaB+CqoeuYfHVeDi5ZDeYY0DZGRvejKChhkRBvxf1ovNxeDPCDFgII1QsPDzXZslVFS9LE4PGhBIbdtSRVzp67MpDVstg2IERswRgeaPNg805vPilCfcX8LswoluOHYDlNCXY/yBwK6hZRkmvQqO8woclPq4NwNt2W7U7CvF5RGsufYSeIQxltgyJrpf70Tnn8cPS6EIllzrVKNHgh3f+z0NQdyseXcsKSkSurcNCalhZ3nfKyeADOr4ddgE6qyvQaQZ2R9j97e5PVWc4WBwiWbg/7KuQ7aoRBvjaJ1PqIUZDvtRIsfe+YAat4B4R73ZzbgXaZ7+n4/IuQuMtkX7GHi9YX3Xu216vnvTQY5Xm9W/tsTcuN3TL+vemvppUG+w1e15VfWM7KrqjH0aW15kZof4VsIpfMxWYCoYx7f8G19lta9/cPO+vaQry9tA9GZnNyxFX24ZsZM5T3NLsR/YOpvtdQNeS/f4fuWZtrg==
+sidebar_class_name: "get api-method"
+info_path: platform-api/easydmarc-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"CNAME lookup for MTA-STS record"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/v1/dns-lookup/mta-sts/cname"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Resolve the _mta-sts CNAME record for a domain and validate its target
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"maxAgeMs","required":false,"in":"query","description":"The maximum age of the cache in milliseconds [0]-fetch dns, [-1]-from cache","schema":{"example":5000,"type":"number"}},{"name":"domain","required":true,"in":"query","schema":{"example":"example.com","type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"","content":{"application/json":{"schema":{"type":"object","properties":{"raw":{"type":"string","nullable":true},"object":{"nullable":true,"type":"object","allOf":[{"type":"object","properties":{"version":{"type":"string","example":"STSv1"},"id":{"type":"string","example":"20260710120000Z"}},"required":["version","id"],"title":"MtaStsDnsRecordValue"}]},"errors":{"type":"array","items":{"type":"object","properties":{"key":{"type":"string","description":"Key of the message","example":"MISSING_DNS_RECORD"},"message":{"type":"string","description":"Interpolated human-readable message"},"args":{"type":"object","description":"Arguments used to interpolate the message","additionalProperties":{"type":"string"}},"name":{"type":"string","description":"Legacy exception class name (wire parity with common-services)"},"recommendation":{"type":"string","description":"Recommendation on how to fix the reported problem"}},"required":["key","message","args"],"title":"MtaStsMessage"}},"warnings":{"type":"array","items":{"type":"object","properties":{"key":{"type":"string","description":"Key of the message","example":"MISSING_DNS_RECORD"},"message":{"type":"string","description":"Interpolated human-readable message"},"args":{"type":"object","description":"Arguments used to interpolate the message","additionalProperties":{"type":"string"}},"name":{"type":"string","description":"Legacy exception class name (wire parity with common-services)"},"recommendation":{"type":"string","description":"Recommendation on how to fix the reported problem"}},"required":["key","message","args"],"title":"MtaStsMessage"}}},"required":["raw","errors","warnings"],"title":"MtaStsCnameResponse"}}}},"400":{"description":"Bad Request"},"422":{"description":"Unprocessable Entity"}}}
+>
+  
+</StatusCodes>
+
+
+      

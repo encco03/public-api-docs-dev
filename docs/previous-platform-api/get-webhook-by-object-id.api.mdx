@@ -1,0 +1,72 @@
+---
+id: get-webhook-by-object-id
+title: "Get a specific webhook"
+description: "Get a specific webhook"
+sidebar_label: "Get a specific webhook"
+hide_title: true
+hide_table_of_contents: true
+api: eJytVm1v2zYQ/isE96UDbEt2Xtp6n9w2DTJ0a5CmCNAgKGjpbDORSJWk7HiG/vvuSFmW7CzpsBkGTJNH3sO7557jhjsxt3x8yycZGCfVnN/1uC7ACCe1ukj5mM/B3cB0ofXDu/Xn6T0kDqd7vBBG5ODA0PYNV/gHjSUtSYWjQrgFjg38KKUBPMiZEnrcJgvIBR9vuFsXtMM6Q26r6o6MbaGVBUvrozimnxRsYmRBcND6ClxplGVuAWwVUKGTRCsHypG5KIpMJh59dG9pz+bQp/bXoEsYuquTwaPe3u4AXW8Pxlclf5TAZIpe5UyCYTNt9kDBo8iLDHx0xXA6So7S4z6czE77r+dvFv23Mr7vPwyzUX6kjvVJccrvql4dxpfc/4lWTM+ecfhB50IqdrZEgJbV+fMe9EqB+Zk7hlyzi5Q8faZdz7tEQjg0+j4cHR2fnL5+8zb2/kqT/UQ8rz6x1QJMczaDgHwls4xNgVlKb9ffwrnCjqOonhskOo/q3TYCYddpLkziMYTDWjCEMWJ9gOKTtI7u6M0ZpYKIJm0DypZTsp/SvO7CueWpD/kgMSAcUBnUE0swRJHUF0OhjRsYSEAuceYOOS8d5PapeuhxkTg0a61Ntc5AqAPgNwvAvHQIyBB2vb+Dk6qQQlLDnLiXk3MtMRAOT6AUqY6TlbBsd2GsgVzggTzFib7DbXspG8Wjo348xO91HI/9dxDH8bdAlCL9nxBlAvNYH/cfYVVtBbvdKURdqbtyCkRvqNYkrx3p9h0x8066jC65rc6KPqiQkJRGurWX1SkIA2ZSopaOb+9IIy2Y5VZ0fW01hSAKORo0xKd6eILhCIlO6U6fg2OC2QISZGrSqm8U+IWum4DXfMLBo+VwV2kbmVZ8h/oLaW2Q03ct7E1GCewBrHNQ1HGArXVpkLYJWKqwB8xtaZEATOAhJLWJ4HUL8eXgHeBMGHzc5vn3m2te9Tqx2/f/785omshLO3odN6S2hHzUbj1hAlmZ6ZUPk8ypY8nQvXBRG/mX719fO9ktRdJKbgrLCHmV5S2pi7CbOZ3oLMKmpmTax7aokK4RnervjPOh0fl1QhMGvhHOpGfjdoRURvkiBOEX7zKbZVLB95Af2t2dCOzdCxPNSTXTPgQ14c8Q8Yc/Jlfv2aWBpdSlZZeZcFSnbHJ5ga6I4YEawwHW4gFh0IoZmGHDUAn43qvNXKg6cJbpIArF9vidx6J2NGBfqIkuNEqFUClDTjOiN6pmeF20Ef3GgpbjIrao2hWkDDtsWGBzo8vCDuq3CNY+3bd+EzXOa5HY5bRbrBipx36m5z5WzxhGMp9HZDcovDZORfJA/lX6Xmcaycp/+eg/pEKZu4ZH10FBKSnw3rlQLZT/qAGdyDc8dnhqhMHEt96uyQd9uOXLIe7bKgQOx8gxFB0KNi1vNlNhAeldVTSNLylDaofDpTBSTIkkqG6ptDRGns5EZuEASfPq46+uao3+le1KsItw2/gVtf2lyEr6h8MHWIdna0U9aAEipXJH72FhgtQuXGvLwfuS1LSRyfMz0gDRlZw9wfCnPwkH4+Itrkn5qqpB55WQAFbV34AJ+3E=
+sidebar_class_name: "get api-method"
+info_path: previous-platform-api/easydmarc-previous-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get a specific webhook"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/v1/webhooks/{id}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Get a specific webhook
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"id","in":"path","required":true,"schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"Returns the webhook","content":{"application/json":{"schema":{"type":"object","properties":{"objectId":{"type":"string","description":"Unique identifier for the webhook","examples":["a1b2c3d4-e5f6-7g8h-9i0j-k1l2m3n4o5p6"]},"name":{"type":"string","description":"Name of the webhook","examples":["Domain Events Webhook"]},"ownerId":{"type":"string","description":"Object Id of Owner of the webhook","examples":["partner_1234567890"]},"url":{"type":"string","description":"URL where webhook events will be sent","examples":["https://example.com/webhooks/easydmarc"]},"events":{"type":"array","description":"List of event names this webhook subscribes to","examples":[["domain.created","domain.verified","report.received"]],"items":{"type":"string"}},"active":{"type":"boolean","description":"Whether the webhook is active","examples":[true]},"createdAt":{"type":"string","description":"Timestamp when the webhook was created","format":"date-time","examples":["2023-01-01T00:00:00.000Z"]},"updatedAt":{"type":"string","description":"Timestamp when the webhook was last updated","format":"date-time","examples":["2023-01-01T00:00:00.000Z"]}},"required":["objectId","name","ownerId","url","events","active","createdAt","updatedAt"],"title":"Webhook"}}}}}}
+>
+  
+</StatusCodes>
+
+
+      

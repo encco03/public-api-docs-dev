@@ -1,0 +1,72 @@
+---
+id: get-invoice-pdf-url
+title: "Get invoice PDF URL"
+description: "Returns a URL to download the invoice as PDF."
+sidebar_label: "Get invoice PDF URL"
+hide_title: true
+hide_table_of_contents: true
+api: eJydVU1TGkEQ/StTk4tWIQvGEzcUtUglFYpo5WB5aHYbmLg7s87MEnGL/57uYfgSxDJcWOiv1/1e99YyQ5daVXpltOzIIfrKaidA3A+/C29EZv7q3EAm/BSF0jOjUhTgxKB305QNaUq0wLH9jKIn6PtLl0E2vrc5OZRgoUCP1snOQy01/SDHmIiCGtLic6UsUry3FTbIRg4l+CnZdsHF3KLfI5NLp1iA7NTSz0vO6bxVeiIXi8a6jLET0Op1BfCdWs8V2vlesesXAq0hF9tJPir9yCVcabRDx/bzVou/DrdBI+QpU8LUaI/asyuUZa7SUCz549i/PlKPmpUXrfZ+jXsNlZ8aq14xE2eCSkKuMupFFMo5ChZsp5qxFlH9hFqGdF/3090YO1JZhppy/dyeR2bQCW28GGFuKCsphoVCrHuNdpnv4v0RcOTYVDpj2qTDtLLKz4NSDAM8p8dHJnSEYCkf/6IZe5iwnOSlynPuJTTICZ0kK8ltaqIcgwJJSh2ZZDhLZu0kQnNJ1KBL6rUaF0mZjZlgtLOVYiuScUdOvS9dJ0k8Og+laiK4eVaATZtQSIa0wv6LuVqSfxkwdysuv6aOE+1p7RY1rxGKuamsgJRQuSUjonpD1kp+nCsOpREfiKQCSETy2+87nvzoSP3P5ViL8KOIxk4Z5lTpsQnllc/ZcE2D6/3oDq9Ed9AXJ0TKKUXxtJejaDdbzdb+Mq6jBtWI9iME90xaFTSVoMS4RZCGLYr7vw4j6y6PG/5SU3CjL2e5mQSkRxwTVUwS9muWtH40AUifJpb1e2VyQ2OSX27Ch2yQ+zt88TsoeCClcb4AvYXyFv36sm5uws4A6s2J+PSJjox4ApOUOaiw5aHJOu7GAxWbMQvt5cEO+yEbqyvNj53ti81LQpKfUiccXNcjcEjnfrHgv5fnlFcnUw5GOV/bMeQOj/R0MoyH+VQcubsHO3nC+aFLT/euYuewnDOwipH8P6qdV89BHPFP0PPt6it8m/Et6J7JKUIWzlkd7V3a+dJvRe69Bxbbl+32mncNdlf7zWKG7AdREWHB444vDJG2AhnfAY/0WvkHIEu/vQ==
+sidebar_class_name: "get api-method"
+info_path: dev-api/easydmarc-api-dev
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get invoice PDF URL"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/dev/v1/partners/invoices/{invoiceId}/pdf"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns a URL to download the invoice as PDF.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"invoiceId","required":true,"in":"path","description":"Invoice ID","schema":{"type":"string"}},{"name":"organizationId","required":true,"in":"query","description":"External organization ID","schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"Invoice PDF URL","content":{"application/json":{"schema":{"type":"string"}}}},"401":{"description":"Unauthorized - Invalid or missing authentication token"},"403":{"description":"Forbidden - Organization does not belong to the partner"},"404":{"description":"Invoice not found"}}}
+>
+  
+</StatusCodes>
+
+
+      

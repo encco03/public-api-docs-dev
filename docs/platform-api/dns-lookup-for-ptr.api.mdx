@@ -1,0 +1,72 @@
+---
+id: dns-lookup-for-ptr
+title: "DNS lookup for ptr record"
+description: "DNS lookup for ptr record type"
+sidebar_label: "DNS lookup for ptr record"
+hide_title: true
+hide_table_of_contents: true
+api: eJytV+1O40YUfZWR+6eVQhwiWrr0VxbCimohKAnbSlFUTexJMos9486MgTTyu/fcsZPYOMvuVgUJ2zP349zvyzaIhY2MzJzUKrgIru4mLNH6Mc/YUhuWOcOMiLSJmdtkIugEOhOGE/FNDPJY2Y+e+lqbe2dwn3HDU+GEscHFbBsofIAu5S+Dlbi1IDDi71waAe4lT6zoBJL0/p0Ls8FtE810LRhYZZqnjK8E00vmcBTxCH+lYqlMEmmBT8WWzXrzk6Vw0ZoBVYfNTk7xbXRakkO2xSPlwcU2EC88zRIA+7nX63UCb9pFoPJ0IUxQFJ09bpk1EDuTvwZ8RGjwa9f/BnvJ1hmpVpA8J2k208oKSzz9Xo8eTavBB4ucUI7ueJYlMvIuDz9bItjWlFYK9OKziBy531CAnCzFA/6BpgLRgZ1JwheEtIpA2+mxTjn8S17YOf1+Oq5SoQsZbWMLmMaf/6M+cH5RAUmu7Gu5iniRcVbENXZWUpMUniSjpU/Etx2FPB97XtvWMTCGb8gLBw22DnCG7JZJt/ruRjqltBDmSZj9oTarYL5PB04SQSSdSG3bY0VR1JNuVkdHQqTzfrnfnY5Km4o52J54ImNeIj/mrMP98bh+BeEX3PcoNscC31YPwp3eGpJUWIvy7lKkq/dvE1c7aYvtBq/9SDAPGmqu/LRnuq0uidWX+MRxlx8JEhIA/YKkTh4uL4eTCU7uRleD6cC/TK9HD3dXeJ3e3A5HD1O8Dcfj0RjPyXD86Xpw85Ho/rwa3Q5u7ghL2zrrVbfjVDXoZpXsUBRkFUx0uKihrnrbMTV78m/TdHp+dt7vn52/e3f+S/+1h8t+iTbQOaRKLSWbPq0jPZbXVAiQf3asR77nMRtDMdgDT3PWprnTjl3rXMWeot9vUzwo5HFEIUd7YkMFCBsfesyU3NAHtY6F4Aa+u5jNqX87vqLR5idlOfsIPEbeWtNEXAlfHtyt8RE+nYYYRielG8PMT8iyNZTjMTcJyNbOZfYiDHkm+13B7SZOuYmqTtJE/FE+ITnnB4QTGgVlFb73OAc5qd4HnmS3pHwQiqa4YBudG8YjcgFz+lEolltkN+MQgvmDubMbcSSrckSnesHMTzmacvD7H1Ny8eIN/d8nYz/jvsbRaaihQUHI+/WOVR50gmWin8uhmNJAleVwxaU28h+fng+NYOQ8qsUiFk+hETxJbbg/DJE8Tkc6CdELlYxPMLUVcj4kqd5mnHuV5T2hKV98/1xKn+67N5QYzRGclE/YslwmUom/yvgQd/PAV8drN9GZVEvtXVBV1BCIr24H40t2n3CHvS5lg/sbKk3kYZkRp91et9fKE1ChEyyFESoSfiHEIOOq8hdak/INQ4lndtCRVTq67MpvEZYB2I4Rgxp7xbM2jzbjsOK33arBVcyWsDs34sSITBuHvS1JkJb8UTB+YLnxc4oWJF5uBNWqtgeA22ZZNSsK/nlBQa68h94gDGW6Comum/l2v+DR48pQO7nUiUaKBj9c+x+/ZripeHENFBSITFuXclVD+cX9+rXvt4cd8OtLeZXrDhhCuB8LalE5YVu1olnwdEoq9s2IchDtCJ1kDZBEsN0uuBUogqKg43LBpSYVS98f4+P7Wx3o/7uvH7XKrxr1/ycwXvJqTfweqD+Oq7H1E3tblR9pByVz+jCy3GdntHKtBY/9eKj2oGCA8sxcjau1whf1ifFhSH2MN9vmq6ZXX2G52tRkI2qeYkrdG5HbwfbdnHbCovgXCRm1ig==
+sidebar_class_name: "get api-method"
+info_path: platform-api/easydmarc-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"DNS lookup for ptr record"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/v1/dns-lookup/ptr"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+DNS lookup for ptr record type
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"maxAgeMs","required":false,"in":"query","description":"The maximum age of the cache in milliseconds [0]-fetch dns, [-1]-from cache","schema":{"example":5000,"type":"number"}},{"name":"ip","required":true,"in":"query","schema":{"example":"8.8.8.8","type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"","content":{"application/json":{"schema":{"type":"object","properties":{"ip":{"type":"string","nullable":false,"description":"The domain name of the PTR record.","example":"8.8.8.8"},"raw":{"type":"string","nullable":false,"description":"The raw PTR record.","example":""},"object":{"description":"The parsed PTR record object.","allOf":[{"type":"object","properties":{"ptrRecords":{"description":"Array of PTR records","example":["mail.example.com","server.example.org"],"type":"array","items":{"type":"string"}}},"required":["ptrRecords"],"title":"PtrRecordObject"}]},"validation":{"description":"The validation of the PTR record.","type":"array","items":{"type":"object","properties":{"key":{"type":"string","description":"The key of the validation message."},"message":{"type":"string","description":"The description of the validation."}},"required":["key","message"],"title":"ValidationMessage"}},"queryStatus":{"type":"string","enum":["SUCCESS","NODATA","NOTFOUND","TIMEOUT","ERROR","SERVFAIL","NXDOMAIN"],"description":"The status of the PTR record lookup.","example":"SUCCESS"},"timestamp":{"type":"number","description":"The timestamp of the PTR record lookup.","example":1747224799762}},"required":["ip","raw","object","validation","queryStatus","timestamp"],"title":"PtrRecord"}}}},"400":{"description":"Bad Request"},"404":{"description":"Not Found"},"422":{"description":"Unprocessable Entity"}}}
+>
+  
+</StatusCodes>
+
+
+      

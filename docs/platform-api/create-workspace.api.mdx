@@ -1,0 +1,72 @@
+---
+id: create-workspace
+title: "Create a workspace"
+description: "Create a workspace under an organization. The id is minted by the server. Requires action__workspace__create on the organization. The name must be unique among the organization's workspaces (case-insensitive, trimmed): a clash is 409 `name_conflict`. An organization that is not migrated to the workspace model (or does not exist) is 409 `workspaces_not_available`."
+sidebar_label: "Create a workspace"
+hide_title: true
+hide_table_of_contents: true
+api: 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
+sidebar_class_name: "post api-method"
+info_path: platform-api/easydmarc-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Create a workspace"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v1/workspaces"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Create a workspace under an organization. The id is minted by the server. Requires action__workspace__create on the organization. The name must be unique among the organization's workspaces (case-insensitive, trimmed): a clash is 409 `name_conflict`. An organization that is not migrated to the workspace model (or does not exist) is 409 `workspaces_not_available`.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={undefined}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"content":{"application/json":{"schema":{"description":"Create a workspace under an organization.","required":["organizationId","name"],"type":"object","properties":{"organizationId":{"description":"The owning organization's objectId.","type":"string","example":"org_68231dcfeb8e9f092a052b88"},"name":{"description":"Workspace name. Unique among the organization's workspaces, compared case-insensitively on the trimmed value.","type":"string","example":"EU Marketing"}},"title":"WorkspaceCreateRequest"}}}}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"201":{"description":"Workspace created","content":{"application/json":{"schema":{"description":"A workspace as the public API presents it.","type":"object","properties":{"id":{"description":"Workspace id (a UUID).","type":"string","example":"b2c1f9a4-1234-5678-90ab-cdef12345678"},"name":{"description":"Workspace name.","type":"string","example":"EU Marketing"},"organizationId":{"description":"The owning organization's objectId.","type":"string","example":"org_68231dcfeb8e9f092a052b88"},"createdAt":{"description":"Creation time, ISO-8601 UTC. Null for workspaces created before the timestamp was recorded (September 2026) unless backfilled.","type":"string","example":"2026-03-14T09:21:00Z","nullable":true},"memberCount":{"format":"int32","description":"Number of members whose role reaches this workspace, inherited organization and partner members included — so even a brand-new workspace counts the organization's admins. On the list it is present only when includeMemberCount=true; on single reads and write read-backs it is absent only when the read-back could not see the workspace.","type":"integer","example":12,"nullable":true}},"title":"WorkspaceResponse"}}}},"400":{"description":"Validation error (organizationId and name required)","content":{"application/json":{"schema":{"description":"Uniform error body returned for all non-2xx responses.","type":"object","properties":{"status":{"format":"int32","description":"HTTP status code.","type":"integer","example":404},"error":{"description":"Machine-readable error code.","type":"string","example":"not_found"},"message":{"description":"Human-readable error message.","type":"string","example":"Resource not found: org-123"},"resourceId":{"description":"Optional: the objectId involved (NotFound/Conflict/ParentNotFound).","type":"string","example":"org-123"},"requiredScope":{"description":"Optional: the scope that was required but missing (Forbidden).","type":"string","example":"action__role__create"},"details":{"description":"Optional: the specific items a conflict names, e.g. the already-invited emails on a 409 from createInvitations.","type":"array","items":{"type":"string"},"example":["jane@acme.com","john@acme.com"]},"limit":{"format":"int32","description":"Optional, only on 409 api_client_limit: the most live (not deleted) api-clients the owning tenant may hold.","type":"integer","example":10},"current":{"format":"int32","description":"Optional, only on 409 api_client_limit: how many live (not deleted) api-clients the owning tenant holds now.","type":"integer","example":10}},"title":"ApiError"}}}},"401":{"description":"Missing/invalid bearer token","content":{"application/json":{"schema":{"description":"Uniform error body returned for all non-2xx responses.","type":"object","properties":{"status":{"format":"int32","description":"HTTP status code.","type":"integer","example":404},"error":{"description":"Machine-readable error code.","type":"string","example":"not_found"},"message":{"description":"Human-readable error message.","type":"string","example":"Resource not found: org-123"},"resourceId":{"description":"Optional: the objectId involved (NotFound/Conflict/ParentNotFound).","type":"string","example":"org-123"},"requiredScope":{"description":"Optional: the scope that was required but missing (Forbidden).","type":"string","example":"action__role__create"},"details":{"description":"Optional: the specific items a conflict names, e.g. the already-invited emails on a 409 from createInvitations.","type":"array","items":{"type":"string"},"example":["jane@acme.com","john@acme.com"]},"limit":{"format":"int32","description":"Optional, only on 409 api_client_limit: the most live (not deleted) api-clients the owning tenant may hold.","type":"integer","example":10},"current":{"format":"int32","description":"Optional, only on 409 api_client_limit: how many live (not deleted) api-clients the owning tenant holds now.","type":"integer","example":10}},"title":"ApiError"}}}},"403":{"description":"Insufficient scope","content":{"application/json":{"schema":{"description":"Uniform error body returned for all non-2xx responses.","type":"object","properties":{"status":{"format":"int32","description":"HTTP status code.","type":"integer","example":404},"error":{"description":"Machine-readable error code.","type":"string","example":"not_found"},"message":{"description":"Human-readable error message.","type":"string","example":"Resource not found: org-123"},"resourceId":{"description":"Optional: the objectId involved (NotFound/Conflict/ParentNotFound).","type":"string","example":"org-123"},"requiredScope":{"description":"Optional: the scope that was required but missing (Forbidden).","type":"string","example":"action__role__create"},"details":{"description":"Optional: the specific items a conflict names, e.g. the already-invited emails on a 409 from createInvitations.","type":"array","items":{"type":"string"},"example":["jane@acme.com","john@acme.com"]},"limit":{"format":"int32","description":"Optional, only on 409 api_client_limit: the most live (not deleted) api-clients the owning tenant may hold.","type":"integer","example":10},"current":{"format":"int32","description":"Optional, only on 409 api_client_limit: how many live (not deleted) api-clients the owning tenant holds now.","type":"integer","example":10}},"title":"ApiError"}}}},"409":{"description":"`name_conflict` — the name is already used in this organization; `workspaces_not_available` — the organization is not migrated, or does not exist","content":{"application/json":{"schema":{"description":"Uniform error body returned for all non-2xx responses.","type":"object","properties":{"status":{"format":"int32","description":"HTTP status code.","type":"integer","example":404},"error":{"description":"Machine-readable error code.","type":"string","example":"not_found"},"message":{"description":"Human-readable error message.","type":"string","example":"Resource not found: org-123"},"resourceId":{"description":"Optional: the objectId involved (NotFound/Conflict/ParentNotFound).","type":"string","example":"org-123"},"requiredScope":{"description":"Optional: the scope that was required but missing (Forbidden).","type":"string","example":"action__role__create"},"details":{"description":"Optional: the specific items a conflict names, e.g. the already-invited emails on a 409 from createInvitations.","type":"array","items":{"type":"string"},"example":["jane@acme.com","john@acme.com"]},"limit":{"format":"int32","description":"Optional, only on 409 api_client_limit: the most live (not deleted) api-clients the owning tenant may hold.","type":"integer","example":10},"current":{"format":"int32","description":"Optional, only on 409 api_client_limit: how many live (not deleted) api-clients the owning tenant holds now.","type":"integer","example":10}},"title":"ApiError"}}}}}}
+>
+  
+</StatusCodes>
+
+
+      

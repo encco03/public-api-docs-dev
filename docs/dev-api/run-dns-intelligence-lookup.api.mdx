@@ -1,0 +1,72 @@
+---
+id: run-dns-intelligence-lookup
+title: "Perform a DNS lookup against a domain"
+description: "Resolves a single record type for `domain`. Recursive by default; pass `mode: authoritative` with `nsAddress` to query a specific nameserver. Worker errors map to non-2xx since a lookup is a single operation."
+sidebar_label: "Perform a DNS lookup against a domain"
+hide_title: true
+hide_table_of_contents: true
+api: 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
+sidebar_class_name: "post api-method"
+info_path: dev-api/easydmarc-api-dev
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Perform a DNS lookup against a domain"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/dev/v1/dns-lookup/dns-intelligence/lookups"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Resolves a single record type for `domain`. Recursive by default; pass `mode: authoritative` with `nsAddress` to query a specific nameserver. Worker errors map to non-2xx since a lookup is a single operation.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"required":true,"content":{"application/json":{"schema":{"type":"object","properties":{"region":{"type":"string","description":"Worker region tag. Absent ⇒ global routing (the default for nearly every call).","example":"local"},"timeoutMs":{"type":"number","description":"Per-call timeout in ms. Wins over the service default (10s).","example":5000},"tenantId":{"type":"string","description":"Tenant identifier propagated to the worker as `tenant_id`."},"traceparent":{"type":"string","description":"W3C `traceparent` header pass-through."},"tracestate":{"type":"string","description":"W3C `tracestate` header pass-through."},"requestId":{"type":"string","description":"Optional client-supplied request id. Auto-generated UUID v4 when absent."},"correlationId":{"type":"string","description":"Payload-level correlation id, distinct from the `request_id` header."},"idempotencyKey":{"type":"string","description":"Header `idempotency_key`. Pass a stable value to dedupe retries upstream."},"type":{"type":"string","description":"Camel-case lookup type from `GET /dns-intelligence/lookups` (e.g. a, aaaa, mx, txt, ns, soa, caa, cname, srv, ptr).","example":"mx"},"domain":{"type":"string","example":"easydmarc.com"},"mode":{"type":"string","enum":["recursive","authoritative"],"description":"Resolver strategy. Default `recursive`. `authoritative` requires `nsAddress`."},"nsAddress":{"type":"string","description":"Authoritative nameserver address. Required when `mode` is `authoritative`."},"provider":{"type":"string","enum":["google","cloudflare","quad9"],"description":"Recursive upstream to query. Absent ⇒ the worker-configured default. Only valid with `mode: recursive` (the default); rejected otherwise."}},"required":["type","domain"],"title":"RunLookupRequest"}}}}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"","content":{"application/json":{"schema":{"type":"object","properties":{"lookupName":{"type":"string","description":"Record-type token echoed by the worker.","example":"mx"},"records":{"description":"Typed answer records; shape varies by lookup `type` (see the proto `LookupReply` body oneof). Each record includes `ttl` (seconds) plus type-specific fields. Empty on NXDOMAIN / NOERROR-empty / SERVFAIL.","type":"array","items":{"type":"object"}},"rcode":{"type":"number","description":"DNS response code (0 = NOERROR, 3 = NXDOMAIN, …)."},"authoritativeAnswer":{"type":"boolean","description":"AA bit — authoritative answer."},"authenticatedData":{"type":"boolean","description":"AD bit — DNSSEC authenticated data."},"truncated":{"type":"boolean","description":"TC bit — set only when the TCP retry was itself truncated."},"queriedAt":{"type":"string","format":"date-time"},"elapsedMs":{"type":"number","description":"Worker-reported elapsed milliseconds."},"correlationId":{"type":"string"},"region":{"type":"string"}},"required":["lookupName","records","rcode","authoritativeAnswer","authenticatedData","truncated","elapsedMs","correlationId","region"],"title":"RunLookupResponse"}}}},"400":{"description":"Unknown lookup type, or authoritative mode without nsAddress."},"422":{"description":"Worker reported INVALID_INPUT."},"502":{"description":"Worker INTERNAL or protocol decode failure."},"503":{"description":"NATS unreachable or no worker subscribed."},"504":{"description":"Request or worker deadline exceeded."}}}
+>
+  
+</StatusCodes>
+
+
+      

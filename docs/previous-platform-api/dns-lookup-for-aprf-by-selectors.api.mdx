@@ -1,0 +1,72 @@
+---
+id: dns-lookup-for-aprf-by-selectors
+title: "DNS lookup for APRF record across several selectors"
+description: "Resolves and validates the APRF record for each given DKIM selector of a domain in one call, for callers that have not yet narrowed a domain down to a single selector"
+sidebar_label: "DNS lookup for APRF record across several selectors"
+hide_title: true
+hide_table_of_contents: true
+api: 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
+sidebar_class_name: "post api-method"
+info_path: previous-platform-api/easydmarc-previous-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"DNS lookup for APRF record across several selectors"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v1/dns-lookup/aprf/records-by-selectors"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Resolves and validates the APRF record for each given DKIM selector of a domain in one call, for callers that have not yet narrowed a domain down to a single selector
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"required":true,"content":{"application/json":{"schema":{"type":"object","properties":{"maxAgeMs":{"type":"number","example":5000,"description":"The maximum age of the cache in milliseconds [0]-fetch dns, [-1]-from cache"},"domain":{"type":"string","example":"example.com"},"selectors":{"example":["selector1","selector2"],"type":"array","items":{"type":"string"}}},"required":["domain","selectors"],"title":"AprfRecordsBySelectorsRequest"}}}}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"","content":{"application/json":{"schema":{"type":"array","items":{"type":"object","properties":{"domainName":{"type":"string","example":"example.com"},"selector":{"type":"string","example":"selector1","description":"Empty string when no selector was requested"},"recordName":{"type":"string","example":"selector1._aprf._domainkey.example.com"},"isWildcard":{"type":"boolean","example":false,"description":"True when the record found covers every selector rather than the requested one: either the bare `_aprf._domainkey.<domain>` form, which a selector-specific request falls back to, or a `*._aprf._domainkey.<domain>` DNS wildcard, whose content DNS returns for the selector-specific name itself. False when no record was found"},"status":{"type":"number","enum":[0,1,2,3],"description":"Aggregate status of the records at `recordName`: 0 = MISSING, 1 = INVALID, 2 = WARNING, 3 = VALID"},"errors":{"type":"array","items":{"type":"object","properties":{"key":{"type":"string","description":"Key of the message","example":"MISSING_DNS_RECORD"},"message":{"type":"string","description":"Interpolated human-readable message"},"args":{"type":"object","description":"Arguments used to interpolate the message","additionalProperties":{"type":"string"}},"recommendation":{"type":"string","description":"Recommendation on how to fix the reported problem"}},"required":["key","message","args"],"title":"AprfMessage"}},"records":{"type":"array","items":{"type":"object","properties":{"raw":{"type":"string","description":"The record as published"},"errors":{"type":"array","items":{"type":"object","properties":{"key":{"type":"string","description":"Key of the message","example":"MISSING_DNS_RECORD"},"message":{"type":"string","description":"Interpolated human-readable message"},"args":{"type":"object","description":"Arguments used to interpolate the message","additionalProperties":{"type":"string"}},"recommendation":{"type":"string","description":"Recommendation on how to fix the reported problem"}},"required":["key","message","args"],"title":"AprfMessage"}},"warnings":{"type":"array","items":{"type":"object","properties":{"key":{"type":"string","description":"Key of the message","example":"MISSING_DNS_RECORD"},"message":{"type":"string","description":"Interpolated human-readable message"},"args":{"type":"object","description":"Arguments used to interpolate the message","additionalProperties":{"type":"string"}},"recommendation":{"type":"string","description":"Recommendation on how to fix the reported problem"}},"required":["key","message","args"],"title":"AprfMessage"}},"object":{"description":"Parsed record value; null whenever `errors` is not empty","nullable":true,"type":"object","allOf":[{"type":"object","properties":{"version":{"type":"string","enum":["APRFv1"],"example":"APRFv1"},"ruaAddresses":{"example":["reports@example.com"],"type":"array","items":{"type":"string"}},"sdi":{"nullable":true,"type":"object","allOf":[{"type":"object","properties":{"header":{"type":"string","example":"Signer-Info"},"separator":{"type":"string","example":"^"}},"required":["header","separator"],"title":"AprfSdi"}]}},"required":["version","ruaAddresses","sdi"],"title":"AprfRecordValue"}]}},"required":["raw","errors","warnings","object"],"title":"AprfRecordValidationResult"}}},"required":["domainName","selector","recordName","isWildcard","status","errors","records"],"title":"AprfLookupResponse"}}}}},"400":{"description":"Bad Request"},"422":{"description":"Unprocessable Entity"}}}
+>
+  
+</StatusCodes>
+
+
+      

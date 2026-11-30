@@ -1,0 +1,72 @@
+---
+id: dns-lookup-for-mta-sts-cname
+title: "CNAME lookup for MTA-STS record"
+description: "Resolve the _mta-sts CNAME record for a domain and validate its target"
+sidebar_label: "CNAME lookup for MTA-STS record"
+hide_title: true
+hide_table_of_contents: true
+api: eJztV1tv2kgU/isj70siGTBRdyvxRpM0ym5JI6C70iIUHewDTGN73JkxFyH++54zNsaGNNmVqn1qhIIv5/Kd25yPnRehCbXMrFSp1/OGaFS8QmGXKJ4SCy1jjbh+6A9uhcZQ6UjMlRYgIpWATAWkkVhBLCOwKCSJWtALtJ7vqQw1sNH7iMxGqfmk1HOefVR6YGFkzXUKCZJcBpouLGrj9SY7zz3teQls+gscGBLQ+C2XGsnKHGKDvicZ57cc9ZbeNtGPCTWpyiRPBCxQqLkLJISQ/hPcRMaxNBRHGhkxCaatOdpwKQidLyatLt1rlRTiZNvQVwJeb+fhBpIsJmC/BkHge3abMcg0T2aovf3er3AXaWmgtjo/Bf2C4cNVO1SJV3kwVst0QR6mbNFkKjVoWO8qCPirGT3pUWQWU8vvIMtiGboSdL4aFtjVHJcO1OwrhlyuTHPBrCzMa1jXhEoUPgUcxzBjuBzU3j+ok2jzlX9mH+L489xV+HXPK2oEWYA99X7M1Wg8WnU98i+j1wWvgqvfgvfdoEv5CoK/uVS1ykwqb84S5dhK6/SKFr1JzdD1/J8Q5+jtp6SNWittal5Ba+CaSouJeTuzz7h9CXKzkH/g9tC6CRpDndyIanA/Gt0/3D3dPIyehrfXn4c3nIuD5JvW76lFdKZiGtlILPME0pZGiLh6lTuyR4P8YjxNY329yBPqOCNyQ+asojGrzJ9EAFEkWQ3ix0ZOTpvdL6fprUA+4QLCrcBNiO6RCGMwRrCyuFhTjQUdLtJuxVrapaDBSlTaMqhXMkRz6ble4KeYRmC/03Snp2NdXtBnqdYc9FxuXLAaM6U5r1R1ymdy1nFc/2Otyiyfdd7gUAbSXoNOCcvPnvvZc/9Tz52o8zKoDr5aP55ZcCt9WK4ptkOG3r20qD5AJIbkAY3ljLy7ujqX+ZJSOCFj4h65TcnV1kVG6zvnDLtlMkPQtIJ7kymvSAvcPhOPmlQUdINBErtYKiYhBTHJwC7pphPhqrPqdmj3t2In2ynpTicsqQmX7cBLch2T0tLazPQ6HUvIIZNtBLONEtBhGyjt0yO4ES/aotM+OIj9nL1WtWZDZ5W+w5Q5E4qtyoljhRw9FfoZU2p0SrkAMkJ9T1v9QCLYVpkDv7wghpUA7WTv97/GnN3ZK/7/m42KQbyl4TfccNFkOlfOfdkwt5S4m0F/eC36j/figmpxSVrV8ve67aAdnCXoqPWYz4jcOOUbFbrToBinggJBSUoKUlap0dtmHY/1Y9pFODfUCwuH9BXBjkwWHZZrZ25eZxA+L7TK0+haxYrS5P3y0f053mPHuLENFJyQTBlLp2ANZUGyi1Z0JHsw7reI6ZS8+zQZuyPX+3GkvSybJcSdLGYmuy9TtivnZkIoVlyqLgOqZofPl8IvV8BFRNOwpCBZZbebgcEvOt7v+XFBg3mqIunG+8jtvxvij2X2L8bp1mT9l8fK0T7i1Uzw/z3Ui2F5eF6K111VPxaOjqZ8o2XBpCdMOJe0Jt0JV+5xrx/y6qlpnRH9ff3Qu7vleYTm+J8Mb52XQ7qt2abKOYkxn0JUvQN0dyoxI97v/wHa/uHc
+sidebar_class_name: "get api-method"
+info_path: dev-api/easydmarc-api-dev
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"CNAME lookup for MTA-STS record"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/dev/v1/dns-lookup/mta-sts/cname"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Resolve the _mta-sts CNAME record for a domain and validate its target
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"maxAgeMs","required":false,"in":"query","description":"The maximum age of the cache in milliseconds [0]-fetch dns, [-1]-from cache","schema":{"example":5000,"type":"number"}},{"name":"domain","required":true,"in":"query","schema":{"example":"example.com","type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"","content":{"application/json":{"schema":{"type":"object","properties":{"raw":{"type":"string","nullable":true},"object":{"nullable":true,"type":"object","allOf":[{"type":"object","properties":{"version":{"type":"string","example":"STSv1"},"id":{"type":"string","example":"20260710120000Z"}},"required":["version","id"],"title":"MtaStsDnsRecordValue"}]},"errors":{"type":"array","items":{"type":"object","properties":{"key":{"type":"string","description":"Key of the message","example":"MISSING_DNS_RECORD"},"message":{"type":"string","description":"Interpolated human-readable message"},"args":{"type":"object","description":"Arguments used to interpolate the message","additionalProperties":{"type":"string"}},"name":{"type":"string","description":"Legacy exception class name (wire parity with common-services)"},"recommendation":{"type":"string","description":"Recommendation on how to fix the reported problem"}},"required":["key","message","args"],"title":"MtaStsMessage"}},"warnings":{"type":"array","items":{"type":"object","properties":{"key":{"type":"string","description":"Key of the message","example":"MISSING_DNS_RECORD"},"message":{"type":"string","description":"Interpolated human-readable message"},"args":{"type":"object","description":"Arguments used to interpolate the message","additionalProperties":{"type":"string"}},"name":{"type":"string","description":"Legacy exception class name (wire parity with common-services)"},"recommendation":{"type":"string","description":"Recommendation on how to fix the reported problem"}},"required":["key","message","args"],"title":"MtaStsMessage"}}},"required":["raw","errors","warnings"],"title":"MtaStsCnameResponse"}}}},"400":{"description":"Bad Request"},"422":{"description":"Unprocessable Entity"}}}
+>
+  
+</StatusCodes>
+
+
+      

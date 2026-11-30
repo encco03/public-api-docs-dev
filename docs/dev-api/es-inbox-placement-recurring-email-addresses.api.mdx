@@ -1,0 +1,72 @@
+---
+id: es-inbox-placement-recurring-email-addresses
+title: "Gets recurring assessment recipient email addresses."
+description: "Retrieves recipient email addresses for a recurring inbox placement assessment based on the provided provider configuration."
+sidebar_label: "Gets recurring assessment recipient email addresses."
+hide_title: true
+hide_table_of_contents: true
+api: eJztV11v2zYU/SsE95IAtpV0e/Kb634gw4YaToYMSIOAlmibjURqJOXYNfzfdy71YTl23GY1sIetD41kXd57eHg/Dtc8kS62KvfKaN7nY+mtkgvpmJWxypXUnslMqJSJJLHSOXyZGssEfS+sVXrGlJ6YJctTEcuM7AVZufA4EU4mzGjm55Ll1ixUgvfqwbLY6KmaFVZQ9B7vcJPL8uUqARjpHoLvh8b3QxP1IaB6aFBhcS6syKSX1vH+3ZprvMDJn933wq2upUbA7ic7E1q5OkSHK9r0XAp8xNsuF9cx4LgA3cq/Cuk88ya8uhzkTBVtreWQNkCGykqgn4rUyQ538RxIeX/N/SonPM4TfL7ZdA5DvDX20eXY70nwPdXe2JPyc1UexElAL7tV0K4zhY3lN8AORZpidzj6pIg9c4S9x8ZVZEqRsSwd4WGmEHDFEoMz1pR5USJTnCwTOphaxGCgKzdKe2JAwGNY3FXOpAKWSCRWBztzUth43kG+FdrTnyw3TnkZlR/Oe2wQxzL3ALIQKTbVZ5+5xJm4cCafOSjDL0hDj+TP8H4WI7O7SsMAjtRCnr+KyA6XusiQpq0olMFVAH7fZvppmxHuUJBAO47Crr4zRRqH7lhW7GEX1goKAeIydyg5DmM+LeRXIW6Q3ZcY4OytSVZksYXkbQFEaEUeDYY+iTxPVRy8Rl8cgVrvuzaTLzL2dGaWmpZXMlBStzZ3yBSJrMirSEc7iyo7ZMQEaQAad+g7VIXcK5/ST1fUH0d1exw0nXdc98lxuW06nQ2R4HKjXRn2zcUF/dmln5+MimaAuNfkECqDGvuVxgzyahZCj6ycquUB604ryG/C+eFc6JlMBgE7FZLAE0/QD7peZdSi9sNtE+GuDfn+JY5vgGvc2I0rQit+31xc/k/paSn95VCWVlnNlIP6QMtWSY8H2wP017aiQM/QvuKeltY4q7U/H42jTenCWPU1LMEaR1Wm/CrojQlmCcq3f3dP7caLGcmQcqes2SqRAI0yN6RvMITCGQs/xxtm3CJaXEblNIiC8uk2yidqlE8UTrPbVj5O2kUtewqb0hT2Pnf9KPJAL3LVozGTZBh2PZFxwldDv6bUK7PrbdjAoCA0TV6Qo70e/VFq0mmSrTB0mcDsdOjY5lFqVjiShFuu67ZMviqGOtXDhzqbfr29oROYHIn/Oh9NTX1rRWcnDB0pleR4OyreL0WWU8rutvbnLbpVPkpPTcBfpTpJu3e/D8ZDNhhdsTMc8jnC0nGVXF72LnoXewxvV42KCfpFWPzOxAXlQkjgqquIOFRmNXabZfi6mwjbBID6IZzLbmpmAekRw0hls4jsenlQLRMRP84sVFQyNKkBz/ynD+EfTbcUhbz0OyiIUcryTOgWyo/Su9b9oXVfePHS0XvO0HrbU//tS0uVQh6bj+AQ2mZTsb+uavsO2Bd06pehWCu196zCg06q4PGqZ7eqHDU7p34BZ+s1QfzDppsN/VzqKKr9BGJokrZ01ouU/YgwPLjfR7nal6pBTNMEJGV4MnA/jm0H2j29WEXYQvPu1FeYUzB6/LZ4BO3xa+tJif0HN8bvBX77AuevQv2fuDoeYfTATXuHydJqWPLVvSFHW4s9ubldUQI/attWK6NP1zQwJ9UFKjMJrbHiiRoX/g9C14TzK8Uq/bbmKfRjIWZkW/qkmSB2h/yzER0qr1a3etVCiM4XLG5Ia6D71RQF7QG4cP43Zyyirg==
+sidebar_class_name: "post api-method"
+info_path: dev-api/easydmarc-api-dev
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Gets recurring assessment recipient email addresses."}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/dev/v1/sender/inbox-placement/recurring/email-addresses"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Retrieves recipient email addresses for a recurring inbox placement assessment based on the provided provider configuration.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"X-EasySender-OrganisationId","in":"header","description":"Scopes the request to the specified organisation.","required":false,"schema":{"type":"string"}},{"name":"X-EasySender-WorkspaceId","in":"header","description":"Scopes the request to the specified workspace within the organisation.","required":false,"schema":{"type":"string"}},{"name":"x-request-source","in":"header","description":"Caller-product scope. Required on Resource Registry domain add/delete and on read endpoints that source-isolate per product (search, count, composite/search). Accepted values: \"easysender\" or \"platform\" (case-insensitive).","required":false,"schema":{"type":"string","enum":["easysender","platform"]}},{"name":"workspaceIds","required":false,"in":"query","description":"Scopes the request to workspaces within the organisation.","schema":{"type":"array","items":{"type":"string"}}},{"name":"workspaceId","required":false,"in":"query","description":"Scopes the request to workspace within the organisation.","schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"required":true,"content":{"application/json":{"schema":{"type":"object","properties":{"providers":{"type":"object","additionalProperties":{"type":"number"}},"workspaceId":{"type":"string"}},"title":"InboxPlacementAssessmentRecurringRequest"}}}}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"","content":{"application/json":{"schema":{"type":"object","properties":{"recipients":{"type":"array","items":{"type":"string"}},"emailInvestigationPrefix":{"type":"string"},"recipientsLastChangedAt":{"format":"date-time","type":"string"}},"required":["recipients"],"title":"InboxPlacementTestRecipientsResponse"}}}},"201":{"description":"","content":{"application/json":{"schema":{"type":"object","properties":{"recipients":{"type":"array","items":{"type":"string"}},"emailInvestigationPrefix":{"type":"string"},"recipientsLastChangedAt":{"format":"date-time","type":"string"}},"required":["recipients"],"title":"InboxPlacementTestRecipientsResponse"}}}},"400":{"description":"Request is invalid."},"401":{"description":"Request authentication is required."},"403":{"description":"Request is not authorized."}}}
+>
+  
+</StatusCodes>
+
+
+      

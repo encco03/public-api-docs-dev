@@ -1,0 +1,72 @@
+---
+id: es-domains-is-charge-notice-dismissed
+title: "Check Domain Addition Billing Notice Dismissed."
+description: "Check whether the organization has dismissed the domain addition billing notice."
+sidebar_label: "Check Domain Addition Billing Notice Dismissed."
+hide_title: true
+hide_table_of_contents: true
+api: eJzlVltv2zYU/isE95IAtpVse/Kbm7RFB2wrkhQZkAYGRZ1YrCVSIyknruH/vnNIyZJrx20W72l+sC3xXD5+57riGThpVeWV0XzML3KQc/aYg8/BMvxixs6EVl8FCbBcOJYpVyrnIAvHmSmF0kxkmQoSqSoKpWdMG68kjPiAmwps0P6QoQNw06jipspNZS7sDKZReLqxjFqVsKIED9bx8d2Ka3xA7b+Gb4VbXoPOwA7/DMhca3vAFd0gB4GH+LR9sWuJOFyAbOHvGpxn3oRHV4FUDwrvY3oGCTkJKotwxg+icDDgTuZQCj5ecb+sCI/zFi/L1+vBfoi3xs5dJSQcBd9ja409Kp8j6118Xgn6adg4HTpTWwnfAXshigJvV1mT1dIzR9hH7KrxzDANriAawj8zhQ6XvURJMigwskzoIGrRB0O6KqO0JwYEWgzKQ+VMIVASM4i1zk4cCCvzAZOm1p5+yso45SGJB6cjNpESKo9AFqLAS43ZZw4YExdi8pkjZfimQssPxpb4fCKFQ2caBdCQWsDpi4gccNB1iWna80IZ3Djg932mH7uMcPucBNoxFHb5gymyMegOZcUOdmGtIBdIXOn2Jcd+zMeF/CLEG2T3hMFVBuMVkP98dkY/256vwNdWR9ddx3Je+NqReWm0B+1JUVRVoWRwnHxxpL3a9W7SLyA9hdVSQ/Mq+u5aVieaGlOA0Dtk3Pa6amx8TZcMbTUF0B3SEZVnj+q7nifMJzr89ex837Ujy6JGL9o312LKsdYWWibdX57XRWHEFUwYq762YBzI2iq/DP04xVrDLB/f3VM4vJhRm+aXsbNzfIW9OzfU8GcQWBM+xwcs/UWyOE9ikSTNJEgiG8PIRtIfAw7sop0BtS2oJXlfuXGSeIQqKjWimstKrPyRKDmBaXFeUwhjlN4EtJOaMGzCRIZ2YvQeNE0rYEvsQExgI3GYQ2aOsakdzbWO2DZHQ8gjHYPmzzsse4G5xX+7vSG60wP+X2Zjk5vf0xhsuaH4Kf1ggnvlCzqgMXX5++Tqgk0+fmAnGJlT1CK2IxXno7PR2Q5BndbHOsWyCcqXRtYlshKSrSkuIUNxNS1ko4an23Hs4oednC76NCzMLCA9IJiocpaQ3KgKHTgVcj6zOBGyC1MYpIn/9C588EwU/gae/BYKIgTHhi+F7qGM20/MYjZpV5o3zUrzRyzWy65GvyFn1XWV/2KRagLq8S4JDhdsu+uGzFVTX9glYEFBPA+l0wyipsooLv06o5Oupwx4jnSQidUqxXH4yRbrNb2OjZ3qD6VFWvQa/7OXf82k2nvLOSx3Z2eY7via06g6GrjXY9uCdk8PVhG20C0H7U51DEYPr68H0B7eo49K7L9YYX8U+O0znL8I9f9ilz3A6J7Vf4vJKBVh9M52lqZ1f+i/f0sTSGwPvG/GVaiAdhvVy55t7EBB4obmLnahFmqYw+gI159/AE8EJ1Y=
+sidebar_class_name: "get api-method"
+info_path: dev-api/easydmarc-api-dev
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Check Domain Addition Billing Notice Dismissed."}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/dev/v1/sender/domains/charge-notice/dismissed"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Check whether the organization has dismissed the domain addition billing notice.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"X-EasySender-OrganisationId","in":"header","description":"Scopes the request to the specified organisation.","required":false,"schema":{"type":"string"}},{"name":"X-EasySender-WorkspaceId","in":"header","description":"Scopes the request to the specified workspace within the organisation.","required":false,"schema":{"type":"string"}},{"name":"x-request-source","in":"header","description":"Caller-product scope. Required on Resource Registry domain add/delete and on read endpoints that source-isolate per product (search, count, composite/search). Accepted values: \"easysender\" or \"platform\" (case-insensitive).","required":false,"schema":{"type":"string","enum":["easysender","platform"]}},{"name":"workspaceIds","required":false,"in":"query","description":"Scopes the request to workspaces within the organisation.","schema":{"type":"array","items":{"type":"string"}}},{"name":"workspaceId","required":false,"in":"query","description":"Scopes the request to workspace within the organisation.","schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"Returns the dismissed status.","content":{"application/json":{"schema":{"type":"object","properties":{"dismissed":{"type":"boolean","description":"Whether the charge notice has been dismissed."}},"required":["dismissed"]}}}},"401":{"description":"Request authentication is required."},"403":{"description":"Request is not authorized."}}}
+>
+  
+</StatusCodes>
+
+
+      

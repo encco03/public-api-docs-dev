@@ -1,0 +1,72 @@
+---
+id: dns-lookup-batch-aaaa
+title: "DNS lookup batch for aaaa record"
+description: "DNS lookup for aaaa record type for a list of domains"
+sidebar_label: "DNS lookup batch for aaaa record"
+hide_title: true
+hide_table_of_contents: true
+api: eJztV0lv4zYU/isEe2kBxZLTdNL6pngpUkzswHamBYwcaIm2NZFIlaQ8MQz993mPlC15yTbn8SGRxLfxews/bmnMdaSS3CRS0A7tDScklfKpyMlCKsLgRxSPpIqJ2eTcfSRpog2RCxLLjCVCU4/KnCuGNm5jsBIL/dkauWEmWoVgBERypljGDVeadmaPHlX8/4JrcyPjDe1s7WuiOKgbVXCPRlIYLgwusTxPk8ia979qjHNLdbTiGcMnjAt8yvlXHhn0ozAYk3CNqxl7Dpf8TjckRZHNuQJJ/syyPIVPfwRB4B0hMV1xAspJVmSELTlu18CniIFjkgiSJSnAANCIWJNZ8Hix4LBXAlv3yOyiDe9KZk6clmC8ggrC2Lud7R5bkczqeFpSLSkAVIXLlGIbWE0Mz5rb0EYlYknLsvQa4M32ntBCYtAPxQzYVIxtKvXYQY+6VlnnUmiH12UQ4L9DLOjH0/FS1C+kyQV9ujsPspWmbI7bWLBU83NpcspEQHnt0hTCryrcVjPTB4jj3tk3dPoOJyDZtKoPzM4Qt3YHyijotH8PBu7J/fmrG3T+vP4U4sINKHU67Y9k19tBdpIVjAqaSvP4eLssTUcLiOoN1MvDCnHFMXKi5SOsrlmaxMy5O+e9Xn8B93cGQrlSUuk3nWRca+hFbccQusNxVXv7sdJ74ptzdXcaCAjutnkaUwurqXp+n7nGl1OzLXrc1hhm7aHR3F/2SnfVIqp+Y0qA5xcwrVZ/Avp+QBOxkOfBxJWfSL4XySPdqvMbBVtB3TDTE7q2NOa6SKv5BKeY2kwMM8ULda7t2puHwuSh2+1PJucG1h4lDrQBA65lh6NeOA3tw3Qwehj24HF6e9cfPUzhqT8ej8bwf9IffxmEt59R7r/e6C68HeLe3oy1WTw1Dm5GV1u2GJgEgDewk3MM59TLXvwMKBXzO8CmfR1cBZ+uL/EsC85TDeqOUa+u4sa5cZikZriP504fS0nAy9U5GnLDYrKnLihzdSozlIYMZCFiK3F5eSrxIKDJIqxHOPBJX0AQG1vSQOYKhS+Y/jlnCiAEplpioAwn6czSY8dsMXxgsyuJfDeX2jYvMyt482O+9tdtH6jghUPURx7tz5GBUfSj1o4Fb2mhUtBYGZPrju8bhCZPWpzpTZwxFbUYsJTHOrQJ0iw3G25sgGGBLveJR0Mnaf+bCyTnnGxkAew9wr0TI5+4IIXGU4CBEeB2wOkwOusC1CoEvOphIFXGgIXQf/6dIrbzV/x/zMaeP76l4R24wZQh/RzX94j+rmqbvL8i9zv+/Srpbsz5XW32IRe9u3DcJeH9LfkVcvsbVjgk0KHbbgWt4ATzWuu+mANbtso9GRUZAL3rDOTUzDE75K5NNVg9LI26JCrm+gy1tbSRviLoJ9nSR7lWbofYnEVPS4Xt0ZWpBOTpLwP7s6PPTPmzOYgCMcbizphoRNm4JNqaPr4qHqOxrW8PP3zBrDJvIEI/T3HqlBVE26rvYBzxNaamjf73vYc7cxdQ13/QTStsV5DfbudM8weVliV+toPK3U3XTCXuPjDDmlhxFtthUB3JtOv2czHFqOy8K+zxfnwzKr2dRghtl5tXZZsT5X40wXqfV5fjTMao48asvbNQe+lGbTsNqntMysSysMc8dTYxgeywR486rHnYMbFpRAjwWIkpjgqAyKu2YkcHHj5l+R3V74As
+sidebar_class_name: "post api-method"
+info_path: dev-api/easydmarc-api-dev
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"DNS lookup batch for aaaa record"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/dev/v1/dns-lookup/aaaa/batch"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+DNS lookup for aaaa record type for a list of domains
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"required":true,"content":{"application/json":{"schema":{"type":"object","properties":{"maxAgeMs":{"type":"number","example":5000,"description":"The maximum age of the cache in milliseconds [0]-fetch dns, [-1]-from cache"},"domains":{"example":["example.com","example.org"],"type":"array","items":{"type":"string"}}},"required":["domains"],"title":"AaaaBatchRecordsRequest"}}}}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"","content":{"application/json":{"schema":{"type":"array","items":{"type":"object","properties":{"domain":{"type":"string","nullable":false,"description":"The domain name of the AAAA record.","example":"example.com"},"raw":{"nullable":false,"description":"The raw AAAA records.","example":["2001:0000:130F:0000:0000:09C0:876A:130B","::1"],"type":"array","items":{"type":"string"}},"object":{"description":"The parsed AAAA record.","allOf":[{"type":"object","properties":{},"title":"AaaaRecordObject"}]},"validation":{"description":"The validation of the AAAA record.","allOf":[{"type":"object","properties":{"errors":{"description":"The validation messages for the DNS record.","type":"array","items":{"type":"object","properties":{"key":{"type":"string","description":"The key of the validation message."},"message":{"type":"string","description":"The description of the validation."}},"required":["key","message"],"title":"ValidationMessage"}},"warnings":{"description":"The warning messages for the DNS record.","type":"array","items":{"type":"object","properties":{"key":{"type":"string","description":"The key of the validation message."},"message":{"type":"string","description":"The description of the validation."}},"required":["key","message"],"title":"ValidationMessage"}},"info":{"description":"The info messages for the DNS record.","type":"array","items":{"type":"object","properties":{"key":{"type":"string","description":"The key of the validation message."},"message":{"type":"string","description":"The description of the validation."}},"required":["key","message"],"title":"ValidationMessage"}}},"required":["errors","warnings","info"],"title":"DnsValidationResult"}]},"queryStatus":{"description":"The status of the AAAA record.","example":"SUCCESS","allOf":[{"type":"string","enum":["SUCCESS","NODATA","NOTFOUND","TIMEOUT","ERROR","SERVFAIL","NXDOMAIN"],"description":"The status of the A record.","title":"DnsRecordStatus"}]},"timestamp":{"type":"number","description":"The timestamp of the AAAA record lookup.","example":1704067200000}},"required":["domain","raw","object","validation","queryStatus","timestamp"],"title":"AaaaRecord"}}}}},"400":{"description":"Bad Request"},"404":{"description":"Not Found"},"422":{"description":"Unprocessable Entity"}}}
+>
+  
+</StatusCodes>
+
+
+      

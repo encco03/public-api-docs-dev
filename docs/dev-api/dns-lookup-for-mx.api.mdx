@@ -1,0 +1,72 @@
+---
+id: dns-lookup-for-mx
+title: "DNS lookup for mx record"
+description: "DNS lookup for mx record type"
+sidebar_label: "DNS lookup for mx record"
+hide_title: true
+hide_table_of_contents: true
+api: eJytV1tv2kgU/isj70srESBRttny5gZSsQohApKthHgY7AlMY3vcmTEBIf/3PWc84AGbJM1uIxVfzuU737nM8dYLmQokTzUXidfxundjEgnxnKXkSUgSr4lkgZAh0ZuUeQ1PpExSlO2HIB0m6tYI3wg5WMPrlEoaM82k8jrTrZfADYjFdO0v2ECBgGS/Mi4ZKD/RSLGGx9Hrr4zJDbw9xDJZMgKqPM5iQheMiCei4VFAA/ifJyTmUcQVwEtCRabt2dkT08GSAKgGmZ6dw70UcSEOthX8xNTrbD22pnEaAbA/2+12wzORdbwki+dMenne2OMORUwBn4tay+wYdI3h3VUzELG396C05MniwIN65qkfhpIpxd6mp8ZTgcc6mAsRMZqAhxmaUqlI0CzIX7Tb+HPIL1gE7jRLNL6jaRrxwOS29VOhwNZxaD2I+U8WaEy0xErQvDBviSrlbKiNk5RUM13YIEiMKb2XJYdkDn7YAlTkhUkGN2CZrYChHEM0b6qR3XKlsVwcbTSp927KpFApKXLLNYvVf4k0yaKIzjFUm7rXQ7TFvEfYPEkWBkpfPugSNE/5QMM2ygqBqAq9rFhYapNCGI3QKBo+mQ5/na14PTqVIh95P8zRh5OSSi4k1xtH0nZzHSU76UoKXHbO2zneBUuaLFgd91W7O2mimFwxWVZaSTk8iJpHuaX79q/NQmRLuX9P9pKEKiUCTjWk54XrpQnjyL3rd+qdN80fPPyraf682Ztkl+PK4+qRRjz0XahHM+eYkb4iK9QpUbuIcGzluTvvpmUWHeJdempgYBBcG2oHttSGRYnkx9bLUjxQ2onPQNzgpQX+ulSU72u792O1+8w27ysvENy5dYDEQAScjU2sJHv9PnPOk6rZpndMH8IsPTgUPu6VBvYlqpoTa6ypzk6UtTLvKjza3eNwUI0frq9743Hd3CnPGWh4xFnK3g27/sQ3F5Ob4cNdFy4n/UFv+DCBq95oNBzB77g3erzx+7co96M7HPj9O4zuLcC+m3fLRDdRRYnZuE1NaQ6caYjkfbNpL/4uZs6vLq8uLi6vvn69+vLlOGPl8gKHR6MsP6fKD/Pkgq1prGpLOetRTWft2i03epd1C8g3GpIRGASnnpG5rMrcCU1uRJaYA//y4qIq8ZBARwVYfHAUkl6icYagT1gNs+JYgIKZMyqB9M50hsuRpgvcUM26W2ywCB4216XAvXbBTKNSvYSbVshWrdV5C/bKsyIJrRh33WLOFotuJiOQXGqdqk6rpZHFlDcZVZswpjJoUhj1sxLRGPeqov+/GVx+hq72FYKGKvXxnSW4ezOyEZkkNMCQiRbPLCGZgi4gFIzAMgdL3G5XNAO6CLxhL2BTjymc+N7f/0yQ0vkr/n/Pxn5hfEujceDGnC/JkzDubfX0gLjuwB9dE/++Tz5BAj5j5QLbBRXnzXazXSGo1LrP5rDLGuWuCLIYWNlVPG68tFh57A6+V4O3h3ks82fP6jUUwMIgfUWwxeNFC+WaqRlNcxo8LySW8LWIBNDk/XFj/pmBpidsrQ9QICGpUDqmiYPy1IfZMQvbcqd/82POpkEDglYaYS/nloKtLX5ocrZC6nF1KBsAj4I1dswScKLUdjunij3IKM/xcfHBgo0RctOWYf2K6oL9f7/2akMzZ637NQqzMLOr8O9A/TSyU/Azed3VfkK+7qgQPv4WLHVmeCN5sepP8VhZMhqaaWYXCM+HcZBqR6vyOZe7A+57D9uQHnb9Uc+65yxNNo5tyLaRmODwgYzvIjDDCM+9PP8X5tqLBQ==
+sidebar_class_name: "get api-method"
+info_path: dev-api/easydmarc-api-dev
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"DNS lookup for mx record"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/dev/v1/dns-lookup/mx"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+DNS lookup for mx record type
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"maxAgeMs","required":false,"in":"query","description":"The maximum age of the cache in milliseconds [0]-fetch dns, [-1]-from cache","schema":{"example":5000,"type":"number"}},{"name":"domain","required":true,"in":"query","schema":{"example":"example.com","type":"string"}},{"name":"skipAddresses","required":false,"in":"query","schema":{"example":true,"type":"boolean"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"","content":{"application/json":{"schema":{"type":"object","properties":{"domain":{"type":"string","example":"example.com","description":"The domain name for which MX records were retrieved"},"records":{"description":"List of MX records for the domain","type":"array","items":{"type":"object","properties":{"domain":{"type":"string","nullable":false,"description":"The domain name of the MX record.","example":"example.com"},"raw":{"type":"string","nullable":false,"description":"The raw MX record.","example":""},"object":{"description":"The parsed MX record object.","allOf":[{"type":"object","properties":{"mxRecords":{"description":"Array of MX records","type":"array","items":{"type":"object","properties":{"priority":{"type":"number","description":"The priority of the MX record","example":10},"exchange":{"type":"string","description":"The exchange server domain","example":"mail.example.com"},"addresses":{"description":"The list of IP addresses associated with the exchange server","example":["1.1.1.1","8.8.8.8"],"type":"array","items":{"type":"string"}},"isValidAddresses":{"type":"boolean","description":"Is valid addresses","example":true}},"required":["priority","exchange","addresses","isValidAddresses"],"title":"MxRecordObject"}}},"required":["mxRecords"],"title":"MxObject"}]},"validation":{"description":"The validation of the MX record.","type":"array","items":{"type":"object","properties":{"key":{"type":"string","description":"The key of the validation message."},"message":{"type":"string","description":"The description of the validation."}},"required":["key","message"],"title":"ValidationMessage"}},"queryStatus":{"description":"The status of the MX record lookup.","example":"SUCCESS","allOf":[{"type":"string","enum":["SUCCESS","NODATA","NOTFOUND","TIMEOUT","ERROR","SERVFAIL","NXDOMAIN"],"description":"The status of the A record.","title":"DnsRecordStatus"}]},"timestamp":{"type":"number","description":"The timestamp of the MX record lookup.","example":1747224799766}},"required":["domain","raw","object","validation","queryStatus","timestamp"],"title":"MxRecord"}}},"required":["domain","records"],"title":"MxRecords"}}}},"400":{"description":"Bad Request"},"404":{"description":"Not Found"},"422":{"description":"Unprocessable Entity"}}}
+>
+  
+</StatusCodes>
+
+
+      

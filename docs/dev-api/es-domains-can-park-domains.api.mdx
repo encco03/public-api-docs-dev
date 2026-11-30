@@ -1,0 +1,72 @@
+---
+id: es-domains-can-park-domains
+title: "Check Domains Park Eligibility."
+description: "Returns, per `Domain`, whether it can be parked. A domain cannot be parked when DMARC-compliant emails were detected from it during the current billing period."
+sidebar_label: "Check Domains Park Eligibility."
+hide_title: true
+hide_table_of_contents: true
+api: eJzlWE1v4zYQ/SuEekkA2UrannzLJtkiBYoNkhQpkDWyFMXYXEukSlJ2XMP/vW8oybJrx9lsfFk0h0Qfw5nHN8M3oyyiTDphVemV0dEgupG+strFrJSWfbkwBVf6S8xmY+nHeKI8E1yzVLKS24nM+uyMZcGInmvju1e0RrOLP85uznvCFGWuuPZMwjZ3bCatZJn0UnhYPllTkOusskqPGCIxUVkrYZ+qPKdngKNM1o/iyOCSE9qrDHile6zju0cAeKTQ7QPY4pYXiGJdNHhYRBo3WPNX75K7+a3UmbS9T3bEtXKtxzhSRMNYcrzE3SY7twLRXQBo5d+VdJ55E25dKYV6UtiMWXNIeMlQWQmwTzx3Mo6cGIOFaLCI/LwkPM7TtqPlMt4N8d7YiSu5kAfBN2u9sZnyYySOXh8E9HOvCdpzprJCvgL2nOc5dldak1XCM0fY++ymicyMxnXtCBcjhYDzttZ4liWZzJFZxnUwtYjBQFdplPbEAIfHsLinnMk5LKmi22BHTnIrxjETptKe/hSlccrLpH5xjMIWQpZUnVOeY1MD9jmSyIkLOfkcgTI8KeH5ydgC90eCOwTTMIAjNZXHbyIyjqSuCpTpWhSq4CZANFxnetZVhNsVJNCOVNj5N5bIyqHbVxVb2Lm1nEKAuMLtKo7dmA8L+U2IV8iGNQY4+2CyOVl0kLytgEgY7SFB9IqXkC8RvCZfHYFabLs26VfIGeXMkkZ5JQMlrRrhslD6qmbqNH4DhWvIHlbugN8rn5NprdLXkL7LXI0UJFP5+U29OXIQPLjSoDRDhJ9PTgKwDZKvcRSb00UiymTniog8PBmv7H+vgx08ASIPHKy9S43JJdfRbg6jbslrZFLW3pOKmvwmF7/uor9JF1OOKQ3FUeh1wfb0ZVteoeS1b3JBS1t0zdpf9sahbk0ujFX/hCVY4yQaLyCHdplCCiFCg4chnRbPR9RFmy2GXaO1jg11YWhnSBX3Y9xBmqfJ9DSpRSxpaEpAdo9Ki46ltNO2KVc2px7hfekGSeIBjpeqTyKYFZDiPgfzww7ZLVVaXQsfAr6zioKuck6OthTkN6lpaJBsjpbAOJTdQU/MBANK5Wi86KhsRSPUT01A3Fx8hA5zHIHo9/s7IjjdE/9tPlZH6LUV8UYYyhidwJtOyC6fOUYtuXHWHtpDMlySzj6ZALepWJozwpDGzq6v2BFSd4wolJ2autP+Sf9ki9Bu1XWVQg3C4gsjqgIshnJsNIOLoBlND1gtw9vNvHf5RismYp57uRkFpHsME1WMErLrl6GFplxMRhYtPTs3uQGt0U8fww/e8dzfyWe/gYIIpNotuF5DeT6WYsKaOmd0mNnlphpukLHoxPEHGJ+b+vGgIsFwARlcNrlYNOcXwianVAOn4aQ2g0g3VK/OMU7lmA4+ViwWKaafP22+XNLjuo/T6c7QjNN8rc+/SN17BpOdm5rI+faoFIY5PI5oMjkYuPdj24A2pBurCFtQ37gdoQ/B6P6vlT1o9382HZTY7/hi+Vbg9y9w/ibU/4tPlz2M7vjS22Cytjqv+erdkaPOYmt+7FbUwPfaro8d159uqSWmzQBfmIzWWD6jDwz8Bhr6fwGtDgNDeLaIcq5HFR+Rbe2T2gDfbOP/acLh5LUTq56vIYTyBYs7miagfi1FYboAXDj/F8+dEnc=
+sidebar_class_name: "post api-method"
+info_path: dev-api/easydmarc-api-dev
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Check Domains Park Eligibility."}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/dev/v1/sender/domains/can-park"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns, per `Domain`, whether it can be parked. A domain cannot be parked when DMARC-compliant emails were detected from it during the current billing period.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"X-EasySender-OrganisationId","in":"header","description":"Scopes the request to the specified organisation.","required":false,"schema":{"type":"string"}},{"name":"X-EasySender-WorkspaceId","in":"header","description":"Scopes the request to the specified workspace within the organisation.","required":false,"schema":{"type":"string"}},{"name":"x-request-source","in":"header","description":"Caller-product scope. Required on Resource Registry domain add/delete and on read endpoints that source-isolate per product (search, count, composite/search). Accepted values: \"easysender\" or \"platform\" (case-insensitive).","required":false,"schema":{"type":"string","enum":["easysender","platform"]}},{"name":"workspaceIds","required":false,"in":"query","description":"Scopes the request to workspaces within the organisation.","schema":{"type":"array","items":{"type":"string"}}},{"name":"workspaceId","required":false,"in":"query","description":"Scopes the request to workspace within the organisation.","schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"required":true,"content":{"application/json":{"schema":{"type":"object","properties":{"domains":{"minItems":1,"type":"array","items":{"type":"string"}}},"required":["domains"],"title":"DomainParkEligibilityRequest"}}}}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"Per-domain park eligibility.","content":{"application/json":{"schema":{"type":"object","properties":{"domains":{"type":"array","items":{"type":"object","properties":{"domain":{"type":"string"},"canPark":{"type":"boolean"}},"required":["domain","canPark"],"title":"DomainParkEligibilityItem"}}},"required":["domains"],"title":"DomainParkEligibilityResponse"}}}},"400":{"description":"Request is invalid."},"401":{"description":"Request authentication is required."},"403":{"description":"Request is not authorized."}}}
+>
+  
+</StatusCodes>
+
+
+      

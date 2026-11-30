@@ -1,0 +1,72 @@
+---
+id: dns-lookup-for-tls-rpt-cname
+title: "CNAME lookup for TLS-RPT record"
+description: "Resolve the _smtp._tls CNAME record for a domain and validate its target"
+sidebar_label: "CNAME lookup for TLS-RPT record"
+hide_title: true
+hide_table_of_contents: true
+api: eJytVttu4zgM/RVB+9ICubWYfcm8bKbtFN1tO0Wa2X0IgoKxmURTW/JIctIg8L8vKTuOk/SyC0xRtIktkYfkIQ83MkYXWZV5ZbTsyyE6kyxR+AWKJ5f6rPPkEycu7gd3V8JiZGwsZsYKELFJQWkBOhZLSFQMHoXyTniwc/SyJU2GFtjsTUyGY+1ujXnOs6/GjhI3zPyFhhTpXAaWPni0TvbHGxme9mUKL4M53jk6YPFnriySlRkkDltSMdKfOdo1vd3HPyLcdFWleSpgjsLMQigRRPSX4KYqSZSjOHTsxLg3ac/QRwtB6Fpi3D6j79ak5XGy7ehfCrK/kfgCaZYQsN97vV5L+nXGIHWeTtHKomjVuMu07KH2Nj8E/Yrh7adOZFJZe3DeKj0nDxO26DKjHTq+d97r8b/96OkeReZRe34HWZaoKJSg+8PxgU3DceXATH9gxOXKLBfMq9J8GcZ9iGlzAKb1BuiCIMLqtfMHHIPVlkrEHMqNIELpPEnEaoFaaLN9uwJHZMt1TCb4PUzZJ6eTXFXAj3LwANZhvOfg8/vW2T2TpHquHBElUPrIbesoa5Ak32aBt+/nc0n0VmUJjpJJLCILcnT7OHwYLc/kpJng+ilnN4dBHBMNKg7Up8bULirxpm8xM9a7P5plmdSowVpg9imPqTuGUhRFk7bjGvSBZzaofIkudPKldsOQu78527KYkB201timk7ecv5GwZ1x/zKS/cL3t8JSwUcPvkfPu5vHx5v766fL+8Wl4dfFteMlZ3J780PoNdZLNTEKTLRaLPAXdtggx06F2R/Zo3r0az76xgZ3nKTWmEznT0xsiWW3+IAKIY8XXIHnYy8lhuVrV0PkokFucQ7QW+BJheCSiBJwTfFmcrKjagmaw8muxUn4hiDOp0W2HdqkidKeBechPUcfg32DxoYw0zwv6XZgVBz1TL1WvMVEpEVR1ymcqD7nH9d/VqsryEfPutmU4vN6YX+VUau0KU1HzyFipT8NqyrJNMvrptTn7BWIxJG/oPGfn0/n58ZnvmkKLGB/z5UqTr3WIktQn52yHqTFFsKQg/fGEJ7wHptJYEmFFiYZRkjguDGtoqasZ+AV96ca47C7PuiRd7SSc7ZJSt23mu1GlrFzCrazmNqFLC+8z1+92PSGHTHUQ3DpOwUYdoBJMduAeWSdK1n0JEAc5e63rzoaOqn6NmiUfxdrktCJEHD0V/ZnGbu6IJgLICPUAidJWA9lWlYNW9YEWhBRosMs//xlxdqfv+P9/NmoB/OhGa88NF03pmQnuK8ZcUeIu7wbDCzF4uBEnVItTulVPeXnW6XV6Rwna3XrIp6TN4fKlicJkKFurVHAola3aKepr9Ha/jrv6VQL8QlyYB6TvHOyqdN7lc50s9O4Uoue5ZSm8MImhNMnfvoafIHB+hC9+DwUnJDPO00RsoCx3xJKKYUck6WqTdlW6epiMzW5V+ZVbZ1U4T5i7WcKrWFElbVN1Dg0HXHKxzhhS3T18t+wfrkGIifphQWHylc1mCg6/26Qo+HG5x3FfxSo0+G45fTPIX7uavhpnEM3m6hzWH14MeUP971BPhtUoPRXvu6q33Z2jCX+xqlyaxrwKLEg0w4yrVF0OIhaixq2jTbVojr3rK+5I2B8AB+3bXMFArxu2qXLhxIjnEFVvCz3MJd5ViuJfxwB2bA==
+sidebar_class_name: "get api-method"
+info_path: dev-api/easydmarc-api-dev
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"CNAME lookup for TLS-RPT record"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/dev/v1/dns-lookup/tls-rpt/cname"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Resolve the _smtp._tls CNAME record for a domain and validate its target
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"maxAgeMs","required":false,"in":"query","description":"The maximum age of the cache in milliseconds [0]-fetch dns, [-1]-from cache","schema":{"example":5000,"type":"number"}},{"name":"domain","required":true,"in":"query","schema":{"example":"example.com","type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"","content":{"application/json":{"schema":{"type":"object","properties":{"domainName":{"type":"string","example":"example.com"},"raw":{"type":"string","description":"Raw record value, or null when no record was found","nullable":true},"object":{"description":"Parsed record value; null when no record was found or the record is invalid","nullable":true,"type":"object","allOf":[{"type":"object","properties":{"version":{"type":"string","enum":["TLSRPTv1"],"example":"TLSRPTv1"},"ruaAddresses":{"example":["mailto:reports@example.com"],"type":"array","items":{"type":"string"}}},"required":["version","ruaAddresses"],"title":"TlsRptDnsRecordValue"}]},"errors":{"type":"array","items":{"type":"object","properties":{"key":{"type":"string","description":"Key of the message","example":"MISSING_DNS_RECORD"},"message":{"type":"string","description":"Interpolated human-readable message"},"args":{"type":"object","description":"Arguments used to interpolate the message","additionalProperties":{"type":"string"}},"name":{"type":"string","description":"Legacy exception class name (wire parity with common-services)"},"recommendation":{"type":"string","description":"Recommendation on how to fix the reported problem"}},"required":["key","message","args"],"title":"TlsRptMessage"}}},"required":["domainName","raw","object","errors"],"title":"TlsRptLookupResponse"}}}},"400":{"description":"Bad Request"},"422":{"description":"Unprocessable Entity"}}}
+>
+  
+</StatusCodes>
+
+
+      

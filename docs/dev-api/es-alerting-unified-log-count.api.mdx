@@ -1,0 +1,72 @@
+---
+id: es-alerting-unified-log-count
+title: "Count alert logs."
+description: "Returns the total count of alert logs matching the filter."
+sidebar_label: "Count alert logs."
+hide_title: true
+hide_table_of_contents: true
+api: eJzlVstu4zYU/RVC3SSALTltV965mU4xRYsJkhRTIBMENHVtcyKRKkk5cQ3/e8+lJD/Gj2mQdFVvLIn3ce7rXC6TnLxyugrammSYXFOonfEizEgEG2QhlK1NEHYiZEEuiMJOvShlUDNtplFsootALk16ia3ISTb0IYcp8g9RBXIPtdETTfkDtB+iQUhX0smSoOqT4d0yMXiB1nPf0V81+dD3tnaKIMgftCPYnMjCUy/RjHRGMieH490ALmUBp/3K2bxWQXgFUKm4bk0Ia/DcWMbDVPvgFiK3pdRGyDzPcioASUgTRR18CDJ5ZbUJnBQJi1G5r70tJCQRsuicnXmSTs16Tc74r6ys14Gy5uA8FSOlqAoAMpcFohyKzwlJv/BwQu5zIqzDlwqWJ9aVeD9T0sOZgQAM6Tmdc6K9mlEpk+EyCYuKs4YwkGackKlLpHPLKGe6tZfcr1a9dab/7P8MoZso1P/optJo31XvdI5vOKlNj7TFQq/EV1+RipVGIBuD6aEiHovhKMRP1j36Sip6E3xPnTXxpAN6OR6/CeinDU5/tHuByi3+JfC1QX8K6x406ZxkF+i/0h+CfBjz20J+EeI1snvG4CuLto/Ivx8M+G/XMywoawKBTHAmq6rQKtrOvngWWO47sOMvpCL3OOaqoBvzkei2xDBD4wNtdRv5sDn8NiFyT2xl8q71gtCCDgW7GbH+b3Z6yWxx3cbLdYHij4OL/Yiv2wTLGm5MaMMV2ovOT5pE3R+O60LY2MaEdfrvqAIdT6p2OiwiFY/BVghgeHfPlQhyygzdwOX64Bt4e2aZ5MFvDZeHGd5An/NsfpE1zJN19N889DlTWcf+nty8o/7aFTzMIVR+mGUBMGWlU6awvARvprJMGEiH8YbL2lTup4h0VLP3dfnY0F7xfiHDy4nEAvwtJGjYo2vtIxlRe67cJqlda7KtNhW99uE9WFSi35JfP91yqscn/L/Mxrpfv6XR23HDtdNmYqP7tq+YM9/9Prq+FKOrD+IMNTmHFme7ScVFOkgHewnaaF3VY4xSVH5nVV0iK7HR2oGTKg5cyxxrNZzu1nFTP+xBDvSZOyAiPSGY6XKasVxaxYU2lupx6tA0+aUtLNKUfPc+/nAmi3BLz2EHBSeEm7KUZgtlHLGtgU2/Dn+54ZLX3YHa4gTgyrB3wZyrNjHLdkru4HnOBbmIY9Du6G5Wusc4LTHjPC/o/hlPGpSXyzGuBH+4YrXizw0r8xTloNZxscXaRwN8zZo5GN8jLfYXX7zhME/znnkzcK/HtgPtnl+cZmyR73rdneJlGf1f3DpPpPfArf1Ny3/6bnkC2OlL7n+I8bUNe+Lqu4O6kW4KvHW2dx1abW/tq483vEjk7t76auvEEejukmaxZRwUFCVueX2ChjrMcZ3CE24w/wB5mwJ7
+sidebar_class_name: "post api-method"
+info_path: dev-api/easydmarc-api-dev
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Count alert logs."}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/dev/v1/sender/alerting/alert-logs/count"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the total count of alert logs matching the filter.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"x-request-source","required":false,"in":"header","description":"Caller-product scope. Required on Resource Registry domain add/delete and on read endpoints that source-isolate per product (search, count, composite/search). Accepted values: \"easysender\" or \"platform\" (case-insensitive).","schema":{"type":"string","enum":["easysender","platform"]}},{"name":"X-EasySender-OrganisationId","in":"header","description":"Scopes the request to the specified organisation.","required":false,"schema":{"type":"string"}},{"name":"X-EasySender-WorkspaceId","in":"header","description":"Scopes the request to the specified workspace within the organisation.","required":false,"schema":{"type":"string"}},{"name":"workspaceIds","required":false,"in":"query","description":"Scopes the request to workspaces within the organisation.","schema":{"type":"array","items":{"type":"string"}}},{"name":"workspaceId","required":false,"in":"query","description":"Scopes the request to workspace within the organisation.","schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"","content":{"application/json":{"schema":{"type":"object","properties":{"total":{"type":"number","description":"Total number of alert logs matching the filter"}},"required":["total"],"title":"AlertLogCountResponse"}}}},"401":{"description":"Request authentication is required."},"403":{"description":"Request is not authorized."}}}
+>
+  
+</StatusCodes>
+
+
+      

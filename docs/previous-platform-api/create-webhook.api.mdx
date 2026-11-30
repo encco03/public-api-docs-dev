@@ -1,0 +1,72 @@
+---
+id: create-webhook
+title: "Create a new webhook"
+description: "Create a new webhook"
+sidebar_label: "Create a new webhook"
+hide_title: true
+hide_table_of_contents: true
+api: eJztV21vIjcQ/ivW9iuwQJJ7oZ+4XK5KdW2ihDRSETqZ3Vlw4rW3thfCIf57Z2zYl9AmrXofWqmn6AJje+bxzDzPONvI8YWNRtNoLME4oRbRrBPpAgx3QqvLNBpFiQHu4B7mS60fo05k4LcSrPug00002vqvwgDudKaETpRo5UA5WuJFIUXiPcUPViuy2WQJOadPblMAutfzB0gc+i0MxXUCLK0qnkNjl3WGwHWiFGxiREE+0fwz7mI6Y24JbF0hhCeeFxL8vT7qnAvFLlaIybLDLWY7vOVagaEbvhbkyiNklylFuqJTL4csuHG46ctgeHJ69ubtu/d9H6808vVYdzef2XoJpvLNICBfCynZHJil3LbjLZ0r7CiO97ZeovN4f9rGwO0mzblJPIbgrAGDG8M3Ryg+C+vojn47o1JYvK+wFSi71KVMmS3ndAxhOd0GNY1Sn/he6J6UQgTDCozIhLcYKLRxPQMJiBVaZth7wkFuj/O0Q/A8cbitsTbXWgJXR/Dvl4DVMc0SMQS/P0+7M15Kd+jYBmwyzChW3dXT0Ip1v4RKVrlEzE44SXjOm0y5CTRB5MGfLbSyobeH/QH9aoOeNMAuucVag8IEJwlYm5VSblidym/EsWD+KxS4UwJvw0SKUal6hmXavEABPpgPk5P0tAtn2Zvu28W7Zfe96D90HwdymJ+oU31WvPEN+T/N/9U0P/Db/rcIfsTozn6KpWP3enEmAhPh0AOVSLWCrJGY9YWRAzlHh1GKhq4T+bPYSPThSbc/wJ9Jvz/yP71+v/9raJQi/UaIJMc67t39Q1jPpK9SiM4rKlgVr5np5h0bMnlgZ1DG0+HwWAx/4VKkXtRYxoVEMLTVQlIa4fDZMd1Gc+AGzLh0S/w6281o2WDvWb/qWVhRhhdi2KsoQsz5Ay4gePLSNgdJZ5wpWDd0IMf+0/Q4KrT1usoJRhSvBhUloxrvLelxkNwPDdRV1QnmEaAfQNErDNhGlwZbm+YAsvAR619abBLG0QnJccIplA9BlPEB0BI+fDr0wo/3k2jXaWXtefy/56MaNK+d6LTCkCIT8mFzPAUDdq7Ua58mkdNUE2HC4aI24qtvh7tWXUueNMqawirGcsm8IYcxTjynEy1jHHxKpF0cnQpbOiav/s5oD8PQrxOa8MEPy0z4jj18wnZHiSME4TfeJcukUPAl1IdOtw2+xZ+niWw0q2/ql/RFoGf98q2loBpgtSl0d/X1IPfTg2lWaynpH4YTKtM+43sOXmCCPv40vjln1wZWQpeWXUvuSDrY+PoSnRKVQicOeigPR/2Ju5iBDGeYSsA/B7RZcLWvk2U66FRxcF9HLPaBeuyW5voSKcS4ShmyhxGRUMitP9tE9D0L4wUXcWruQ0HKcOiHBbYwuixsb/88wvs3klkFr5JXTdOWKmCmnrpSL3yuXtgYi3wR075e4Ssw58kjxVfpuZYauRF998n/I2GUbgJProWCOoCkI+eqgfJPxKaV94o0Dn3GmEqhovrVEXRoGq0GeK5SImwHSjItbLdzbgFZtNuRGfvPkJzixxU3gs+pOaY0nZbAUyI5aukjbAhceHN2JxSetsvSvyyevz93ncOJMVKgcC/unTWk9PrqlsRivv+7MtcpnTF8TQ8J/H8UERl8GjxhvW0bSa4WJV/Q3uDTvyTaAvdMnvytDi8jtWkgxPT4HRPSWUxRZ38Vr7sIF53/DjlvN5I=
+sidebar_class_name: "post api-method"
+info_path: previous-platform-api/easydmarc-previous-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Create a new webhook"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v1/webhooks"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Create a new webhook
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={undefined}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"required":true,"content":{"application/json":{"schema":{"type":"object","properties":{"name":{"type":"string","description":"Name of the webhook","examples":["Domain Events Webhook"]},"ownerId":{"type":"string","description":"Object Id of Owner of the webhook","examples":["partner_1234567890"]},"url":{"type":"string","description":"URL where webhook events will be sent","examples":["https://example.com/webhooks/easydmarc"]},"events":{"type":"array","description":"List of event names this webhook should subscribe to","examples":[["domain.created","domain.verified","report.received"]],"items":{"type":"string"}},"active":{"type":"boolean","description":"Whether the webhook is active","default":true,"examples":[true]}},"required":["name","ownerId","url","events"],"title":"CreateWebhookRequest"}}}}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"201":{"description":"The webhook has been successfully created","content":{"application/json":{"schema":{"type":"object","properties":{"objectId":{"type":"string","description":"Unique identifier for the webhook","examples":["a1b2c3d4-e5f6-7g8h-9i0j-k1l2m3n4o5p6"]},"name":{"type":"string","description":"Name of the webhook","examples":["Domain Events Webhook"]},"ownerId":{"type":"string","description":"Object Id of Owner of the webhook","examples":["partner_1234567890"]},"url":{"type":"string","description":"URL where webhook events will be sent","examples":["https://example.com/webhooks/easydmarc"]},"events":{"type":"array","description":"List of event names this webhook subscribes to","examples":[["domain.created","domain.verified","report.received"]],"items":{"type":"string"}},"active":{"type":"boolean","description":"Whether the webhook is active","examples":[true]},"createdAt":{"type":"string","description":"Timestamp when the webhook was created","format":"date-time","examples":["2023-01-01T00:00:00.000Z"]},"updatedAt":{"type":"string","description":"Timestamp when the webhook was last updated","format":"date-time","examples":["2023-01-01T00:00:00.000Z"]}},"required":["objectId","name","ownerId","url","events","active","createdAt","updatedAt"],"title":"Webhook"}}}},"422":{"description":"Validation failed"}}}
+>
+  
+</StatusCodes>
+
+
+      

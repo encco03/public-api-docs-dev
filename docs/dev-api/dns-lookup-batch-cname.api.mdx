@@ -1,0 +1,72 @@
+---
+id: dns-lookup-batch-cname
+title: "DNS lookup batch for cname record"
+description: "DNS lookup for cname record type for a list of domains"
+sidebar_label: "DNS lookup batch for cname record"
+hide_title: true
+hide_table_of_contents: true
+api: eJydVttu4kgQ/ZVW78uMRDBkox2JNwfIiNUAEZfZlaI8FHYDnthub3ebBSH+favKBswlYWfykjZdl9OnrlsZKhuYKHORTmVLdgZjEWv9lmdiro0IUkiUMCrQJhRukyn+FUQcWSf0XIQ6gSi1siZ1pgyQkV6IZsLUfmMrj+CCZZusoEwGBg9OGStbL681adQ/ubLuUYcb2dryZ2QU6juTq5oMdOpU6ugKsiyOArbv/bCEdCttsFQJ0ImAoVM9+6ECR34MoXGRsnS7x4hHtYYki1H2ZX+sBzpBDQV2EyZgAv5GaKVJMAY2eB85ldiKK+tMlC7kbleTCaz9hepXb9M8mSmDaqfc9mEtYKGIN7dUIgB8gLhrtl7mRifF56to4Kc2gSqj8Co+iSgVif1MKPfwf280GuT7yNjL4ZkEPnIkJZn3EQeP4zAq+EbYhbLNdGoLku4bDebqBLD8+Ri8R9iHsbkktoYcxjHM6BlziK0653KC1BXKglO05LQ98PvdMl/rVcZO4k2Ph39/0StqfuDGgVkoV694q5O78vlX+Lh0gFViVXjmA22sII5CKATPI0V6x/v32IA4Hs4xV25F5U1trpFz6RIF974q3hNlLeY5gy7P/89c5ZdLs3V5nvEE8+ihkvffD0r98nL3irqY/GYzduBye51By3e3c2kwnDwNp4PONUoPz1PYBQjleNpud8dj/GUw7PgTnw8H/Umv3x1OJ3jqjkbDEf4fd0ffn/zeN5L7uzPs+70Bve0WWr+CdM9DJ7VF9ZePZhZchIw5fMrthkVeDuLXaCmb1Ak7zS+Nh8YfX7ChvNukZFF/tWP+VXL7NE5VvNc7G3czdPNwrYM9QigOXY9kHi5lBtqJJ52nIUvc319KTFOsj4BSCVuD6KaIYsPZaFWQG/qgBJgpMEgiTrYdIYUFTTkeqMUoJPw4/ZaaBmSmLdcduCV+eaFaeaumh2PzrqDU48nrzahtS3JkVsXY3MrcxKiydC6zLc9zRE4W1Y8TDLDBvR6xjalFF3X9yAj9nHweYk+GLiL/VaU0zpXY6BznfUCPF06/qVTkFvNbABrBuYDzgNCxC1QrKaiVhydtEsCuJ//8a0Lkzj7w/3M2DrPnlkbtxA3FjEbX6Lh4dPd5W1kUbm4Hx5nPkxjHXTrX/KYyP7uo0en7o7bwn3viE4aX5jeFsOC3WW/UGxesH7We8xnOWlbu6CBPkOp9ddBEhmKW8FpVUcPb0+Q4BY4415heC0b6gaAXJQuP5OoZd7IZBG8LQxXS1rFG7uVvT/zH/c9N1NqdoCCWKb8TSCsoK5slZ/XFfnlOx/a4fPz6WlpG3yFGL4up9+xKkrZl8WFTUisKTpMAHAqQmC7X1qIIMexLKlpU2G5nYNXUxLsd/cz9qthoV2CiYn94oV67VBBySyhnqmwXL7qbECxuezlvTeer1a621/Cx9jL3oWy1rzwPx5T0s3KlTnRIOkW35Z1H8q5O2twSyj0ohnSR85yWhU2KIZwW6lmZVYcepJsKQqSHJSbUL5CiWvkU7h80hHa7/wC+fDbw
+sidebar_class_name: "post api-method"
+info_path: dev-api/easydmarc-api-dev
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"DNS lookup batch for cname record"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/dev/v1/dns-lookup/cname/batch"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+DNS lookup for cname record type for a list of domains
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"required":true,"content":{"application/json":{"schema":{"type":"object","properties":{"domains":{"example":["example.com","easydmarc.com"],"type":"array","items":{"type":"string"}},"maxAgeMs":{"type":"number","description":"Max age of the cache -1:[from cache] 0:[force lookup] ( in ms)","example":3000}},"required":["domains"],"title":"CnameRecordBatchRequest"}}}}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"","content":{"application/json":{"schema":{"type":"array","items":{"type":"object","properties":{"domain":{"type":"string","nullable":false,"description":"The domain name of the CNAME record.","example":"example.com"},"raw":{"type":"string","nullable":false,"description":"The raw CNAME record.","example":"target.example.com."},"object":{"type":"object","description":"The parsed CNAME record."},"validation":{"description":"The validation of the CNAME record.","allOf":[{"type":"object","properties":{"key":{"type":"string","description":"The key of the validation message."},"message":{"type":"string","description":"The description of the validation."}},"required":["key","message"],"title":"ValidationMessage"}]},"queryStatus":{"description":"The status of the CNAME record.","example":"NOTFOUND","allOf":[{"type":"string","enum":["SUCCESS","NODATA","NOTFOUND","TIMEOUT","ERROR","SERVFAIL","NXDOMAIN"],"description":"The status of the A record.","title":"DnsRecordStatus"}]},"timestamp":{"type":"number","description":"The timestamp of the CNAME record lookup.","example":1704067200000}},"required":["domain","raw","object","validation","queryStatus","timestamp"],"title":"CnameRecord"}}}}},"400":{"description":"Bad Request"},"404":{"description":"Not Found"},"422":{"description":"Unprocessable Entity"}}}
+>
+  
+</StatusCodes>
+
+
+      

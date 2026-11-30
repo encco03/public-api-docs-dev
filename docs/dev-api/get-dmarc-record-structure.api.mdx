@@ -1,0 +1,72 @@
+---
+id: get-dmarc-record-structure
+title: "Get DMARC record structure"
+description: "Get DMARC record structure for a domain"
+sidebar_label: "Get DMARC record structure"
+hide_title: true
+hide_table_of_contents: true
+api: eJytVl1v6jgQ/SuW92VXCgSq3ZdeVVoK9IrVLVR87K6E+mCSAXKb2Fnb4RZF+e87YwcI0G1VaftQ7GTGc+bMzHFKHoOJdJLbREl+y7+CZYPH3rTPNERKx8xYXUS20MDWSjPBYpWJRPKAqxy0IK9RjH4bsINM6GjqvGYHJ7TLhRYZWNCG3y6fA67hnwKMvVfxnt+WbptowDPQBwIeKWlBWnol8jxNIhcj/G4IXslNtIVM0Mruc8DAavUdIktxNCGyCRh6m4nX3gYeTcNSFtkKNFrCq8jyFB/91ul0ggsC5ltg6JxkRcbEBphaM4uPIoGBWSJZlqRpYjBLGRu27Dy31mCjLYulCdiy1cW9Vpk35xUe7uk6oUA+E7lpojis2pHKyCWRW9CJnSrlKW04r5RKQcimt2cthrUoUnvaNlMa+QNdHhpPPSswr6qgUYTlATFWyibW4XursFNfRfT2/iZX0njqbzod+jnHwP+3ynrYA4dyjJ31KW69szvnaLPkuzvHSPcLy++kkvCF6ULcYYDUqlsRm/h3Wrd14VjxsYTWYo+hEguZucZArCBDej+zwhbmmhDqM+PeHVrsbOycbxvPF2k6WSPIN5LEhib0s0W/P5zN8Ml4MujNe24xf5gsxgNczkePw8lijqvhdDqZ4u9sOP3zoTf6RnZ/DyaPvdGY8voIXq+GRqCOnSHNoS9cltXzZTddVetUg3OCPuw332F1w/36Vo/di5gd+xJtbm6ubRYSuykCY8QqBTaUGHPvioUjXWjaENUrEBqlAvWqIlxiQ9rFB+MZ+6bUS5ETWtS0rSLpy5VxXSrsFndhDLtw1w1REFqpMw5jyif0abdMQxoN6J3XxZIXOkXvrbW5uQ1DizmIPGmDMHvn3hbYv88nmDOaFj8Q9w5sr6Dwxy6hg/hlUb+CJM0GtlcFanlEPDCrXkCywmBTMYGH4IjiaBI6F4JUx7MR1IsHpTOBY8z/+GtOPK/eif+5M44y8JFHcBaGykcqMj3dLMPDcDdvglrua0U+k4a3VJek1MnxWrnE6u4cYkn8qPaeRuxnLPcv6E519CR3251254r6k9dTsULtc84DFRUZ8u2EsFZIETmFlE7ZTm749rxDTp1RS9srttvGIX3HMEyyTUh27dxpyEpELxutChn3VaqwAPynB/fnlMfO4dWeoSCqqd8zIRso//uj4ZKH8nQLfOJToy62RTRhntKzqqajrMcOry3YURm6FPE4erRxxTyoTmP8cJi2NLnoW5YrYWCh06qix06W/MfKTuiElMJJATqAiJ0ulPwF0IT3fTatOSEk87Rwl8Pl/VYFB48eTl1u37VtisvTZEbtvqq/ljIVk48WPygl/O9uVuXY9bcjPSt5KuSmwM8XfO/PpMKJ8xG9GLDmHSPkvoEQ6XEWc1IKpCioU3HK4TS/+hcxpIA2
+sidebar_class_name: "post api-method"
+info_path: dev-api/easydmarc-api-dev
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get DMARC record structure"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/dev/v1/dns-lookup/dmarc/record-structure"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Get DMARC record structure for a domain
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"required":true,"content":{"application/json":{"schema":{"type":"object","properties":{"maxAgeMs":{"type":"number","example":5000,"description":"The maximum age of the cache in milliseconds [0]-fetch dns, [-1]-from cache"},"domain":{"type":"string","example":"example.com"},"inheritRootDmarc":{"type":"boolean","example":true,"default":true,"description":"Inherit the root DMARC record"}},"required":["domain"],"title":"DmarcRecordStructureRequest"}}}}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"","content":{"application/json":{"schema":{"type":"object","properties":{"recordDomainName":{"type":"string","example":"example.com"},"records":{"example":["v=DMARC1; p=none; rua=mailto:adsd@mail.ru"],"type":"array","items":{"type":"string"}},"queryStatus":{"description":"The status of the DMARC record query.","allOf":[{"type":"string","enum":["SUCCESS","NODATA","NOTFOUND","TIMEOUT","ERROR","SERVFAIL","NXDOMAIN"],"description":"The status of the A record.","title":"DnsRecordStatus"}]}},"required":["recordDomainName","records","queryStatus"],"title":"DmarcRecordStructureResponse"}}}},"400":{"description":"Bad Request"},"422":{"description":"Unprocessable Entity"}}}
+>
+  
+</StatusCodes>
+
+
+      

@@ -1,0 +1,72 @@
+---
+id: es-domains-verify-domains
+title: "es_domains_verify_domains"
+description: "es_domains_verify_domains"
+sidebar_label: "es_domains_verify_domains"
+hide_title: true
+hide_table_of_contents: true
+api: eJytVc1u20YQfpXF5pIAtGjn6JtiO60DJDVspzk4hjMkxyRjcpfdXSomBAF9iD5hn6Qzs5RkKraKAtVBIHfn95vvGy617dBBqK05L/SxRn9X2BZq4+8W6Or7Yf2qE92BgxYDOq+Pb24T7fCPHn14Z4tBHy/ltXZIUYLrMdG5NQFN4CvouqbOJUv63VvDZz6vsAV+CkOHlNpm3zEPnMdxTaFGz7cx/yfKLK9tbc4DtvR8lKw9wTkYyLGOF5uIPrjalHq1SnTfeQr5q/WBC9xYZNY2CIZ8C/S5qzsukc6vMKhsUKFC1YKBEouD04/zyxP1+uTT/OPZG5U5MHml7L3YRKhU4eAHupn64qgSLzeVZPxqorfD3LpCLr7dFS24/JuSgKrABksQL6syvLcOFQGUP1ADMfyIn/r7z7++mh91qGwfVB0oGIRoqnIwxgbVgfcJBcmh98gmDr1tFlKRs31ZSQGSdybgbCd3M4GbZhzq0DBQp3L8u/R5GedOrtHZd9b4OJ23h4cyswmY+n/jwu6AXxr8Xio9Q5BER4if5cbzCOknPi/gxDzVq133WOuL0EYwBVty9Jj3RCbS181SZwgOHWtvxe5Qsg5Hd4k4hX2flEnGlWW9d8RPkXao6C0tcJEujlKPpkCXjvZpdNdcjltE+S917xryqELo/HGaEnMDdPUMwQ9C7BlQ77fbDq54xHEM76SPec8pN2hzoJ9k+AsaXk6oBts7BXmOngXygEb1npUBFIR4RXzi6iQFTy4ClYwP761rgbinP3y55llne/L/txgb7v6bRzJJw5Nl6l9uF+jZI7Qd02Fn4d2sOXq7u8N4yVKc2txbaWNk0xkNIC6b+cW5ek0DfROp6iOkR7PD2eFPQG+9LvqM5CnOpzbvW0JXtDqKGHIRsYF2koxup3zY8iC3LQP2eNDYUirdY5jWbZmy3ayjlglJyB9KWlmmOLGNJbj1q/fyoztowjU+hkkVDCwzmnb2kypp8Y1M3izqjRAmMGzIEChw2jUs89XY2XLUCOkfF4zokeiBdcJhNgFHrdC4ePWz/XKZgcfPrlmt+JhG7ob4AV2AqyHjsZGkyQGhEH0v9QOSiT6JW/Pgmqti86aXrbe7QVfJ2mNOEunCXtvbJ+q/+O2KuZmNX/DWFuxDXzE65H/Z3VbQEeXK2VI3YMqePop0H2My7jDV044apKv11jbDkwoJHrG4ZlkTRMnYisicyqXg/wD+BPv/
+sidebar_class_name: "post api-method"
+info_path: dev-api/easydmarc-api-dev
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"es_domains_verify_domains"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/dev/v1/sender/domains/verify"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+es_domains_verify_domains
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"required":true,"content":{"application/json":{"schema":{"type":"object","properties":{"domainNames":{"minItems":1,"type":"array","items":{"type":"string"}},"upsertHosted":{"type":"boolean","description":"Set by the managed-DMARC (CNAME) branch of the verify drawer. Writes the hosted\nDMARC record the `_dmarc` CNAME delegates to before checking verification —\nwithout it that check cannot pass, because it resolves through the CNAME."}},"required":["domainNames"],"title":"DomainVerifyRequest"}}}}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"","content":{"application/json":{"schema":{"type":"object","properties":{"items":{"type":"array","items":{"type":"object","properties":{"domain":{"type":"string"},"verified":{"type":"boolean"}},"required":["domain","verified"],"title":"DomainVerifyItem"}}},"required":["items"],"title":"DomainVerifyResponse"}}}}}}
+>
+  
+</StatusCodes>
+
+
+      

@@ -1,0 +1,72 @@
+---
+id: patch-organization
+title: "Partially update existing organization"
+description: "Updates the organization with the specified fields. Only provided fields will be updated."
+sidebar_label: "Partially update existing organization"
+hide_title: true
+hide_table_of_contents: true
+api: eJy1V1tv2zYU/iuE9tICvsmJW8dvbpJuHtY1SBwMWBAUlERbbCRSJSknrqD/vnNI2dbFSVNg9YMtS+fyne/cqMKLmA4VzwyXwpt5t1lEDdPExIxItaaCf6f4iDxyE9u7OmMhX3EWEfhKIj0gn0WyJZmSGx7t74J8kpCAkdwajAZez5MZU9bYIgJPGTVh/LnmAiQyqmjKDFPam90VnoA/IFnHAao9T7FvOVcMrBiVs57HhbMXw7NWOIJ/yxkBYMIgaEXkqhMbaOkwZin1ZoXHnmiaJZXbL++m4xM/ClcsmLKz1ehsTEeTcTCdgorZZiiljeJi7ZXlvcPFtPkgoy2aasNsQquHTmTwlYXGkVwRaCTSB4wYThMguCISPIdSGIgHXdAsS3hobQy/arRb1GKpIDrjSK/CFBjOND517BatQHpeSp/+YmINbM788bQN+2/2SFDzGSIP9M1DEFqIcEBuK+SlTbARTGEBdB03HV050R01iwtkJOHiAX9NzPXzrisvX2gQ+uMTyE29ZO5c4JAuw40Vd/gapViWTklnUmhH13g0wp8XklhliOg8DJnWqxzS9v+li7+Cs9eW+yuLHCh4rkhaRfFTBYF2Q8WQq7mlZSVVSuHKQ/76hoPLdn+1PS5BSBswTR5jJo6MK6pJ5aMBYjwaT/qjSd8/Wfqj2fh05k8Gp6Ppv4ipyt8vxZRQbWqtfATY+6Xvz04mCGzy7r0FJh+hmm/16/oG5aqmWUTHkkKsuYbzHHRemnUCSpkGKIqTrN1PHCOxhVLPa53PZgi11ruJpTJHOu/0WLMtxIYmPCLVmCW1bWFV/K7KraC5AR/8O/Rln+wsSEVSrjXQR/A5dovrSpgtD0w4cyddcx+lCngE3WVt6Xy14iEHbQJ9ag3CtMDx5CI/MqWs4dMfzBEhDVnJXNiJeTo+64ovpSSfqNiSa0eFBjzX6DHhKTeEPYWMRW7iTo4zCawJmpAbpjZQLpdKSWXnpGZhrrjZ2v0rkZwxXN6XvcILGFVQN/gPM0jXuKQbyDWmFjISy/2Ct0sdV4k3jNhmuPGHdT70sGgu9xJ3scXkTgC5SkA1NibTs+HQYHtlfMCo3kYpVeGAph6C2aG+wVnqxuUHi3aeo+99y6ChTsP8zgSeSxjZylwRame3qwOSt0pkd1JAWxUdveri425e/PnPEnkPXvD/czb2S+JHGr2GG8wm7pjrw6Hkctfw+6NVd0k3dnRnk+JZayVtRFUHX0IuLj7Nr8/J/GpB3kCS34INTKBj1x+MBqMO5wetqzyAlWiVL2SYp0D0bnXg4qShqcHdq+F0aZTGoSRCmSLOp34i1xbpC4JDnq6HKDfI7CQNaPiwVth65zKBjph5v320H3hGE7NkT6aBAjnOpDYpFTWUV60zG/Qj1wYrqbUbG5wUh4PCLz2FVzViIJZhllBuh5LlqKha9Q6AbTCJPg7uRn/3vFnrNA7dFwMDqFUUAdXsViVlibeh7BTOEbjcUMXd/oCejrjGayivFU10+1xcp+HNdbVl3pLXnmyORlfdhIGJUdEkx39w+cC23deLEoadFzMa2VlXVELnDlR/iaYORjoHOhyUTmMOgyQzL8rWp+XVfHn+B5Zg9fKQygiVFH3EFx74tohl5vKAbxd4r/ASKtY5XaOsM4o1SZtjpzU0bFhHOYEMWoklTr+y3FNUbcV7MP4fk9nhzQ==
+sidebar_class_name: "patch api-method"
+info_path: dev-api/easydmarc-api-dev
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Partially update existing organization"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"patch"}
+  path={"/dev/v1/organizations/{organizationId}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Updates the organization with the specified fields. Only provided fields will be updated.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"organizationId","required":true,"in":"path","description":"Unique identifier of the organization","schema":{"example":"org_68231dcfeb8e9f092a052b88","type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"required":true,"description":"Organization object with fields to be partially updated","content":{"application/json":{"schema":{"type":"object","properties":{"name":{"type":"string","maxLength":128,"description":"New name of the organization","example":"Acme Inc. Updated"},"partnerId":{"type":"string","description":"Partner object ID to link to this organization","example":"partner_abc123"}},"required":["name"],"title":"UpdateOrganization"}}}}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"Organization updated successfully","content":{"application/json":{"schema":{"type":"object","properties":{"id":{"type":"string","description":"Unique identifier of the organization","example":"org_68231dcfeb8e9f092a052b88"},"name":{"type":"string","description":"Name of the organization","example":"Acme Inc."},"createdAt":{"format":"date-time","type":"string","description":"Timestamp when the organization was created","example":"2025-05-13T10:24:15.408Z"},"updatedAt":{"format":"date-time","type":"string","description":"Timestamp when the organization was last updated","example":"2025-05-17T11:35:15.567Z"},"ownerUserId":{"type":"string","description":"User objectId of the organization owner","example":"user_68231dcfeb8e9f092a052b88","nullable":true}},"required":["id","name","createdAt","updatedAt","ownerUserId"],"title":"ShortOrganization"}}}},"400":{"description":"Invalid request parameters"},"401":{"description":"Unauthorized - Invalid or missing authentication token"},"403":{"description":"Forbidden - Insufficient permissions to update this organization"},"404":{"description":"Organization not found"},"429":{"description":"Too Many Requests - Rate limit exceeded"},"500":{"description":"Internal Server Error"}}}
+>
+  
+</StatusCodes>
+
+
+      

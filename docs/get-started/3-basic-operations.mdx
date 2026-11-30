@@ -43,6 +43,10 @@ curl -X POST "https://api2.easydmarc.com/v1/organizations" \
 
 Domain groups allow you to manage sets of domains together for streamlined policy application and reporting.
 
+:::note New platform
+Organizations on the new EasyDMARC platform use workspaces instead of domain groups: skip this step, and send `workspaceId` with domain and failure-report calls. See [Organizations on the new platform](./1-getting-started.mdx#organizations-on-the-new-platform).
+:::
+
 `POST /v1/domain-groups`
 
 **Example Request:**

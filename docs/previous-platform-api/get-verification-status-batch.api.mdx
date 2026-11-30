@@ -1,0 +1,72 @@
+---
+id: get-verification-status-batch
+title: "getVerificationStatusBatch"
+description: "getVerificationStatusBatch"
+sidebar_label: "getVerificationStatusBatch"
+hide_title: true
+hide_table_of_contents: true
+api: eJyVVk1v4zYQ/SsEe5UtJ0B6SE9OsltssdsGttseDKMYSSObG4lUScpr1/B/7wwpO1LcuNgcYonkfL2Z96iDNA1a8MroT4W8l2v0f6BVpcrD2tyDb90D+HwjE9mAhRo9Wifvl6tEWvy7RecfTLGX94fwqiySG29bTGRutEfteQuapupcpl+d0bzm8g3WwE9+3yDFNtlXzD3HsZyUV+h4t4bddI1fXO+kbusMLZ3EHdRNRUt3k8kkkQW63KqGw9CpxQYFGau6rQWsUZhSeFrKgQILpUWtqko5pDQLJ5aT1ahEqlMU2iViObqhd2vqeFweybmpQemQxjns8vQ4zk0tCZIuQbAW9pSf8lj3E3feKr2WR3Jn2931iuiZVinGXfLjKlic8V2ek4l+OLDybCWfarD5rN2Fns1igyhetHeN0S6iejuZ8M8QMfn9TXuv0neaGfO+RKRX+ABSSnsDbjbAKjOmQtB9Gx64/4ZInh30QQpbl4M+6xAKgLE/mo7WKk/jvTzIDMFSj2j0j+wL1kwD+fTrXHw25qVtOMIQz6tsIiZtDHOuMS4ABX5Db+n2JqURHFXBZ1pwP9Ntz8vIBTejrPPj0G4jJQ+ytRW52HjfuPs0hUbdjhHcPjgJeL7N8LPaUrWr10rn3ODYq4dQ77TltM7gs+8LLz+jZhFBsTetFZDn6Jzw5gW1aB21VwA5oamiCjjhEIIbGQFNuoePxtZAkyd/+XPBjc+uxP8+H+fJ/T+LZBCG7A1nftuf67iQyLIy3wJMqmaaqEgZ2jRW/RMa9fugGS3kvV4UuE0tQlW79LyYElW8yU2VEmO0KkbERU0kStlrqJnWQ8i4z9nEh8CyUoXZPj0RO2jIOYP4S7WUZaU0/hX7w9bDhTjxb2DiNSb/7FXrP5xY19fmToBPGnkhjEHu7siZ0qUJeHZc/EDlP32Zzh7Fs8WtMq0TzxX4ktoips+fKG+e7jhnN+PJeHIxfXRKWCzRos5RkKEwdg2664ITRgfdb07uXyM2XaCxmNPFJjZERAG6EMRBwXR0Alyw7Wf0k+iqFATQKRQWfKPEDbG2pm3cuFNTyMNoaKgH5dLukK1DohJSO9KAdcDqysFU1euUz42bIKMZ5C8cXxePpjI0+fKHj+GP9qDyC9z5QRbcXxagGnQvSxIu0VcuEaVLnLRr0IAzNzw5TwlTUt1jV92hk7Wl3N6w3VnY+IVriP19R9xobrgnbH44ZOCQKHU88jINo93Hr5AtWAVZuI1XfF0gFEGlD/IF6Yh8jDfaaMFJ8vGqDRfX29vtmJwspsSHxl89u+rp9/Nvc1aOrPsMqk3BNha+8e1M/8O9agJYgb1h7SAr0OuWvktoP/rkVsBQ7d5oVajqdPHqfS9DgiecWLDoEkRJV0oQYUqXnP8LIZxqsA==
+sidebar_class_name: "post api-method"
+info_path: previous-platform-api/easydmarc-previous-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"getVerificationStatusBatch"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v1/dns-lookup/dmarc/verification-status-batch"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+getVerificationStatusBatch
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"required":true,"content":{"application/json":{"schema":{"type":"object","properties":{"maxAgeMs":{"type":"number","example":5000,"description":"The maximum age of the cache in milliseconds [0]-fetch dns, [-1]-from cache"},"domains":{"example":["example.com"],"type":"array","items":{"type":"string"}},"rux":{"type":"number","example":5,"enum":[5,6]}},"required":["domains","rux"],"title":"DmarcRuxBatchRequest"}}}}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"","content":{"application/json":{"schema":{"type":"array","items":{"type":"object","properties":{"domain":{"type":"string","example":"example.com"},"hasRux":{"type":"boolean","example":true}},"required":["domain","hasRux"],"title":"DomainVerificationStatusResponse"}}}}}}}
+>
+  
+</StatusCodes>
+
+
+      

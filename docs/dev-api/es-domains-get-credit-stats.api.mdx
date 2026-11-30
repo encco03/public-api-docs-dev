@@ -1,0 +1,72 @@
+---
+id: es-domains-get-credit-stats
+title: "Get Credit stats for Domain."
+description: "Getting Credit stats for the given `ownerId`."
+sidebar_label: "Get Credit stats for Domain."
+hide_title: true
+hide_table_of_contents: true
+api: eJyVVNtO3DAQ/ZXIfWml7WbpI2+Um6hUCRWqPqBqmThD1uDYwZeUKMq/d8YJ7IaVQORlk/Vcjs85M70o0UunmqCsEYfiHENQpsqOHZYqZD5A8NmddVnYYFapFk12a/8ZdBfl7VIshG3QAedelJSNfl3aGpTx6wrDWqYi61SEYhtwUGNA58Xhzd+FcOgbazzSZy++rVb8M0czQ7EBn/koJXp/F7XusgIJTWUD45DWBDSBS0DTaCUTqPzec51eeLnBGvgtdA1SZVvcowwMyvEVghpRgNaWUrHcCTWxLtBR6BybdapSBhhI4kUMC1GABiPx/WQflNYZtKA0FBo51zcT/rczQTuEssuiJ5DDwCw+RuUY8c0O/C2W58pEeFBB4wutV0mWgR+KQRmdCh1V6UWB4Kg1iTRwFlQsmDgZleVCpOLGsuCkchI2bOgjL7HN24PcoynR5ZMT8tEF+bMLPLp2tEAvotOUtwmh8Yd5HpBiGrVE8F1Zg5NLqAUjeAZ3xSqOQn1PEI8iN36hjAvtEXaOhi2KWWejyyD5Jwv2gbwTPVsdqAgRRJZhdKkFpU0cLKaXM+tqIHnEjz/XSek3+n+sxos938tYzNqwaMrc2dR+0vWUiDv5efTrODu6vMg+kxxfKIvZHqk4WK6Wqz2CtlmXsaDJScknVsaaWEljNM0XyORPA/WsGZ3OddzqJ23NF336qm2VkL4RmKu6yjlu2Zgq+Vc+VM5GUx5bbYkm8eksPXQGOlzjU5ihYEIa60MNZgcl7bP9XTY6efmaiX67RT68BydpAqHKG03V+d7ptv00HjfUrGU5DtIQ8IgwgGmoiOHUic/SoJDtN3Qbzuv7Ajz+dnoY+O/HiK4bN2gLTqX9waNKCbQZ0tz24gEpRByR2xuu2YKOjG9vNw6703x+yi6DualfWTJVn47AdDu1CWaKuObZIqiLCUSaNWpEe+Y/CU0zGQ==
+sidebar_class_name: "get api-method"
+info_path: dev-api/easydmarc-api-dev
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get Credit stats for Domain."}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/dev/v1/sender/domains/credit/stats"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Getting Credit stats for the given `ownerId`.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"Credit stats has successfully been got.","content":{"application/json":{"schema":{"type":"object","properties":{"allocated":{"type":"number","description":"originally given"},"balance":{"type":"number","description":"still available"},"spent":{"type":"number","description":"already used"}},"required":["allocated","balance","spent"],"title":"CreditStats"}}}}}}
+>
+  
+</StatusCodes>
+
+
+      

@@ -1,0 +1,72 @@
+---
+id: get-invoice
+title: "Get invoice details"
+description: "Retrieves a specific invoice by ID."
+sidebar_label: "Get invoice details"
+hide_title: true
+hide_table_of_contents: true
+api: eJytVd9v2zYQ/lcI7mUFFMvJ+uS3tE2DFB1WZC32UBQFTZ1kIhSpkpQWV9D/vjtSUqzYybqhfjFF3o/v7r6763kBXjrVBGUN3/BbCE5BB54J5huQqlSSKdNZJYFt9+zmzYpn3DbgBGncFKhTQbhJEvjUCCdqCOA833zuucEPFBktoHjGHXxrlQPUDK6FDN9QoBFhh29LMKNVdIpPXu6gFnzT87BvyKZHpKbiw5DNbqyrhFHfJ2hP+PrWgtsfObu6R9BGaHZo5N9cfyEXvrHGg6f3i/Wa/k6HUUAQSns+ZPzl+vxY7pMRbdhZp75Dwc4YqgmtCsTDauU9OmT0DiYomcAFewcmmfvt2Nxb67aqKMCgrT8OYyosltfYwLagLVoNlqFZhpULBlyy9/LpMEiztK0pKPXcg2ydCvtYbUsAL/D4hYqyBeHQHn1hnoKoiBL8ldKaYokBkkHP8RUps7MjmSKLkA4bnnfn+QjL5yOHfN7PbBqoOOC6iW2t06i1C6HxmzwXjbpYgfD7ohZOrqStj4r+XnXACd0Uxp9U6lTLVxH+ZUtI5sqT7SMr12CoH4DtbeuYkAjSp+Kw9lHdJjaRrTE/2XjAetUi4P27vz5SEbbP+P9vNkj/hzSyhRvUnwo6+x8vMl5q+3dMk6obraQKdJ74G3n2aVGMVsiDWhTQ5Q6Ern0+X+aNs8FKq3McL0YVZ9IaAzLkZDXGjPfRZXonNOmAfHG2VJoATqeMY8sqQpD+MZayROLB11Qf0l5eDJHOj9JEd8qUNqZAhejiChG/+f3y9jX7kLjJLj/coAOiYSLE+Wq9Wh/RBKWYgxIcGGyjEvt64vaGIexOkfZi/OAUNgVyCEWyeKyFERVQuyrHtqmTMoZaoPAODWoR0HBNQxrTF4SMdRnH4wwcX5etsuwSjPn+TNsqRv2MYK7qKie5VYPTEBkl5F3laDS8ttoi7fgvb+MP34QOH+E+LFBQchvrA0Z1gPIawrxxppH5KJV9DA476oc31kjfgBByTJKKYzOG1o/D5jPvztP+iiXh2bS06Lh5WGA4LHaImRT6fis8IM+Hga7TXqE5VCgvtprWTim0h2fQ/3o7bqgX7JkFdBL9HexPrTxcGi0Jx7HWCacIyf9HtdjBJ3GMl8LsD71P+B4SN+BSeJjz11c0bsRyus3TZV4k/WnzqfHZ2Owstjh71M8Tgjg3OC2kk6Z+3oBK7uiDRt+TDueBOWlUTpjwNcpijobhH+G0S2A=
+sidebar_class_name: "get api-method"
+info_path: partner-api/easydmarc-partner-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get invoice details"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/v1/partners/invoices/{invoiceId}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Retrieves a specific invoice by ID.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"invoiceId","required":true,"in":"path","description":"Invoice ID","schema":{"type":"string"}},{"name":"organizationId","required":true,"in":"query","description":"External organization ID","schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"Invoice details"},"401":{"description":"Unauthorized - Invalid or missing authentication token"},"403":{"description":"Forbidden - Organization does not belong to the partner"},"404":{"description":"Invoice not found"}}}
+>
+  
+</StatusCodes>
+
+
+      

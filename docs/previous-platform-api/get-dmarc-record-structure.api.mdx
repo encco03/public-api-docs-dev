@@ -1,0 +1,72 @@
+---
+id: get-dmarc-record-structure
+title: "Get DMARC record structure"
+description: "Get DMARC record structure for a domain"
+sidebar_label: "Get DMARC record structure"
+hide_title: true
+hide_table_of_contents: true
+api: eJytVu9v8jYQ/les7CsQWm1fWlUaLfQVU1sqoNukqppMcoDfJnZmO7xliP99d+cACXStKq0fimPfLz9395w3UQousarwyujoIvoGXvTve+MbYSExNhXO2zLxpQUxN1ZIkZpcKh21IlOAlaQ1TFFvAb6fS5uMWWuyU0K5QlqZgwfroovnl1Zk4e8SnL826Tq62PCnsoA2UAdaUWK0B+3pSBZFphL2EX93FN4mcskSckkrvy4AHZvZd0g8+bEUkVfg6DSXb70F3LuapC7zGViUhDeZFxlu/dLtdltHAEyXIFBZ5WUu5AKEmQuPW4lEx0JpkassUw5vqVMnnrsv7Tn4ZClS7VriuX2G39bkQTzaovEA1yEKxFPpRT2K3aqTmJxUlF6CVX5sTIC0pjwzJgOp69oBtRTmssz84bN+pWEwyPewaLWR4Gi7bdWS8LyLGDPllef43kvsOGQRtYO+K4x2Afrzbpd+mjFE/1tmQ9h9jvIBK+tL2AZltrOXeY5WV4zI2aUorrTRcClsKa/QQebNhUxd+iutO7ZkVIIvaa1coyvlIXenMRAqiJBdT7z0pTsFhOrM8dmuxBptx7odtC+zbDTHIN+5JBY0RT95urkZTCa48zDq96Y9XkxvR08PfVxOh/eD0dMUV4PxeDTG38lg/Pttb3hHcn/2R/e94QPd67PwelVoFNS+MrTb1QXfcvtyXE0n2TrkoAnQp/UWKqwquJ/fq7FrmYp9XaLM+fmpzJPGakrAOTnLQAw0+lxzsrClS0sfBPUMpEWqQL7aUlxyQdwV9R8m4s6Y17KgaJHTloaorzCOq1T6JX7Fq7MYyaCdsWCc0l3icOW2q9GiA7sKnLiJSpuh5tL7wl3EsSzUeQekW7MuV+5xdu7UCpF4OUQ9oeYJ/XHNsfdKimZfNGT7xMo30EThINamRGpPCBbhzStoUTqsMSHRCHYsdioFzC6IhAI4rWpxa2wusauj3/6YEuyzD/x/zcaeFT7TaDXcoL6hyM/rXBI2WtE8Mz8YJpUTBalAR3horPqHCempkYxSJrVcpLDCXMosd/F+M8aC8iYxWYwspVXaRp7TSFwxWeU74z67DOcUTVgws80V1/xuhW1NXEPMxb94l/k8Uxr+Cvkh7eYG98MxTLRHxDo+DNvBju/qw7GagNWQarDle4OIpgtPqLlhcKuGHSAWgb0eLayUQdJ4zKTHB0Mueo9DNEWlHorurNPtdE9KEaWQXuZgQSfhpWHsQuoqJchBmjmo2Jk/eCwqRx0xQXoRS2xGIXUqsA8FtaQT0rFuPaLL6hmDh/iwqVxBSvM9HIiFNWXhOtXYkgnXieZxc7gunjZbt9m1iNQb8sCCsfpAMFb5Iia5TsHEPpPJK/nX6Y3JDLZB9NMt//E48FN4840oKNlEQrnUtSj/+yV3jP7mMJq/8P6rOstjNDEmAfe2FRybigtxsJ6Rrz0b0gcX0m4I1BgRyYxyR1qbzUw6wD7cbmmbp0R4O66kVUTczMyoADJlmt5Er4Ai0U24R3tKsZF4VvKsPn5ubFs7jR42UeE/lK1z/eNoQnQzqx6vuUlJx8ofdCX8zw8dw7iGxwrtbaJM6kWJr0k8DzYpZbJJkUcEVx/5Uq9rESI8LDElpkaIWtVVmLl5BG//BeffDsI=
+sidebar_class_name: "post api-method"
+info_path: previous-platform-api/easydmarc-previous-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get DMARC record structure"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v1/dns-lookup/dmarc/record-structure"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Get DMARC record structure for a domain
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"required":true,"content":{"application/json":{"schema":{"type":"object","properties":{"maxAgeMs":{"type":"number","example":5000,"description":"The maximum age of the cache in milliseconds [0]-fetch dns, [-1]-from cache"},"domain":{"type":"string","example":"example.com"},"inheritRootDmarc":{"type":"boolean","example":true,"default":true,"description":"Inherit the root DMARC record"}},"required":["domain"],"title":"DmarcRecordStructureRequest"}}}}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"","content":{"application/json":{"schema":{"type":"object","properties":{"recordDomainName":{"type":"string","example":"example.com"},"records":{"example":["v=DMARC1; p=none; rua=mailto:adsd@mail.ru"],"type":"array","items":{"type":"string"}},"queryStatus":{"description":"The status of the DMARC record query.","allOf":[{"type":"string","enum":["SUCCESS","NODATA","NOTFOUND","TIMEOUT","ERROR","SERVFAIL","NXDOMAIN"],"description":"The status of the A record.","title":"DnsRecordStatus"}]}},"required":["recordDomainName","records","queryStatus"],"title":"DmarcRecordStructureResponse"}}}},"400":{"description":"Bad Request"},"422":{"description":"Unprocessable Entity"}}}
+>
+  
+</StatusCodes>
+
+
+      

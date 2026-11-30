@@ -1,0 +1,72 @@
+---
+id: get-current-partner
+title: "Get the current partner"
+description: "Returns the partner the credentials belong to, including its billing-management type. Use this to discover whether the partner manages customer plans itself (RESELLER) or may only provision Trial (0 cost) plans (STANDARD) — this endpoint is the source of truth for that flag."
+sidebar_label: "Get the current partner"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVctu20YU/ZXBdGMDsii5XbkrxVYMB0kryHK6CIJiNLyiJh7OMPNgzQoE8hHd9PfyJbl3SFmShTjuvt5YJO/jzLnnntnwHLx0qgrKGn7B5xCiM56FNbBKuGDApd/SQQ4mKKE9W4K2pmDBDpgyUsdc4ZMK+EFpjb/PSmFEASXGs9BUMGR3HrCKwrKW5cpLW2PZv9aAld1Bqy7TMxl9sCW+qLRANFgc9IqdzKe307dvp/NTZim2YdbohlXO1sojfrZwCJCdjJi0Ppz2ySe3i8lvV5P51Sn7+uWfDgeYvLIK8anuqN5GJ4HZFQsuhjVbWcIlAltpUQz5gNsKnCCObnJkqYBwGZ3DA8464BiBRxAlBHCeX3z4OOAOfGWNB3zc8PPRiP4dcr14CcdYWVoT8D0VEFWllUxAsk+eqmy4l2soBf0isrGuXX4CGQiSI9hBdRhUvhfjg8NJYcwxpGjU5whMJSwrheCIlh1WTIIHUVaa6vTv/hyf/8zbATdIwcu6oAxwPA2jjOcaTCR+vwUZnQoNteiDFqnDU0pfHSuwtPnTBkO2FdL2je+VR1HKPcrPf/3yb68i/FCiCGvwv7KtoPazX6ZFYfIEBPW303isCifwHLhNbCp8c/VuMr8cHrCAYgKtEzVC699XKLFjksHEEj/gC2wjXM4HuzwUZFAh1ZrtEdh+bFuK+hwVio+SFaWlMR5SfVxg5uxKaXh/ztuWqvwyGh8P5M4I3Cfr1N+QszN2Y2qhVZ7WV3lPxkHfSWmdqlHx92A41fPbodNZLYWd02a1gw1fgnB4KHoiXKKgndviwjY9NAKNK7m2/c6mI4U1PmQ51Fk9zrYDzNJ5Pbi6298Nj05j3DqEyl9kWQAktVJDwPHkpXByKEpOvbcgb2kJuz17lcBNIjV6HBIVOtqDazDkKsAatB8mpATvOwJYfMINoUstMK0//aD/8dq6UqA78Dd/LGhBls/0/281Ht3lRxmDgzY0PGVWNrXvNfOoazaZ3bATpP8Us4jtjorxcDQcHRG0y5rFJRpfSr6yMtJmJ7309ihkssfOfnZp+PVwjrv5SVvSQR/OtC0S0mcCM1UWGcUNq7RoSyHvC2ejyS+ttkgT/+l1+kvrGRbwEA5QECEVugB6zB7Kawid7Xc3yZ77HZCw2fn//7fzd27nXn0Bic+wrDI02jTQTb/xH5DUmhQ33vma52QPZBJrBEQxm81SeLhzum3pNV6Drulu81og+CVJmRyIrwEN2yWjuIcmXVMSKjIY9LdIWI5u6nbfjK6ntDTicEefbNi+xwvT7NVGmCliQVaBUAc9iN470dPbb3Ehag4=
+sidebar_class_name: "get api-method"
+info_path: dev-api/easydmarc-api-dev
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get the current partner"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/dev/v1/partners/me"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the partner the credentials belong to, including its billing-management type. Use this to discover whether the partner manages customer plans itself (RESELLER) or may only provision Trial (0 cost) plans (STANDARD) — this endpoint is the source of truth for that flag.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"The partner the credentials belong to","content":{"application/json":{"schema":{"type":"object","properties":{"id":{"type":"string","description":"The unique identifier of the partner","example":"partner_123"},"name":{"type":"string","description":"The display name of the partner","example":"Acme Security"},"partnerType":{"description":"Billing-management mode of the partner. RESELLER partners manage their customers’ plans themselves; STANDARD partners may only provision Trial (0 cost) plans and the end customer upgrades in EasyDMARC.","example":"reseller","allOf":[{"type":"string","enum":["standard","reseller"],"title":"PartnerType"}]}},"required":["id","name","partnerType"],"title":"PartnerProfileV2"}}}},"401":{"description":"Unauthorized - Invalid or missing authentication token"}}}
+>
+  
+</StatusCodes>
+
+
+      

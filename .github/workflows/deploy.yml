@@ -5,7 +5,7 @@ on:
     branches: [main]
   workflow_dispatch:
   schedule:
-    - cron: '0 */6 * * *'   # follow the stage gateway bundle without a commit
+    - cron: '0 */6 * * *'   # follow the stage gateway bundles without a commit
 
 permissions:
   contents: read
@@ -30,27 +30,26 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      - name: Download the live spec
-        run: node scripts/download-spec.mjs
+      - name: Download the published specs
+        # The three API references (EAS-18093), from the gateway's OpenAPI bundles. Fails loudly rather than
+        # publishing from the committed copies, which is how the site once went stale for weeks.
+        run: npm run download-spec
         env:
-          EASYDMARC_PUBLIC_API_SPEC_URL: ${{ vars.EASYDMARC_PUBLIC_API_SPEC_URL }}
+          # Stage preview: https://testapi.easydmarc.am/openapi once the three bundles are on stage.
+          EASYDMARC_OPENAPI_BASE_URL: ${{ vars.EASYDMARC_OPENAPI_BASE_URL }}
           EASYDMARC_DEV_API_SPEC_URL: ${{ vars.EASYDMARC_DEV_API_SPEC_URL }}
 
-      - name: Clean generated docs and sidebar
-        # The plugin never overwrites an existing sidebar.ts, so the committed one would shadow the fresh spec.
-        run: npx docusaurus clean-api-docs all
-
-      - name: Generate API docs
-        run: npx docusaurus gen-api-docs all
-        env:
-          EASYDMARC_PUBLIC_API_SPEC_URL: ${{ vars.EASYDMARC_PUBLIC_API_SPEC_URL }}
+      - name: Regenerate API docs from the published specs
+        # clean first: the OpenAPI plugin never overwrites an existing sidebar, so new tag groups
+        # (and removed endpoints) would otherwise stay invisible even though the spec changed
+        run: npx docusaurus clean-api-docs all && npx docusaurus gen-api-docs all
 
       - name: Build
         run: npx docusaurus build
         env:
-          EASYDMARC_PUBLIC_API_SPEC_URL: ${{ vars.EASYDMARC_PUBLIC_API_SPEC_URL }}
           # custom domain developers.easydmarc.am serves the site at the root
           BASE_URL: /
+          #BASE_URL: /${{ github.event.repository.name }}/
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3

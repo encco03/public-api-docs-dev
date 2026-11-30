@@ -1,0 +1,72 @@
+---
+id: get-get-billing-info
+title: "Get billing information for an organization"
+description: "Retrieves billing address and payment details for a given organization."
+sidebar_label: "Get billing information for an organization"
+hide_title: true
+hide_table_of_contents: true
+api: eJytVttu2zgQ/RWC+9ICtuW0fcqbmziBF7tokaYtsEFQUOJEZiORKi/eOIL+vTOUbEt2kLWBDWCEkmbO3M+w5hJcZlXlldH8nN+AtwpW4FiqikLpnAkpLTjHhJasEusStGcSvFCFYw/GMsFytQLNjM2FVs+CgCZ8xE0FNj4sJOLm4H/g72MLutAPBkUqYUUJHqzj53c11/iAon0g1B1xC7+CsoAw3gYYcUWO/gpg1/hx6P78CdG0KAbesMUlCrpsCaXg5zX364rsOIxU57xp7smEq4x24Oj7u+mU/g2RO8+ZQtdtGXERNDPaY0JIXFRVobL4IfnpSKc+tGnSn5B5Ct1SfrxqLbaR73s24joUhUgLaCNvRhzRVHGUZFe++dEKXZ3/Uvo4Vzr5CxO0x0qcoqL8SfJfvPAn+fSPqo4SL5XLjhLMgvOmBPsNtDQ2VmwggpaL4tND7OJ9MNChxA/xRQU/IFAvxjP1z1LYHFIYnFsZ8RwsvV4G8S8ojk3qlSeDvPViTrjNfc87GrTjO+NS9IuAYCnYF2O3gOmXs9jkbe+jvMR3Y69K8nBvnkY8VPI0laY/5HftOGyafa+Vh4160IbDJttroUGDdOU/KO4gn4Ns9XPRD7JXmj6/NQ3F9WF6dkgmX7UIfmmsegbJxmyhV6JQEkmLoU8usi5+R2LpCIV58wiaR7j3h3BXxqZKSiThMfvUJz5pkMi18SyFwiCqNwxhkcat11ht8s9BFmwcSOxdQ2bf4RHbquYpCItS9EQhipxoekuEY7Y5LXqUiILI6EvTcX4keb/Eh0TCKlmdJZ1tl3SJTVS7CxzY1WYRBIuUxZfeV+48STw4Lyo1AeHWshQ2mwhq/J3rX4hlWyL9GF2eBTK57W0COtgU16BpPwFbm4BLLMtox8U0s7BXgc3yIKwuJ6PucLVp7j+/31J50lfsn4axXR//pTEamKGSxoyS+a4p55i4y79nNxds9nnB3mAh3qIWZbtNxdlkOpkertKt1ueQ4maLypcmC3QD6O8/kfndDtup0YgM6rirX2ZKCvRpXJg8evqKYKLKPCG5SRXpLBXZY25x2uWFKYiL+R9X8Y+mu/C38OQHXlBCKuN8KXTPy2vw2wtOb6O3F5rhXWY/MfVu6f+Pt6Wuhh7dT6pCqDjsMS11N0F36MaK6nbW3pziFO0Iind1x7lYYrgkX9epcPDVFk1Dr9sbE82XVI4oHmf0QRQOXgnwzU1Hy2/ZK1erF51/hPVLlzlkukDCcYJXwqp22RDj8CUIGQmn7rRnOJaV72kdXLKaPuFcz2kcxHD69manv6OFXvewMV1R4pZIAFO2CaHj3nuk89/+Td2Y
+sidebar_class_name: "get api-method"
+info_path: dev-api/easydmarc-api-dev
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get billing information for an organization"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/dev/v1/partners/billing/info"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Retrieves billing address and payment details for a given organization.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"organizationId","required":true,"in":"query","description":"External organization ID","schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"Billing information","content":{"application/json":{"schema":{"type":"object","properties":{"name":{"type":"string","nullable":true},"email":{"type":"string","nullable":true},"billingEmail":{"type":"string","nullable":true},"addressLine":{"type":"string","nullable":true},"addressCountry":{"type":"string","nullable":true},"addressCity":{"type":"string","nullable":true},"addressState":{"type":"string","nullable":true},"addressZip":{"type":"string","nullable":true},"misc":{"type":"string","nullable":true},"customerVendor":{"nullable":true,"allOf":[{"type":"string","enum":["stripe_eu","stripe","chargebee","chargebee_eu","azure","huawei"],"title":"VendorEnum"}]},"customerId":{"type":"string","nullable":true},"billingDay":{"type":"number","nullable":true},"createdAt":{"format":"date-time","type":"string"},"updatedAt":{"format":"date-time","type":"string"}},"required":["name","email","billingEmail","addressLine","addressCountry","addressCity","addressState","addressZip","misc","customerVendor","customerId","billingDay","createdAt","updatedAt"],"title":"BillingInfo"}}}},"401":{"description":"Unauthorized - Invalid or missing authentication token"},"403":{"description":"Forbidden - Organization does not belong to the partner"}}}
+>
+  
+</StatusCodes>
+
+
+      

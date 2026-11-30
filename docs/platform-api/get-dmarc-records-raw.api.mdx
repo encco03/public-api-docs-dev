@@ -1,0 +1,72 @@
+---
+id: get-dmarc-records-raw
+title: "Get raw DMARC records"
+description: "Get raw DMARC records for a domain"
+sidebar_label: "Get raw DMARC records"
+hide_title: true
+hide_table_of_contents: true
+api: eJytVttu4zYQ/RWCfbUtJ2hfHCzQ3HaRYrcNkiz6YATBWBrJXEukSlJOXMH/3hlStiUnm17QPMQSOTcezjmjVmboUqtqr4yWM/kJvbDwLK6+nN9dCoupsZkTubECRGYqUFqOpKnRAjvcZORSoL+qwKZ30fgOnsmkBgsVerROzuaPI2nxjwadvzDZRs7a8Koskru3DY5karRH7XkL6rpUaQiffHNcVCtdusQK+MlvaqScZvENU895LBfjFTrereDlvMAvrmepm2qBlizxBaq6pKWfptPp6OjYD0sU5KyqphJQoDC58LSUAiUWSotKlaVydEBNaMynj+McfboUmXYjMR+f0Ls1VTSXWwoekTpU4bxVuuhXsXuapKZilwI1g4pPGWP5tDTO9/wXxpQIuh8gApdhDk3p4+t2O+ohO9+VQfB75UPSwUXFK5HbbfRztdEu4ng6nfLPECP5v13Tf4Cn60T22dvM5fpD6NOTM1F/0EbjmbANfKDgpTczyFz2Mz9PbBMwiLnAWthQKuWxcq9r2H4HxEMJb8PZwfjjW8hdQCb2aJPN6elrm6+aMErROViUKK41pdhIjkhd11h+mc1buUCw1M1EqS2XAQXTS179ei8+G7Nqai6OaLc0TMyae4ip6Jf0lqxPEurXcRkMk9BmSXemsQ2kdWjXkbGtbGxJTkvvazdLEqjV6QTBbYJbuJRjCn1Wa+r9x0PB99wN8cIvQtnnDReyB5xjv4ryqaOB2JiGNCdlRIQ3K9SicXQ/AigItSC1HhccUjA/Ii6j7uGjsRVQm8pffn9gxBfv5P93MfZt/nceo0Ea8jdc+WmfHHFhJPPSPAeYVMWcUpFftGms+jMw7OvgMhpIe3eR4ZquEcrKJfvFhHrJm9SUCdFOq2xMxNXExISjhjPTekgZ97ma+BComqvQ3bsnoiXTiEkZfukseV4qjU/xfth7uBCocAwTr7FS3B1GwfWOyn3p7vS504iBEHxHJoP2EaN1bgK+HTuvCY44x25L8DTDKnF+e0NBuMlju51MppPpqyYkKxp9OVrUKYbhZ2wBursMJ4wO00HjszjkqLscE3EVSneCTr1zxIynyLOxK1cDQXTWDVMBOhM5gdpYHFusjfU0RcqSeh5WSDN373KTTToBhjQ0iIZqcEjaHXJ2SFfC54W4XwSE3jFMVFUkbDepgyIvIF0V1jQ6uzSlof6XP3wMf7QHpX/AFz+ogm+ZhacC3avyzc+KY9zbw3z5Z98hHZE81ZAQ/LS27UBoO9WjEXHCafa6xy981IOeB+0j2YqtNJdtuwCHxLjtlpepV+0mfsOswSpW5yC/5ICQBS1u5QrJRF7G6scPXBabl00YOMeTcjvaeZwTXWr/rm1f0G9/u2dhWXQfUZXJ2CdqN/8PM9oENAO5w1orS9BFQ181tB9j8h3BUAyPpCycajcw9aZXIcETLB5YkwmiUXeUoNFULgX/C1v+i2k=
+sidebar_class_name: "post api-method"
+info_path: platform-api/easydmarc-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get raw DMARC records"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v1/dns-lookup/dmarc/records-raw"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Get raw DMARC records for a domain
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"required":true,"content":{"application/json":{"schema":{"type":"object","properties":{"maxAgeMs":{"type":"number","example":5000,"description":"The maximum age of the cache in milliseconds [0]-fetch dns, [-1]-from cache"},"domain":{"type":"string","example":"example.com"},"generate_dmarc_host":{"type":"boolean","example":true,"default":true}},"required":["domain"],"title":"DmarcRecordsRequest"}}}}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"","content":{"application/json":{"schema":{"type":"object","properties":{"domain":{"type":"string","example":"example.com"},"records":{"example":["v=DMARC1; p=none; rua=mailto:adsd@mail.ru"],"type":"array","items":{"type":"string"}}},"required":["domain","records"],"title":"DmarcRecord"}}}},"400":{"description":"Bad Request"},"422":{"description":"Unprocessable Entity"}}}
+>
+  
+</StatusCodes>
+
+
+      

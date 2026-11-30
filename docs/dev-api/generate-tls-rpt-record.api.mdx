@@ -1,0 +1,72 @@
+---
+id: generate-tls-rpt-record
+title: "Generate TLS-RPT record"
+description: "Generate a TLS-RPT TXT record for a domain and RUA list"
+sidebar_label: "Generate TLS-RPT record"
+hide_title: true
+hide_table_of_contents: true
+api: eJytVmtv2zYU/SsE96UFbMsJti8pCsx5tMiWtIHtbAOMIKAlRlIjihpJORYM//eeS0m2ZeeBYAuCxJbui/eeew5XPJI2NGnhUp3zE/5V5tIIJ5lg06tJf3wzZdN/pszIUJuIPWiDF5FWIs2ZyCM2vh2xLLWO97guyBFRLiPEiZs408yOCzf27jAqhBFKOmksP5nd9biR/5bSulMdVfxk5b+mRiKAM6Xs8VDnTuaOXomiyNLQJwh+WKp1xW2YSCXok6sKiax6/kOGVExhqByXSktvlViOYnltdyzzUs2lgaVcClVkePTbcDjs7XVjmkgG51SViolYMv3AHB6FAokZWqDSDKfH4fLIstnwrv8gXZiwKLc9Nusf4bvRqjbnawT3jdupwjqT5vFuFe2nQagVuZhSjKLISGvro2wMZzhVmjl9YmShjbO/7zqis00GYYyokCB1UtnDzOv1urfT9Vlb4l5iipc6X1890BYm43p+FMcHsoXOm0qPh0P6120o/99mWhf6DWh6Xz89El9yy8ssE3Pyq/G3DXNvlSsG9y6zg2cjTn2k90TEWm3d/xJZ+U7/xWcsKPZzcfSJYVifX4bDJ8ojjdFmFwEvIeOFfj/K6rn6uuP9U1btjiggByvTmcX15WRy+e3r/fm3yf344uz7+Jwqay3fjH4J4JhCZ8BdxJJSibxvpIioPZt0iCdM/Ox5usFGJi4VcGhZaRHOaezzJvzeCUQUpeQmsptOT/Z3CeN6AVjd3FcyFmHF5DKU/hELM2EtI2f24QmryMCTqavYU+oShgkqnfetNIs0lPZjixqF8iNRh3wr47hjz/Cb6Cc69EO69IetYYNGYOrop+L7xEDz386q6fIBL1y3Y3ieV/zedZawsz/dbdhg9hX2qfmmoZ9fn2OcUwGValkKNsfHhza3OU4dUukEpYsc2SrfAFB7SYPACVZ8LoWBZEC31lSRIJTNOLDMrrR+LAuqE9qWaNK/QntRLIRL8C2I5CJYHAUQhn7mjQMwSd8ULmiFklM2s6iVccVLk8Evca6wJ0HgUL0o0oEUtoqUMOFAYEJ32wInxJo1KE99maOSEm9gQYEOQLHR+kqX0PWQOgBMPMocOwEUMYEgWBFQNFXnU8Ct6UOv+fBFGyVA5/yPvz2hzV/J/74YGzl4y6PXSUODIzUZb+8WFy0F7d4FGsFvNLkjFPu6+7rYIl+aP2h/3AanFxjU+fVofMZGN5fsA8b/EUFpunXrjwbDwfBgIFuvm3IOZfTO5zr0RFVveq2fIvT6WbPN1g1vu7jZ4qURqyXgF/tKXzEMUhUHZDcoPJXMRfgYG13m0ZnONMbCf/nif4gGMjeVS9epggZA+AdB71S5QVt7rzTtpbDThNX2gvAfLqMNHhxKC4qMBrxuerNqdhKUJBc0kyOqYLOX5FtvJj5tdhObltBCw2u1mgsrb022XtNjQMxU9V12Ac6upXpGkEggTZ4uGu3kZ/W5+g3VLWrJP7wErXutxygkgXjVdpdzbr5PaBfmzWVa6Yh8jHgiPOOvv35p32fPFP7Zimcij0svwLyOSfMT3f3d2z5/qvYekVc7FaI93mJKNIIW9ZqjeFpBuQj+E3H5R+g=
+sidebar_class_name: "post api-method"
+info_path: dev-api/easydmarc-api-dev
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Generate TLS-RPT record"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/dev/v1/dns-lookup/tls-rpt/generate"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Generate a TLS-RPT TXT record for a domain and RUA list
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"required":true,"content":{"application/json":{"schema":{"type":"object","properties":{"maxAgeMs":{"type":"number","example":5000,"description":"The maximum age of the cache in milliseconds [0]-fetch dns, [-1]-from cache"},"domain":{"type":"string","example":"example.com"},"ruaAddresses":{"example":["mailto:reports@example.com"],"type":"array","items":{"type":"string"}}},"required":["domain","ruaAddresses"],"title":"TlsRptGenerateRequest"}}}}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"","content":{"application/json":{"schema":{"type":"object","properties":{"domainName":{"type":"string","example":"example.com"},"recordName":{"type":"string","nullable":true,"example":"_smtp._tls.example.com"},"recordType":{"type":"string","nullable":true,"example":"TXT"},"recordValue":{"type":"string","nullable":true,"example":"v=TLSRPTv1; rua=mailto:reports@example.com;"},"errors":{"type":"array","items":{"type":"object","properties":{"key":{"type":"string","description":"Key of the message","example":"MISSING_DNS_RECORD"},"message":{"type":"string","description":"Interpolated human-readable message"},"args":{"type":"object","description":"Arguments used to interpolate the message","additionalProperties":{"type":"string"}},"name":{"type":"string","description":"Legacy exception class name (wire parity with common-services)"},"recommendation":{"type":"string","description":"Recommendation on how to fix the reported problem"}},"required":["key","message","args"],"title":"TlsRptMessage"}}},"required":["domainName","recordName","recordType","recordValue","errors"],"title":"TlsRptGenerateResponse"}}}},"400":{"description":"Bad Request"},"422":{"description":"Unprocessable Entity"}}}
+>
+  
+</StatusCodes>
+
+
+      

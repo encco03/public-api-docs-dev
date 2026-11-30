@@ -1,0 +1,72 @@
+---
+id: upsert-billing-info
+title: "Create or update billing information"
+description: "Creates or updates billing address and payment details for an organization."
+sidebar_label: "Create or update billing information"
+hide_title: true
+hide_table_of_contents: true
+api: eJytVttu4zYQ/RWCfdkFHCvZ9ilv3lwKFy0SbLIt0CAoKHFic0ORWl7cOIL+fWdIOZbsIHWA+sWUNDfOzDkzLZfgK6eaoKzhp/zMgQjgmXUsNjIdS6W1MgsmpHTgPRNGskasazCBSQhCac8eUF4Y1FoIo54FGZvyCbcNuPQwl2g7Nh5c+JzNzc2DRYlGOFFDAOf56V3LDT6g5NAOqk64g+9ROUArwUWYcEWxfo/g1vhxfIOLJ7RmhB4Fw+bnKOirJdSCn7Y8rBvy44PDUHjX3ZML31jjwdP3T8fH9De23EfOFIbu6mw3J4lCrKwJmBJSE02jVZUEim+edNt937b8BlWgFDhKU1DZc87AboQTbqLWotSQM9BNOFpT+iDJvoAXByv0lf5dmcNC6eXPbDQBK/IeFRXeJX8TMNvvUfhbNQeJ18pXBwlW0Qdbg/sTjLQuVWwkgp61vnpI3bxrDEys8UN60cA/EKkn05n6ZyncAkoYnbOMeI6OXi+j+BcUx2YNKpBDnqO4ILvd/SA6wtvhnXEuhkVAYyW4V++eyEHOUpNnDKA8AeAoqJoi3MHVhPf4OFylG4L9LsNh0+w7rTxu1L02HDfZTguNGqQv/15xR/kcZWuYi+ElB6UZ8lzX0b1+eY1U5mYltJKMLg0+sNLKNU/CJ/vCX42IYWmdegbJjthGF8kXL+ATSeN3ZKGefViwj2CyuZ/3zV1aVyopwaCtqyFbSou8byxGA9qi1WAZmkXWd8Fga9BlPFTRJfRio1ty+wmP2IMtL0E4lKInyodYELe/sOcR25zmWx6lxOEYWFqaE431iRdFWOJTIWFVrE6K3rkv+jIUKk8QnCmrzfiIDgmOL0No/GlR4PAKolFTEH4ta+GqqSCYbGO/IU7OtPs5xTyL5PIFCWRob778CoaGGrC1jTj0qopmYsozizsl2IwcstUnZdIfLjdQ+O2vW6pP+Yb/99l4GTb/pTEZuaGapoyS+76FLzBx53/Mvpyx2fWcfcBCfEQtynZOxcn0eHq8P4BftK5jiXMwKZ/bKtLGkKudp6WownbibdUIUKM6butX2Zou+nSk7SJF+oZgoepFQXLTJpFfKarHhUNukGdWE3Pzny7Tj7hAh1t4CqMoKCHUibUwgyjzfrRdj162o8FSsJuRdrsb/M/7VV/AgLEXjRYqQT3lpO3hc4ehrKhoJ3nZShDachnvi46gWBLqUL5tS+Hhq9NdR6/zkkXgksrTNECEPgjt4Y1LfvjSM/hH9sY29mrwj7B+bf9DnosknOC7Ek7luUR8w5cgZKKbtteeISabMNDa28e6Id1cX90QGMQYezvIGc5zYdYD45ivJHFLFIA529yhp957pP4faA/wqg==
+sidebar_class_name: "post api-method"
+info_path: dev-api/easydmarc-api-dev
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Create or update billing information"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/dev/v1/partners/billing/info"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Creates or updates billing address and payment details for an organization.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"organizationId","required":true,"in":"query","description":"External organization ID","schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"Billing information updated","content":{"application/json":{"schema":{"type":"object","properties":{"name":{"type":"string","nullable":true},"email":{"type":"string","nullable":true},"billingEmail":{"type":"string","nullable":true},"addressLine":{"type":"string","nullable":true},"addressCountry":{"type":"string","nullable":true},"addressCity":{"type":"string","nullable":true},"addressState":{"type":"string","nullable":true},"addressZip":{"type":"string","nullable":true},"misc":{"type":"string","nullable":true},"customerVendor":{"nullable":true,"allOf":[{"type":"string","enum":["stripe_eu","stripe","chargebee","chargebee_eu","azure","huawei"],"title":"VendorEnum"}]},"customerId":{"type":"string","nullable":true},"billingDay":{"type":"number","nullable":true},"createdAt":{"format":"date-time","type":"string"},"updatedAt":{"format":"date-time","type":"string"}},"required":["name","email","billingEmail","addressLine","addressCountry","addressCity","addressState","addressZip","misc","customerVendor","customerId","billingDay","createdAt","updatedAt"],"title":"BillingInfo"}}}},"400":{"description":"Invalid request body"},"401":{"description":"Unauthorized - Invalid or missing authentication token"},"403":{"description":"Forbidden - Organization does not belong to the partner"}}}
+>
+  
+</StatusCodes>
+
+
+      
