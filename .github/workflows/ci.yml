@@ -31,5 +31,4 @@ jobs:
 
       - name: Build
         run: npx docusaurus build
-        env:
-          #BASE_URL: /${{ github.event.repository.name }}/
+        # For a project-page deploy, set env BASE_URL: /${{ github.event.repository.name }}/
