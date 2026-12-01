@@ -1,0 +1,72 @@
+---
+id: es-domains-change-domain-mode
+title: "Change Domain Mode."
+description: "Changes the `mode` (sending/parked) of one or more `Domains`. Per-domain failures (not found, ESP-bound, etc.) do not abort the request — they appear as `succeeded: false` rows with a human-readable `reason`."
+sidebar_label: "Change Domain Mode."
+hide_title: true
+hide_table_of_contents: true
+api: eJzlWNtSIzcQ/RWV8gJV9hiyeSJPLHupTdUGCkiRKqBAnpFtLTPSRNJgvC5X5SPyhfmSnJY0vmDjhSxPyT6wHk+rL6e7T7c85YV0uVW1V0bzA340EnooHfMjyW4rU8hbtuOkLpQe9mph72Sxy8yAGS2ZsawyFmLvTCWUdrcZO5G2W4QnNhCqbCw07Wjj2cA0uuiw92cn3X78KH2e7bLCMHot+sb6YNPKPxrpPPv7z7/oecJEXUthmXDs1jV5LmUhiwNoLx1cs2bs2Fj5ERNs1FRCd60UheiX8AqfnNG3Ge9wU0srKMBPBUKU7ib66G7yEG16vKFwIY0wRSW9tI4fXE65xgNO/d59L9zkDFAgxmM7FFq5VmeHK8JuBNvS4mkV0rMc9t1KdN6ER1fLXA2ULIDlQiF5TILKSrgbIu1wl49kJfjBlPtJTf44b5ETPpt1Nrt4Yeydq0UuX8W/castoI300utXcfqhm4x2nWlsLr/h7JEoS0RXW1M0uWeOfM/YabKMusTnqAgfhgoGJyxVpCiKXiFLZJYJHUSpWBjgqo3SnhAQ0BgOd5UzpYAkKoe1xtAIwuajDstRwp7+q2rjlJe9+GI3Y4eo0NrDkXtRIqgDdsVRhhMXcnLFqWeueA3NA2MrPO/kwsGYhgAUqXu5+yIgO1zqpkKZLlmhCk4G+PUy0uNFRbhNRgLsSIWdPLNE5grdtqpY811YK8gEgKvcpuLY7PPruvwij+eeXUcfoOytKSYksXDJ2wYe5UZ7qT29AnOVKg9ae18cOTVdV236X2TuKWeWWMorGSCJJfsrQAiPldKfIlr7nWfD2OGB0EjbCjLnwg6lZ/QSvGwDBIkQKXo02PEgMN9TtZbmQaRKTAQOWLzyJQnHWfAZum/e8BnV3xJElytxJf/WDscRRCpOI9Yf0YhjMSGFs6jQ1QYtE6L+cW9vQ4jzkGKYkefZCFOkL6WmjkbVOvTpTr0YWdDblN6FFnylPCaVz6j+rYWwIb0o03YcLr3tG1NKoXlASSRnH+dRN2VJMzLWLERN48FlG0rlghhR5L5BUUwAH2axlhje45HKR0sD+ZblQtMglw81QgbvCc1uGx1xx+uIA5sfuNLUf7ALwQk14hCJob8B7DAQmbxHpsCjqkD+YZRIW8AQDYDI1VbW2BscU572A5HSfIXMlWVs/cYFWalsWw9jSDZ1UIkwYAGH6Tt4n13pK30cYhclBgEFYUpQ6orRwsggHacHTiso1GIwQPpkkS31SYoe38yRCCQ2gFexadY6dr1X+HKi51ldapp23rXjbr2JCPrYPKsG2uJ8mbLQevNe/GlT+6W+JWSUDhnMeJDdf1pWNEiT9qnR6Gjrajr7ZqudsEVChbHqazhCDSLzxio/CWTWx4jGcDy4vCYW92JI211inAABVr6Rof0QMz30ofAjPPXu93txsPYSSfZiLrtpXUSF3be7YmNLWl28r91Br+fhm6hVRrO5qLAhZKLiZL117IxYJPb52+DeYUM25x1LitYG20e0oKXVZIJMoTmJyDDa7lDKjQstNEeynWWBGWL8nfThA9YDAXrjv1ycE779LfZfpmNOj9860VkxQwkjdj1dzNf3D6KqS7k2Dy/bjrluR9x8JM1oJxiYEEMqadqJ330+PD1iJ1beK9M4dpL2I3Z48gluUPoitvvZXra3hjikUIwDaaXO48iMG8PXUKqONknimrpVv7DYLmIZO4PrbGSo0EFjKCpG9eWIt+jsskc/t9OYAbLWFNgK5JU4bGhNU7t2TIGfKd60Mc2NE+2slOOiDEH2hNRDtzTDgNUWwZ6qhj2Sy+owPPoivyP7ujgypUG2+Q8fwr+wOvhz+eBXvKC8UkfhcrbkZWQUFtuPEbNkj2GfLmbwf/NWmqrfA7EeCkWFqR0yMU3kc8nv9wPDpL0+1QXlfYmC0AVUWCQ+nfZxn/jNlrMZfR03YyKmAust7C825yeh/p5Vf2NEd3KyfvkI1yN8zWnXfzXnvt+3Fdeu6cGquCphbnTaS+lrILr9/r/F2+0/RLwqsP/iN4DnOn7xBOYv8vp/8WPAFkQ3/HaygmSUOop4dc9J0UJi7VqzOBEd3yq7vDCdHJ/RNO+nK3EayVaMaV/FX3hDv8GFYRkuRfTdlJegsEYMSTbqpFEhVjeQR/vD8rUUF4clD8F8QeKcFiGwXwtRWIzCRXT2D+BIVQs=
+sidebar_class_name: "post api-method"
+info_path: previous-platform-api/easydmarc-previous-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Change Domain Mode."}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v1/sender/domains/change-mode"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Changes the `mode` (sending/parked) of one or more `Domains`. Per-domain failures (not found, ESP-bound, etc.) do not abort the request — they appear as `succeeded: false` rows with a human-readable `reason`.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"X-EasySender-OrganisationId","in":"header","description":"Scopes the request to the specified organisation.","required":false,"schema":{"type":"string"}},{"name":"X-EasySender-WorkspaceId","in":"header","description":"Scopes the request to the specified workspace within the organisation.","required":false,"schema":{"type":"string"}},{"name":"x-request-source","in":"header","description":"Caller-product scope. Required on Resource Registry domain add/delete and on read endpoints that source-isolate per product (search, count, composite/search). Accepted values: \"easysender\" or \"platform\" (case-insensitive).","required":false,"schema":{"type":"string","enum":["easysender","platform"]}},{"name":"workspaceIds","required":false,"in":"query","description":"Scopes the request to workspaces within the organisation.","schema":{"type":"array","items":{"type":"string"}}},{"name":"workspaceId","required":false,"in":"query","description":"Scopes the request to workspace within the organisation.","schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"required":true,"content":{"application/json":{"schema":{"type":"object","properties":{"domainNames":{"minItems":1,"type":"array","items":{"type":"string"}},"mode":{"description":"Target mode for the domains.","allOf":[{"type":"string","enum":["sending","parked"],"title":"DomainMode_3"}]}},"required":["domainNames","mode"],"title":"DomainChangeModeRequestGateway_3"}}}}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"The domain mode change has been processed (per-domain results).","content":{"application/json":{"schema":{"type":"object","properties":{"results":{"type":"array","items":{"type":"object","properties":{"domain":{"type":"string"},"succeeded":{"type":"boolean"},"reason":{"type":"string","nullable":true},"outcome":{"description":"What actually happened, which `succeeded` cannot express: an `unchanged` result succeeded\nwithout anything being applied or even validated, and a caller that reports it as a change\ntells the user their domain was updated when it was not.\n\nOptional so an older caller that does not read it is unaffected.","enum":["changed","unchanged","refused"],"type":"string"}},"required":["domain","succeeded","reason"],"title":"ResourceRegistryDomainChangeModeResult_3"}}},"required":["results"],"title":"ResourceRegistryDomainChangeModeResponse_3"}}}},"400":{"description":"Request is invalid."},"401":{"description":"Request authentication is required."},"403":{"description":"Request is not authorized."}}}
+>
+  
+</StatusCodes>
+
+
+      

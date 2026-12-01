@@ -1,0 +1,72 @@
+---
+id: es-email-investigation-delete
+title: "Deletes Email Investigation Reports by IDs"
+description: "Deletes one or more Email Investigation Reports for the authenticated user based on the provided IDs."
+sidebar_label: "Deletes Email Investigation Reports by IDs"
+hide_title: true
+hide_table_of_contents: true
+api: eJzlV1Fv2zYQ/isE99ICtpS0ffKe0iQtMmBrkGTIgCQIaImW2UikRlJ2XMP/fd9Rki3Vrtusxl6Wh8QKz3cf77777rTkqXSJVaVXRvMRP5O59NIxoyUzlhXGSnZeCJWzCz2TzqtMkCW7kqWx3rEJjPxUMlHht/YqEV6mrHLSsrFw+AhbOi+tmakUzxdnLuIDbkppg6eLFFGle5QU5FF1gzymAQysS2FFgY/W8dHdkms84Ft/Dc+FW1xLnUo7/GQzoZVrfQ64outMpcAhnvq3vE4Q3wVgVv5dISTzJjy6UiZqogh4xyEhJkNlJeBORO7kgLtkCtB8tOR+URIe563SGV+tBrsh3hr75EqRyIPgm7fe2Fz5qarTfBDQz8Mm6NCZyibyO2BPRZ7jdqhwWiWeOcIegSB1ZBbIUjvCh0wh4IKlBuXWTKRpXBeZCR1MLWIwpKs0SnvKgIDH8OWhciYHuxiYw9pgr5wUNpkOWGIq7elPURqnvIzrg9cRO0kSWRIpZyLHpUbsnkvUxIWa3HNi+T0v4RlULvD8KgFvh0rDAI7UTL5+USIHXOqqAE07UYjBTQD+0M30fMMItytISDtKYRc/SJG1Q7ePFVvYhbWCQiBxhdtFjt2YDwv5RYjXyB5qDHD23qQLsthA8rYCosRoD2miI1GWOUkUvMafHYFabrs2488y8VQzSyrllXS1W1I8KtSL8taBc9fxAdhe+ZyMg7z21LUW4av6Wh/B+blYPL4ld8GfKw3YGeK9OTqiP/083/R0Yp96T8VMsrGUmrkKbeLcpMpzdGeIn0Yc4d4cHW9HoIN3uw5ONmOA4ijH2utTqZFN6gFUGAfrCRDV3t7uvsiOwYIva+PDibHqS+27kREYO6JXuF/j+d225z8MK4RPQLdsb4LmEvNvAm1Jw6QLQWrI8OxkUlnlF2EmjaE36PTR3QNR0ouMRhXf4ZtKj1k2NTT4IFaBacJP8RTPjuMwB4e9ORiv5yBuP2uHYGVz0mTvSzeKY8xsL0oVkeikBaQvEgUnJC3Ia6J5TZr3ASqVqkNZcrTVsR+lpiJJtoAEMxEogmQ/gTCVo9xtqtM2KflqcjFoPnxAzQX6j/92e0MVGe+J/zIf6/793jcGvTBUPGr/q41wnD+LoqR27DX6XdvJDytStokJgNu+RarPfj+5OmWXVs6UqRy7bFSenVxeICbVqk7kcXQUHW2lF1ag6gQc04kMBKt170sou9vsTo37TcR2nETsGqrMpqBRmKBgECMyOSZqoe0i+rUZuzi0rcRS90Bzm3mcWVOVYT8j0RRJEM1G99fBcdrn3oZzGL9UnOdhbrKQqz2GsSqymOyiMozNsUieKL5OT01uUFr+y4fwgzOR+xv57HsoqIjUPoXQHZTt/rqvqccL2kK/rsZyMyj+sy24IaXH3WKUFLNz1SR32WjCHZ8d006xrQoBf9AFdDkRgIyXS4r3p81XK/p3PYdJLVIM03HemdPfvPvPLBY77/MkF9urTljG6klyQHA/j60H7YEerCJsQdgH7Qp8iIzuf9vYg3b/a89BE/sv3jh+FPjtN3L+ItT/i1ePPRnd8abWy2RtdVrna3hDjjYWW8vwqruZXH66prE5bpbqwqT0HSvmtPTjNyLQW3wYVGFq0v+WPBc6q0RGtrVPkmnRH/VfDerQTe1CrRcdhFCzYHFDGwcUrb122EAAF87/AcQr4co=
+sidebar_class_name: "post api-method"
+info_path: previous-platform-api/easydmarc-previous-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Deletes Email Investigation Reports by IDs"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v1/email-investigation/delete"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Deletes one or more Email Investigation Reports for the authenticated user based on the provided IDs.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"X-EasySender-OrganisationId","in":"header","description":"Scopes the request to the specified organisation.","required":false,"schema":{"type":"string"}},{"name":"X-EasySender-WorkspaceId","in":"header","description":"Scopes the request to the specified workspace within the organisation.","required":false,"schema":{"type":"string"}},{"name":"x-request-source","in":"header","description":"Caller-product scope. Required on Resource Registry domain add/delete and on read endpoints that source-isolate per product (search, count, composite/search). Accepted values: \"easysender\" or \"platform\" (case-insensitive).","required":false,"schema":{"type":"string","enum":["easysender","platform"]}},{"name":"workspaceIds","required":false,"in":"query","description":"Scopes the request to workspaces within the organisation.","schema":{"type":"array","items":{"type":"string"}}},{"name":"workspaceId","required":false,"in":"query","description":"Scopes the request to workspace within the organisation.","schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"required":true,"content":{"application/json":{"schema":{"type":"object","properties":{"reportIds":{"type":"array","items":{"type":"string"}}},"required":["reportIds"],"title":"EmailInvestigationDeleteRequestGateway_3"}}}}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"The specified Email Investigation Reports have been successfully deleted."},"201":{"description":""},"401":{"description":"Authentication is required to perform this operation."},"403":{"description":"The authenticated user is not authorized to delete these reports."},"404":{"description":"No matching Email Investigation Reports were found for deletion."}}}
+>
+  
+</StatusCodes>
+
+
+      

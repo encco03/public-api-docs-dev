@@ -1,0 +1,72 @@
+---
+id: es-inbox-placement-download-pdf
+title: "Download PDF Inbox Placement Test Result."
+description: "Download PDF Inbox Placement Test Result."
+sidebar_label: "Download PDF Inbox Placement Test Result."
+hide_title: true
+hide_table_of_contents: true
+api: eJzlV11PIzcU/SuW+wJSkoG2T+kThWVFpaoIqKjEInBmbhIrM/bU9gDZaP57z3VmQkJCdrPkrUgomfH9OD73MzOZkU+dLoO2RvblmX02uVWZuDw7FxdmYF/EZa5SKsgEcUM+iCvyVR56siNtSU6x3kUGTfIPmuUfylb+IWuMPZTZEPKlcqqgQM7L/t1MGjxAT2c4cvRvpR3BTnAVdaRmLKUKY5ytArwZk3jU2aOwQ/EYAS7wMbxHEawYkBjaymRC4d8H5QJlDNinYyqU7M9kmJbs2wenzUjWdWcB55/uJ+Wn12Qyct2/3EgZ7dtLNrjGpHC4huw6BSFeBADk6zBXwMKPvqRUDzVlwi4Z7K3ce6hyTz8A8da6iS/BwF7wPbfWxLMOY23i8V5Av3Qbp11vK5fSN8CeqjzH7UpnsyoNwjP2HnJv7llYw3kYDeHLSMPhVGS2UICssizJKEeixfhD1MGHAF2l1SYwAwoWo3JXe5srSCKVRevswJNy6bgjUiRR4I+itF4HSuYHhz1xkqZUIqvEk8pxqb74Igkx8TEmXyQowxsUQhhaV+D5IFUezgwEYEg/0eFORHYkmapA1Sx54YJqHMj7ZaafXzPCb3ISaUco3PQ7U2Rh0G/LijXsyjnFLkBc4Tclx2bM+4W8E+IFsnvG4EuLeEXkPx8d8ccbzxWSwPthlYu2a0KbDafWBPQjVlFlmes0ukxsGgjpH5COBZ+9H20OqoK+HGijcOmayZK/bkJx1Vxae6ENslGj00XZ4/dlVQU6TGhwsWrLeKP7y1Y/xs5NWKe/RhXoeEorp8M0dvYBygQJ2r+7ZyaDGnHDl2+micQRpsHY8vAYUYgDAg2/L5On4ySOku5ilCQzndUJxkjSzhSOH7mndphULudmEkLp+0kSgFSVusfVkhWo2R4YZywtzGumfh7b3yPYk4pdLyLBhtZS7TMZHngkpugdQsXoI9kmZETlEbglXtvsYlsNG53my3kb2z9ub5jtwRb/u9lY5NS3NDorbjh82gxtdK9Dzgc8YM7+PLk65XjFHiNOLi+gyITP2TjuHfWO1jiCFJJpSI5MylPYNVX3Naaa527MpWjoWbz6aPtYD4XELdwLQG4V0WRRv6896LdFn0dzHyqdV44wW0rrgkgxNRASNUHrF0s9pS1KlcaibJrOAgBOV/PnNW/Q+5ngl25uR5GhLYKJLkYJy/XKWMUDlU5GjheRU5tbhEf+dB7/cKZyrCsvYQUFBwKDJhTKLKHcZSNbicXstQ/tZKTJjQB4CSKD3ls3/MyaCr2TT8dxfq/UKN704zI33/YWhYqyG+NWrDabDTAH/3Z5XfPreUfn8s3Qlgf5Usd/9yYfGVEbbzah6frQjGMdryXPqL2B+zi2FWj3/OA0Y9uRxIN2kToUH9mnN2Jup7+ZLoNt74IEqe8h1ax9+4j99g17C6/bV/29psAPbNnfC/z2nezYCfX/Yt3ewuiGXycrTM6l5jCWzt7d7url5ebzJx65anXCv5nPsRI2lg56ZpS44UUDfbOFHBcPLqa6/g/PYX+5
+sidebar_class_name: "get api-method"
+info_path: platform-api/easydmarc-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Download PDF Inbox Placement Test Result."}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/v1/inbox-placement/{id}/pdf/download"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Download PDF Inbox Placement Test Result.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"id","required":true,"in":"path","description":"The `id` of `InboxPlacementTest` to be found and started.","schema":{"type":"string"}},{"name":"X-EasySender-OrganisationId","in":"header","description":"Scopes the request to the specified organisation.","required":false,"schema":{"type":"string"}},{"name":"X-EasySender-WorkspaceId","in":"header","description":"Scopes the request to the specified workspace within the organisation.","required":false,"schema":{"type":"string"}},{"name":"x-request-source","in":"header","description":"Caller-product scope. Required on Resource Registry domain add/delete and on read endpoints that source-isolate per product (search, count, composite/search). Accepted values: \"easysender\" or \"platform\" (case-insensitive).","required":false,"schema":{"type":"string","enum":["easysender","platform"]}},{"name":"workspaceIds","required":false,"in":"query","description":"Scopes the request to workspaces within the organisation.","schema":{"type":"array","items":{"type":"string"}}},{"name":"workspaceId","required":false,"in":"query","description":"Scopes the request to workspace within the organisation.","schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"Successful Downloading.","content":{"application/octet-stream":{"schema":{"type":"string","format":"binary"}}}},"400":{"description":"Request is invalid."},"401":{"description":"Request authentication is required."},"403":{"description":"Request is not authorized."}}}
+>
+  
+</StatusCodes>
+
+
+      

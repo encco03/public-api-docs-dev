@@ -1,0 +1,76 @@
+---
+id: es-email-investigation-preview-reprocess-preview-client
+title: "CREATE scope, not READ: this spends nothing (vendor re-process is free) but it MUTATES the
+report's preview — the tile leaves the archive and re-renders — so it takes the same scope as
+every other preview mutation."
+description: "Re-renders a single device tile and returns THAT TILE's refreshed state — IN_PROGRESS until the new screenshot replaces the old one. Free: consumes no preview credit. Idempotent while a re-render is in flight. The report re-enters PROCESSING: resume polling the preview state endpoint to see the tile finish and the refreshed URLs."
+sidebar_label: "CREATE scope, not READ: this spends nothing (vendor re-process is free) but it MUTATES the
+report's preview — the tile leaves the archive and re-renders — so it takes the same scope as
+every other preview mutation."
+hide_title: true
+hide_table_of_contents: true
+api: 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
+sidebar_class_name: "post api-method"
+info_path: platform-api/easydmarc-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"CREATE scope, not READ: this spends nothing (vendor re-process is free) but it MUTATES the\nreport's preview — the tile leaves the archive and re-renders — so it takes the same scope as\nevery other preview mutation."}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v1/email-investigation/{reportId}/preview/{clientId}/reprocess"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Re-renders a single device tile and returns THAT TILE's refreshed state — IN_PROGRESS until the new screenshot replaces the old one. Free: consumes no preview credit. Idempotent while a re-render is in flight. The report re-enters PROCESSING: resume polling the preview state endpoint to see the tile finish and the refreshed URLs.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"reportId","required":true,"in":"path","description":"The public identifier of the investigation report.","schema":{"type":"string"}},{"name":"clientId","required":true,"in":"path","description":"The vendor client id of the tile.","schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"The tile was returned to rendering. The tile's refreshed state is returned.","content":{"application/json":{"schema":{"type":"object","properties":{"clientId":{"type":"string","description":"The vendor client id — the key `preview.client_ids` and the S3 object key are built on."},"catalog":{"description":"The catalog entry, when the vendor still lists it. ABSENT is normal — Mailgun retires clients;\nonly the label is missing, never the screenshot.","allOf":[{"type":"object","properties":{"id":{"type":"string","description":"The catalog MAP KEY — what every other surface stores and matches on. The vendor repeats an\n`id` inside the entry; the two agreeing is not contractual, so the key wins."},"displayname":{"type":"string","description":"Device title, e.g. `\"Gmail App Pixel 4\"` — the tile/row label. NOT `client`, the family."},"client":{"type":"string","description":"Client FAMILY, e.g. `\"Gmail App\"` — the picker's group header; no parsing needed."},"os":{"type":"string","description":"OS detail, e.g. `\"Android 10 (Dark Mode)\"` — carries the dark-mode marker; filter on this."},"category":{"type":"string"},"browser":{"type":"string"}},"required":["id"],"title":"EmailInvestigationPreviewClient_3"}]},"state":{"description":"What to render: anything other than `AVAILABLE` means an explicit state, never a broken image.","allOf":[{"type":"string","enum":["AVAILABLE","FAILED","IN_PROGRESS","EXPIRED"],"description":"What to render: anything other than `AVAILABLE` means an explicit state, never a broken image.","title":"EmailInvestigationPreviewClientState_5"}]},"screenshotUrl":{"type":"string","description":"Absolute public URL of this tile's FULL-SIZE image on the assets CDN. Use it VERBATIM — it\nalready carries the `v` cache-buster that changes when a re-process replaces the image. The\nobject it names exists once `state` is `AVAILABLE`."},"thumbnailUrl":{"type":"string","description":"Same, for the thumbnail variant."}},"required":["clientId","state","screenshotUrl","thumbnailUrl"],"title":"EmailInvestigationPreviewClientState_6"}}}},"404":{"description":"No report exists for the given id under this organisation, or the tile is not part of this report's preview.","content":{"application/json":{"schema":{"type":"object","properties":{"reason":{"type":"string","description":"Underlying error message that caused this exception"},"statusCode":{"type":"number","description":"HTTP status code"},"meta":{"type":"object","additionalProperties":true,"description":"Free-form metadata associated with the exception"}},"required":["statusCode"],"title":"ApiException_3"}}}},"409":{"description":"The preview cannot be re-processed: it never rendered, ended terminally, or is no longer available at the vendor.","content":{"application/json":{"schema":{"type":"object","properties":{"reason":{"type":"string","description":"Underlying error message that caused this exception"},"statusCode":{"type":"number","description":"HTTP status code"},"meta":{"type":"object","additionalProperties":true,"description":"Free-form metadata associated with the exception"}},"required":["statusCode"],"title":"ApiException_3"}}}},"502":{"description":"The render vendor refused or could not be reached. Retryable.","content":{"application/json":{"schema":{"type":"object","properties":{"reason":{"type":"string","description":"Underlying error message that caused this exception"},"statusCode":{"type":"number","description":"HTTP status code"},"meta":{"type":"object","additionalProperties":true,"description":"Free-form metadata associated with the exception"}},"required":["statusCode"],"title":"ApiException_3"}}}}}}
+>
+  
+</StatusCodes>
+
+
+      

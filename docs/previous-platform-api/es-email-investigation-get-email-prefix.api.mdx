@@ -1,0 +1,72 @@
+---
+id: es-email-investigation-get-email-prefix
+title: "Retrieve User Email Prefix"
+description: "This endpoint retrieves the unique email prefix associated with the authenticated user within the specified organization."
+sidebar_label: "Retrieve User Email Prefix"
+hide_title: true
+hide_table_of_contents: true
+api: eJzlV91u2zYUfhVCu1gL+CdZd+VdZVladMDQIEmXAWkQ0BJtcZFIlaScuEaAPcSecE+y71CULMWO6vwA27BcRJZInvOd7/xyFSXCxkYWTmoVTaKzVFomVFJoqRwzwhkpFsIylwpWKvm5FEzkXGasMGImbxm3VseSO5GwG+lSv4+X+K+cjP3n0grj16Tyq7YQsZxJrGgz50p+4aR6FA0iXQjjX94nQCLsldd0JRUAODn3S1dz4cL3CgHOFdzwXDhhbDS5WEUKLzh/o821LXgsIG0QGfG5lEZA8IxnVgwiSdbCHLPEapeD0xhIKpPpGJQzp1kjr21MZYJtTLBxCnDRZBW5ZUEoLAhU8+jubtAAWwAoKXocqPNUxikLZ2v2AQsuKo2asE8RTxZcxSL5FLFXBZcJy7gSrwERa1NuZUwLMyNEtTBiH3LpLYO/9DARRi4Emxmde8sKbGLkRZeJHM8+6waRUGUO8is9eK+xRJf9dpAB5Qb6fRaDFenGRhTauG02PAW+fwGEIwqf9+2o+rWCc/Wm4yiQvJDi5tjomcweH0bnSAI2Byo1CLFEnkLc8yQxwloWc4PsqgKtqJR8a1nQymw5Ixf/9cefzCechRVkrqS0VLDXMpjobWHH4UxIQe5a8uJM4qQNfM1AZeAHIRyQdH2LLTl3MKAsJdn8cCT/Njzidnnq0Qw/tFLBc+WpSQXH4o4ptq08rHNrg/tdkq0D8bxTEp6Lb6eC8CTQt8OgdGh1aWLxFbCHPMtgHVyelLFjlrCP2EnQzJBmJ6IShB9zCYVLlug8BMA4ERmKJ4LJbzXQ0TQAWwVTdXgorc5Q0hnKNKuVvbKCmzgdsFiXytEjL7SVToyrBeTpQRyLgjrBgmcwipJdwCfW+wT57JMb8ego8Ci/Y26hTGEDBCF/Xj+KyHUxWmuhJhEURJdtpltNwr5sl7CPahOoBJxUgLjcbguOu0tCZwsNWvyG7/b26HG/e4uq33Z69A23qCbwgrWzMsuWTVtPCEuslUOBIGG8KDLq2hA2/t2SxFVPvILH6PuHUNSUYJpA/+aZpHxGIcvIB4gFKmt1KQrFq6r5bMozagSIUHCotENIoVu0ecbx++WtCr9R5CHtb0I6WI8k1HaAqna17yCeG6jw36toD7Le9JDcIEz5wmdFLm3d1R4QCZlWxKWRbulnlSmSBOE5ubgkBzs+pxGmalCs06GokWLGSTWNRpiB/NjjUryMF/tj7+5hZ1AK35ohCYAX9YRUmoyqiXOFnYzHDod4IUeULkmOpB3xPCI4NdJTCoEq6n70eInNVkSQoI30eCcUTXOCLWF7Q4e+Rk8sLQKoNSXWCUGyAiGD8ONt3Yt+Pj8jh0x79D9ORhPbXzsx6KghD0o10159PU+AuJ9+OTg5rPqwLi07DtWGHRy/h4R65JtE+6O90d4GWdiFKJkJNHZEPvXo9mxsqS43mULi1xrrsjZip6hoLNXIOarkiApGAYIhoapRbUQ/hPKPRVMXpy9IBVSr0BfmRpeFrcsDj315CDWzUY7VbiStIwhtgKi+HWZ67rnq2TiW+XxM+0aFL99THl+TfpUc6kzDUdE3b/0fzZWZOxO3roOCXIKe43KuWihPQo1jHylVmzGpSoYO+6t1CfxHrz8hzBzsG/vxjBj0vK1Crl9Ei33qb5vZ3nwN+Y7spVCgI6sVBmfx0WR3d/S5amZUBRI0pGnWanYPsvKMC9FWo67FcuOC5ocDfI2oO+8O7d9wLeqxcX3Xe7J9/6VLRA8TWy5TT6TkOYPXbuFoO+Au6cVIQucb9aCew18iifqvPD1w++9eL0rtE649uwI/f4ka8L+4//QwuuW62GGy2lXBaK1tTPt37Rnz3RGNPrw7ad2bk3wG1DcYtWzJRtPxO85o4EPjqaH6ARCKcHn4G9HdNd0=
+sidebar_class_name: "get api-method"
+info_path: previous-platform-api/easydmarc-previous-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Retrieve User Email Prefix"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/v1/email-investigation/email-prefix"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+This endpoint retrieves the unique email prefix associated with the authenticated user within the specified organization.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"workspaceId","required":false,"in":"query","description":"Scopes the request to workspace within the organisation.","schema":{"type":"string"}},{"name":"version","required":false,"in":"query","description":"Which version prefix to return: \"advanced\" (paid lane) or \"basic\" (free lane). Omit to auto-derive from the plan entitlement.","schema":{"type":"string","enum":["basic","advanced"],"description":"Which version to run: \"advanced\" (1 credit/report) or \"basic\" (free). Omit to auto-derive from the plan entitlement.","title":"EmailInvestigationVersion_3"}},{"name":"previewProfileId","required":false,"in":"query","description":"When given, the returned address carries the profile's preview suffix — mail sent to it renders an Email Preview with that profile's clients. Omit for the plain address.","schema":{"format":"uuid","type":"string"}},{"name":"X-EasySender-OrganisationId","in":"header","description":"Scopes the request to the specified organisation.","required":false,"schema":{"type":"string"}},{"name":"X-EasySender-WorkspaceId","in":"header","description":"Scopes the request to the specified workspace within the organisation.","required":false,"schema":{"type":"string"}},{"name":"x-request-source","in":"header","description":"Caller-product scope. Required on Resource Registry domain add/delete and on read endpoints that source-isolate per product (search, count, composite/search). Accepted values: \"easysender\" or \"platform\" (case-insensitive).","required":false,"schema":{"type":"string","enum":["easysender","platform"]}},{"name":"workspaceIds","required":false,"in":"query","description":"Scopes the request to workspaces within the organisation.","schema":{"type":"array","items":{"type":"string"}}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"The user email prefix was successfully retrieved.","content":{"application/json":{"schema":{"type":"string"}}}},"400":{"description":"The request is invalid or malformed — or the preview credit balance does not cover the requested profile's client count."},"401":{"description":"Authentication is required to access this resource."},"403":{"description":"The user does not have permission to access this resource."}}}
+>
+  
+</StatusCodes>
+
+
+      

@@ -1,0 +1,72 @@
+---
+id: es-domains-get-credit-stats
+title: "Get Credit stats for Domain."
+description: "Getting Credit stats for the given `ownerId`."
+sidebar_label: "Get Credit stats for Domain."
+hide_title: true
+hide_table_of_contents: true
+api: eJyVVEtv2zAM/iuCdk3tdLt1p64vZMCAYu2wQzGkjM04amRJleR0npH/PlJ2mrgFWjSXxLFIfvoe7GSJofDKRWWNPJFXGKMylTjzWKooQoQYxNJ6EVcoKrVBI+7tk0E/K+8zOZHWoQeunZVUjWFe2hqUCfMK47xITeapCZ114KHGiD7Ik7s/E+kxOGsC0mMnP0+n/DVGM0KxgiBCUxQYwrLRuhULJDSVjYyjsCaiidwCnNOqSKDyh8B9OhmKFdbAv2LrkDrbxQMWkUF5vkJUPQrQ2lIplgdHTVMv0NPRMTbrVaUMMJDEi9xO5AI0mALfLw5RaS1gA0rDQiPXBjfgf7sStEcoW9EEArndMouPjfKM+O4A/h7LrjMRHlXU+EzrDbM6/0JNttwnYNF4FVvq08kFgqfhJNOW66BiyeR5ry23Ih1XliUnnZO0cUUP+eY4D2hK9Pngg7z3QL7zQEC/6Q3QycZrqlnF6MJJnkekM05lCKEta/BFBrXk6TtgN6xhL9O3BO+04aHPhHGjV3RdoWGDomht4wUk94ho1+ScJrDRgZoQPWQYRpdGUNlw/8nw49L6Gkgc+f33bdL5jfkf6/FszvcqJqMxLJgyS5vGD6peEHHnP05/nolrDZEyW4vT6xkVMuE9G8fZNJu+4ohOCY9L9Eh+SWG3vgKj/qUMBWFNSr/BJ7Gf4YYZmRhcIQjyrhBLoYx4sn4dHBDlX0VvBwGmFEsyfePxyKOzPoqCTEuSwBoF7Etm5S7VUKRUGKhHl6S3Y//sfVPYmgn+e6RtlRh642Cu6irnc5kzVUpNsa68bUx5ZrUleeSny/Shd6DjLf6NIxQshLMh1mAOUNIWfb1Be56yl/R3+9314e07WCISqpwEUWkJpdt2QyTv5OY4xY5DyaOHCBO3aQa/S9GkoK3oHlzRdQsI+Mvr7Zb/fmzQt/3G3oBXaV/xYqAC2kRpS3RyjS07ifLluOcGdMPIXu3i7eHuuLpgX8M4Ri9CkLoPr8C0B70JZjpxy2kmqJMBREo3DaKt9h/8111Y
+sidebar_class_name: "get api-method"
+info_path: platform-api/easydmarc-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get Credit stats for Domain."}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/v1/sender/domains/credit/stats"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Getting Credit stats for the given `ownerId`.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"Credit stats has successfully been got.","content":{"application/json":{"schema":{"type":"object","properties":{"allocated":{"type":"number","description":"originally given"},"balance":{"type":"number","description":"still available"},"spent":{"type":"number","description":"already used"}},"required":["allocated","balance","spent"],"title":"CreditStats_3"}}}}}}
+>
+  
+</StatusCodes>
+
+
+      

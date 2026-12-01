@@ -1,0 +1,72 @@
+---
+id: es-email-investigation-preview-delete-preview-profile
+title: "Delete an Email Preview profile"
+description: "Deletes the profile. Reports already rendered are unaffected — their client ids were copied onto the report, never referenced."
+sidebar_label: "Delete an Email Preview profile"
+hide_title: true
+hide_table_of_contents: true
+api: eJzNVsFu4zYQ/RVCvbSAYzntntyTmzhtirYwsl70EATGmBzZ3NCklqSceAUB/Yh+Yb+kM5Rsy3awbW/NJaTImXkz8+bRdaYwSK/LqJ3NxtktGowYRFyjKL0rtMGheMDS+RgEGI+gdsKjVehRCfAoKgtFgTLS9q8//mRD7YU0Gm0UWgXxQjeFdKWmC85Gl1z75HEgLG7R066gS1aiGmaDzJXogeHcKwKEYYEb0Gah7RZD1Kt0tCg9bjW+LFTCe9h2kMlLCR42dORDNn6sM0sb8qYVHXn8VGmCn42jr3CQaU68hLims9NqzAmqVpSJLjThdEVXlxTsUB8yC3JNKLNxnRXObyCSbVWlYHFXcuAQvbarrGmeOH4onQ0Y+P63oxH/u4x7FkW8QBChkhJDKCpjdqJNnUrWDLJ3o3eXXn5zF07wVQdqJIFMmaz0Fi1lSE2khtInHYQEY9BzUpLaRbmzYyhLo2Uqff4xsPe6l3OXo1t+JB5w7T33MOo2Q+JMZ3Fai/Nif2AMZkdHAr0nhBtKFVZIsCASrCoQgxJEfJXYWlHqIUKswo1T2Athq80S/UWIn+bzmWgNiJJkQfZEkjeTAKU0m4GZ9dJpGXPq9c4jXnHfBftSEEFACE5q4KF40XGdit1D3fRJ+NhPgegRdTSMZFLq6d5k8R0ZNWwXUFZex11i9RJpAj0tn5hXEVZM9mzK8yLu+/PCfgnc2vFItcRJM0KcH2f59jpPM3Z1MmN5R568I0/Ia60aJjv67X6uKm/IwzrGMozznJQjQqmH1PGd2oCXQ9hkDG2P+j1zpqXFDwn7pGIIh+qzo4uu/YiWFQHFzlVeQBoBEd0zUbcKTBcgJzykEvajyL664gy6xd1+MH/+fc59X34h/n/zcRiGf7IYnIThbmpbuBS+6/mUCnf76+ThRsy4+I54OjMQE7kms3vywJVvy3I9HA1HF8WiW0c9TYPu/Aqs/px6GkiCjxrG7o8Ryy7QULwnsRRrF6IAqwTRQzBTSP/bd6GP6HuhHFGHHPNb0IUi1mvbHYiVd1UZ9noCMulJJ8eH4HR6yqQjg6TbcKlfr4xbpVp94WKuN6uc7w3LJDBLkM8c36obZxw1KvvqLv3xfJs4x9d4goJbUlLeG7A9lO2bSLUQ7WTNTkX1vAX1UTj/D89pR7lIuebUYp1EM9Ww7gTgMdte08U3JCBpeUq2VfUkA7Qc09NGU80UYfO6XkLAD940DX/+VKFnfaLlFryGJVObtELpwGuSoAJMOJfRftm+fujU8Rvxr5/gN/PsPoLd8eiAqXhHy2fctb8Gmie6taY2JBmtu4OJZN3tmVy8f01fUG+nv0znU+bUqZqcaUEK8CYiKmC6MWdRa5oDwCRyjLFp/gZQz1/7
+sidebar_class_name: "delete api-method"
+info_path: previous-platform-api/easydmarc-previous-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Delete an Email Preview profile"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"delete"}
+  path={"/v1/email-investigation/preview/profiles/{id}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Deletes the profile. Reports already rendered are unaffected — their client ids were copied onto the report, never referenced.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"id","required":true,"in":"path","description":"The identifier of the preview profile.","schema":{"format":"uuid","type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"The preview profile was successfully deleted."},"404":{"description":"No preview profile exists for the given id under this caller.","content":{"application/json":{"schema":{"type":"object","properties":{"reason":{"type":"string","description":"Underlying error message that caused this exception"},"statusCode":{"type":"number","description":"HTTP status code"},"meta":{"type":"object","additionalProperties":true,"description":"Free-form metadata associated with the exception"}},"required":["statusCode"],"title":"ApiException_3"}}}}}}
+>
+  
+</StatusCodes>
+
+
+      

@@ -1,0 +1,72 @@
+---
+id: es-inbox-placement-weight-export
+title: "Exports an InboxPlacementWeight as CSV."
+description: "Exports an `InboxPlacementWeight` as a CSV file download."
+sidebar_label: "Exports an InboxPlacementWeight as CSV."
+hide_title: true
+hide_table_of_contents: true
+api: eJzlV99T4zYQ/lc07gvMJDH07il9ohSudKZTBrjSGY4Bxd4kOmzJlWQgl8n/3m9lO3GIyR0/3soLsSXtftr99tv1PErJJVYVXhkdDaOjx8JY74TU4vZEj8zjaSYTykn7S1KTqb8VEovi8PxvMVYZidQ86MzIdBD1IlOQlWznJIUlcjeKDdwUjYWbh2DihoIPHCiklTl5si4aXs0jjQccVCmWLP1bKksw5G1JvUgxuEL6KdbWEV9MSdyq9FaY8XOQvREjEpVbClBdMqVcRsN55GcFO3XeKj2JFoveEsc//SPpZuekU7L9v+xEauWa69WApiSxuAHpPEEonPBAxvcg5xkCP7qCEjVWlArTMjhYu/BYZo5eAfHS2DtX4Orvgu+hsSYelJ8qHZbfBfRjv3bad6a0CX0H7KHMMtyusCYtEy8cYx+Is9qzMBq/K0P4MVFwOAMrcwnIMk3jlDIwDHwOWy18CISrMEp7joCExXC4r5zJJHaCxKJxtuNI2mTaE4kpted/eWGc8hRXC7sDcZAkVIBV4l5muNRQfIkIOXEhJ18ihAxvUAJ+bGyO551EOjjT2ABD6p52XxTIXkS6zFEuLS9cSbWD6Lod6YcVI1yXkxB2pMLOfpAiS4NuGys2sEtrJbtA4HLXRY5uzO8L+UWIl8iuGYMrDPIVkP+8t8f/OiSoW3qmkEtXgiPOjcssm0GISLekaNGLPu7tb5o8q28gS+DVXiUBq1BONCGpz354/iw2a1OZMFZ9Wx75+KIbJFKzFQjoGEWQitEshHAC6uogvBzAxGiPM2xYFkVWw42/OrY+34yvGX2lJLQAy13Dqyq6zktfukOTUmsv+D7q0IXfLy5ORXUAdYkTuFuOMMsJdZXNk8NlLnWf1UCO0MXIWtRpczoY8p1woSiKTcjstAW8alHrHo4tUZ9LUrCtVHqJzulMoiSLBXMxhDF4ZnlsUf2qHYfVpUBFr3zGeA4KdcQHz2pq3nzgImIrjpLSKj8LDXUEkULkhlfXzGMvJ9xno5Bmscwz2wXEqeGmPaGqL6PPDqP4fj8OLby/bOFx1cJdPFfpIl42ckf2vunipc1YzL0v3DCOPYgoCzVgtUpzaOZA5hGjaYCeMzWq7P8a4B6U7HwZeja0kb5PpHnUIDGDdgsZygvFfgdGlg75bpVNU91sq45Hr/5xjOxIcDb64/KCkz7a4v9lNpac/96J3pobTqDSYxPc16nmBv/bnwdnh+LU0r0yYPtpLfbi4PQEFjjyVVj2B3uDvY1gYRdEY0yWdMJFbGv5+xZq1HFbZCYWjfmVx6arDMQ5xFlMDQsSJADEEMwRx8Mgn20j+qXuvli0jdJCewSkt27LE2vKwjWyIZMgG7X8L51jdZ1JKwahC3OoH/uZmYRYbdkYq3wS875BEWRgJJM79q/TQ5Oh8obRT8fhj4s78xf06NdQcErQ8j3koo1yNSV3iSaHBRPy4Gkq5iudfNOgXXPGA2yMHKEnLupozevavYru98NctVa9eFPXL34Nw5xdlzAKkrPLB+fzESaUzzZbLPh11Wu5sFM0TIjlqhc/e7e3DA+dd7uj2eY4EwYuvI54eng3cG/Htgbtmh+sYmwvDOJOM+Luild94nSCbQYyPWujbC4BRiyusauexN8j6ds/erYEdPvX17vm/hUfPj8K/PIZWrwI9f/iC2hLRDs+GNciWe2qYLTWNgbRRXvS+XTE3VeuN/snrTpUQGfJQCTDjgueOSCUDdQwg3ARLRb/AViaEaU=
+sidebar_class_name: "get api-method"
+info_path: previous-platform-api/easydmarc-previous-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Exports an InboxPlacementWeight as CSV."}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/v1/inbox-placement/weights/{id}/export"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Exports an `InboxPlacementWeight` as a CSV file download.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"id","required":true,"in":"path","description":"The `id` of `InboxPlacementWeight` to be exported.","schema":{"type":"string"}},{"name":"X-EasySender-OrganisationId","in":"header","description":"Scopes the request to the specified organisation.","required":false,"schema":{"type":"string"}},{"name":"X-EasySender-WorkspaceId","in":"header","description":"Scopes the request to the specified workspace within the organisation.","required":false,"schema":{"type":"string"}},{"name":"x-request-source","in":"header","description":"Caller-product scope. Required on Resource Registry domain add/delete and on read endpoints that source-isolate per product (search, count, composite/search). Accepted values: \"easysender\" or \"platform\" (case-insensitive).","required":false,"schema":{"type":"string","enum":["easysender","platform"]}},{"name":"workspaceIds","required":false,"in":"query","description":"Scopes the request to workspaces within the organisation.","schema":{"type":"array","items":{"type":"string"}}},{"name":"workspaceId","required":false,"in":"query","description":"Scopes the request to workspace within the organisation.","schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"The `InboxPlacementWeight` has successfully been exported."},"401":{"description":"Request authentication is required."},"403":{"description":"Request is not authorized."},"404":{"description":"The `InboxPlacementWeight` cannot be found by the given `id`.","content":{"application/json":{"schema":{"type":"object","properties":{"statusCode":{"type":"number","description":"HTTP status code"},"message":{"type":"string","description":"Human-readable error message"},"meta":{"type":"object","additionalProperties":true,"description":"Free-form metadata associated with the error"}},"required":["statusCode","message"],"title":"ApiErrorResponse_3"}}}}}}
+>
+  
+</StatusCodes>
+
+
+      

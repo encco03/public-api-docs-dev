@@ -1,0 +1,72 @@
+---
+id: es-inbox-placement-weight-delete
+title: "Deletes an InboxPlacementWeight."
+description: "Deletes an `InboxPlacementWeight` by the given `id`."
+sidebar_label: "Deletes an InboxPlacementWeight."
+hide_title: true
+hide_table_of_contents: true
+api: eJzlV9tS4zgQ/RWV9wWqkhh25inzxHDZZWu3loJsMVUMBYqtJBpsySvJQCblf9/T8iUOMZkJ5G15wY7U3advp9uLIBY2MjJzUqtgGJyIRDhhGVfs/lyN9fNFwiORCuWuhZzO3D0bz5mbCTaVjwJ3ZHw/CHqBzoThpOI8hhJh7yTJ3mW18N2Tl76LvXoIZNzwFI/GBsObRaDwAkEZ48iIf3NpBBQ5k4teIAlXxt0MZ6tgR8BBCJievIbWaTYWbKJzFffgVMxKBDGBttFMpDwYLgI3z8i8dUaqaVAUvQbRl/4pt/MroWJh+n+bKVfS1o5W0GaC43AN3FWEoFgfK/JIWEdg6NVmIpITKWKmWwoHK65PeGLFGyBea/NgMwRhJ/ieam3sSbqZVP54J6Cf+5XRvtW5icQPwB7zJIF3mdFxHjlmCfuAXVaWmVZ4LhXhYSphcM5inXJA5nEclkn3+cdVAxsM4cq0VI4iwKHRC/el1QnHTZQzq43tWcFNNOuxCFXk6F+aaSudCMuD/QE7iiKRoarYI0/g1JB9DQRyYn1OvgYIGX5BM7iJNine9yJuYUzhAhShk/a3CmQvECpP0TgtK9RTlYHgth3pp2VF2C4jPuxIhZn/ZIk0Cu2mqljDzo3hZAKBS21XcXRj3i3krRA3yG4Jg8008uWR/3pwQP9WLQdFDwcf1w88S3Wz04xbZnMUj7WTPEnm4CqQakNR0Pjx4HBd42XlGc/hh3Iy8j4waVkdqkr2w+uyuKx0qUIb+b0R2c6BiCvSUlNs93CItHKQIcU8y5IKbvjNkvbFetz1+JuIHBW0obniZBl167jL7bGOResu+mDcwRe/j0YXrBRAv0ICvqWIMp+KrnZ6IZynXPWJJfg4EUwYg/6tpb0i1wkXTCNJBU8uWsDLIbZq4cwI0adWZaQr5o4zbq2OJCcSoRr1YfSWiTZbLXDTjsPSKZSoky4hPEeZPCXBy6pk7z5Qc5EWK6LcSDf3I3cM8kLkhje3VN+OT2kSBz7NrMkz6QXEmaax3hreGMbDIHw8DP2c7zdzPiznvA0XMi6op4R5rGd8bhIieOcyOwxDLBmOZ3JADBan4NEBTwNCUoO8orIoM//ZQz3KyWoTdlK0lrrfhKJFRLA5+Jxx31kggAdUY26R61bL1B1PuqpY9KqHM2SGo16DP65HlPDxBvvb6Wjq/UcSvRUzlDypJtqbr9JMQ//kr6PLY8qW5312dHEOQQp4GY3DwcHgYC1GuAWemAgjVER9ayom/O7b0tKEpOJT4oktbdSzZcBO/FjFhmhqCgV5MHDqci58amYvKGHCZZIbgX7KtHFgjCRBSvgDxjFr8XxNFDzyRFENggYATlfrZ1k3mMcU4Od+oqc+QhsuhjKdhnRvkPnGH/PoYWqIuo51gl4bBr+c+T9q58SNxLNbQUGJwPB3IIgWytbS3EWTg5cpWCwp8a0Ld1UdDgBD5AYTsagitKja8yZ4PPRb1UqD4peqRfE0xL6NjpvBIbq/WIyxlvxjkqKgn8sBS50bY0qCCZcD+FVv3rMxdLr0IObrO4zfssqRu0Nw78e2Au2WXowkbFsGca/ea/fZO79wOmHX+5iat/HW7qAkilvcqhbxXaR/8zfPhtBu/vjaaRW84bvnZ4Ffv1IgW6H+X3wAbYhox/fiSiTLWyWM1tnavlm0F5qT0z9PR6dE9auj/cVg9k3Q2TVgTH9jRBtGUTRN5DcO6qOi+A81lxK8
+sidebar_class_name: "delete api-method"
+info_path: platform-api/easydmarc-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Deletes an InboxPlacementWeight."}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"delete"}
+  path={"/v1/inbox-placement/weights/{id}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Deletes an `InboxPlacementWeight` by the given `id`.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"id","required":true,"in":"path","description":"The `id` of `InboxPlacementWeight` to be found, and deleted.","schema":{"type":"string"}},{"name":"X-EasySender-OrganisationId","in":"header","description":"Scopes the request to the specified organisation.","required":false,"schema":{"type":"string"}},{"name":"X-EasySender-WorkspaceId","in":"header","description":"Scopes the request to the specified workspace within the organisation.","required":false,"schema":{"type":"string"}},{"name":"x-request-source","in":"header","description":"Caller-product scope. Required on Resource Registry domain add/delete and on read endpoints that source-isolate per product (search, count, composite/search). Accepted values: \"easysender\" or \"platform\" (case-insensitive).","required":false,"schema":{"type":"string","enum":["easysender","platform"]}},{"name":"workspaceIds","required":false,"in":"query","description":"Scopes the request to workspaces within the organisation.","schema":{"type":"array","items":{"type":"string"}}},{"name":"workspaceId","required":false,"in":"query","description":"Scopes the request to workspace within the organisation.","schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":""},"204":{"description":"The `InboxPlacementWeight` has successfully been deleted."},"401":{"description":"Request authentication is required."},"403":{"description":"Request is not authorized."},"404":{"description":"The `InboxPlacementWeight` cannot be found by the given `id`.","content":{"application/json":{"schema":{"type":"object","properties":{"statusCode":{"type":"number","description":"HTTP status code"},"message":{"type":"string","description":"Human-readable error message"},"meta":{"type":"object","additionalProperties":true,"description":"Free-form metadata associated with the error"}},"required":["statusCode","message"],"title":"ApiErrorResponse_3"}}}}}}
+>
+  
+</StatusCodes>
+
+
+      

@@ -1,0 +1,72 @@
+---
+id: es-alerting-unified-log-digits
+title: "Alert log digits."
+description: "Returns daily alert log counts for the last 7 days."
+sidebar_label: "Alert log digits."
+hide_title: true
+hide_table_of_contents: true
+api: eJzlV1tP40YY/Ssj9wWkxIZupUrpUwrdiqoUlFBtK0BoYk+cWewZd2YcyEb57z3fjJ0LuWwp9Km8YHu+y5nzXTOPMmFTIysntYp60UC42ijLMi6LGeOFMI4VOmeprpWzbKwNcxPBCm4d+x5SMxtHnUhXwnCycJHBhrAPXlGq/KFWcixF9gAbD5nMpbMQr7jhpXDC2Kh3O48UXqD23DXir1pY17W6NqmAIH2QRsDomBdWdCJJGCeCZ8LgeBP6GS/gtVsZndWpYzYFqpgNGhNMKzwHy3jIpXVmxjJdcqkYz7IkEwUgMa68qIEPJlRWaUn3dhMOi165K60uOCRxZ9Y6O7KCm3TSCTzRv7LSVjqRhIPjmPXTVFQOQKa8wC177C4S3M4snAhzFzEwexdVsAyOS7wfpdzCmYIADMmpOCambToRJY9688jNKmIN1wDPOBGqLkHnmlFiurEX3S8WnSXTf3R/gtDQC3WvTM6VtG34DnM8JFKtT4EmWMxp/2orkfpQ4yIrg/GuIO67w16In7R5tBVPxbvge2qtsSfpJog+Hb8L6KcVTrs3e4HKzP4h8KVBewjrFjRuDCcXyL/S7oK8G/P7Qn4V4iWye8JgK42098i/PTmhf5ueYSHVygnl6IxXVSFTbzv5bElgvu1Ajz6L1FFFGGpWTgbz1MC27Z/75re/5cHMV5je686JXbX70j26C5i7GF6R9xKt5+hP/HUvL7vn58fRgq5fh8s3llD7ox3l8Jv/zPR41ckRMCPzXDQtESGiZg9YSIq18N8GrK0nhMVJV5CrPln6VeeepDM6ffjgU+qFNmjapeVnwKAJcdCE6ncnp9thGDRZxWvwr1wTYwbArac48rof9utCWOlgQhv5xatAx4q0NtLN/PwZoUWDvN7tPaWf4zmNpYCYwoNvGFYTTaMNTd1HlbsJ3pLpaRJabdIOvPDQJaKT5byzwkzbYVebgtqXc5XtJYkDRl7JmJp2VmJSxLyMCEULcEiJHJLnRw+zX5PrZeDJ0FbYfxaK5rFgM0wsxjF4LMKuH4VitQXINUbbYiRbDQ+d5uGjTz18/+XTDfE8OuD/dTaWFfo1jc6GGwqcVGPt3Td5RVPi/LI/OGPXRkylri27bmYe619fwAIxH2g5jU/iky2yIIV8GqMgFJoWVXvoVl98ttlQJJj2rfmVx3a4xmyIXsommnIV6wPSglGGWMZDe1xH9EOzc+DQtI0RaUn13iwjudF15dcqanI89XXedOulc5xuZtIqg7B7ENXPlISeqwOCiSzzhOTiyjeiEU8fyb/KznShEajom4/+D2e8cDfi2W2goJBQTZRcraHsL9fGUALxS9Lnq/79LzfOJi8cACWIA8bUomFk3lTnbTQ99bXXrEJthbaPvkYJWKhS1BwFkPTm8xFWr99NsVjQ5zD9qHYzjLBRsTYd917qLeN859UexWx7wfCbJM1DmufvBu7t2Dag3dOLkYTNt9hOu7u9jtH/xXZ/gN4dv47eNfyHd/gDwA7/mPgPMb41YQ/8xNhAHaRDgNfOttbOxfqicH01pPHFN6fli1nnS6DdJNVszThakJe4oaGNNtRi9kMcnrA0/Q3uVnvE
+sidebar_class_name: "post api-method"
+info_path: previous-platform-api/easydmarc-previous-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Alert log digits."}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v1/sender/alerting/alert-logs/digits"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns daily alert log counts for the last 7 days.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"x-request-source","required":false,"in":"header","description":"Caller-product scope. Required on Resource Registry domain add/delete and on read endpoints that source-isolate per product (search, count, composite/search). Accepted values: \"easysender\" or \"platform\" (case-insensitive).","schema":{"type":"string","enum":["easysender","platform"]}},{"name":"X-EasySender-OrganisationId","in":"header","description":"Scopes the request to the specified organisation.","required":false,"schema":{"type":"string"}},{"name":"X-EasySender-WorkspaceId","in":"header","description":"Scopes the request to the specified workspace within the organisation.","required":false,"schema":{"type":"string"}},{"name":"workspaceIds","required":false,"in":"query","description":"Scopes the request to workspaces within the organisation.","schema":{"type":"array","items":{"type":"string"}}},{"name":"workspaceId","required":false,"in":"query","description":"Scopes the request to workspace within the organisation.","schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"","content":{"application/json":{"schema":{"type":"object","properties":{"days":{"description":"Daily counts for the last 7 days","type":"array","items":{"type":"object","properties":{"date":{"type":"string","description":"Date in ISO format (YYYY-MM-DD)"},"count":{"type":"number","description":"Number of alert logs triggered on this date"}},"required":["date","count"],"title":"AlertLogDailyCount_3"}}},"required":["days"],"title":"AlertLogDigitsResponse_3"}}}},"401":{"description":"Request authentication is required."},"403":{"description":"Request is not authorized."}}}
+>
+  
+</StatusCodes>
+
+
+      

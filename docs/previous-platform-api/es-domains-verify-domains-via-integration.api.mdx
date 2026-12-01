@@ -1,0 +1,72 @@
+---
+id: es-domains-verify-domains-via-integration
+title: "Verify Domains via DNS Integration."
+description: "Checks DNS integrations and verifies domains with active integration. Activates DMARC managed solutions for verified domains."
+sidebar_label: "Verify Domains via DNS Integration."
+hide_title: true
+hide_table_of_contents: true
+api: eJzlWF1PIzcU/SvW9GVXygd0uy/0iYXdilbdRUBLJTZCzowz8WbGntqeQIjy33uu7UkmJAToRupDeYCxfX3v8fX9OGaeZMKmRlZOapUcJSdjkU4sO/18yaRyIjecFizjKmNTYeRICssyXXKJyTvpxoynTk5FW7rHjmmOO4ie/n58ccJKrnguMmZ1UQd9I20afVmjr5d0El2JoOQsAxphb+ParReerYaS37ZMYmfFDS+FE8YmRzfzRGEADX91P3I7uxQqE6b7xeRcSdvo7ySSjjwWHIsYrXviMgUWy9xYMCP+roV1zGk/tJVIA3DdUkjoSVAaAegjXljRSWw6FiVPjuaJm1WExzojVZ4sFp3tEK+1mdiKp2Iv+O4abf6qpPLLewF9341Gu1bXJhXPgD3hRYHTVUZndeqYJew9dhEtM63wHRThI5cwOItRwXiW9TNR4GZ9EELUwAaDuyqNCCAPcGj0m7sSEYa4Y4gi1hh7YwU36bjDUl0rR3/KSlvpRD8svKV4TUXlAGTKCxzqiH1NBO7E+jv5msBlmKmgGWFbYvwm5RbGFASgCOH/9lWO7CRC1SXCtGWFIjgaSAZtT9+tIsJuM+LdjqswsxeGyFKh3RUVG9i5MZxMwHGl3RYc2zHvF/KrEC+RDQIGKPugsxlJrCA5UwNRqlFLlKMlXlWFTL3W/jdLoOabqvXwm0gd3ZmhiuVQFWk1hOxnOMEPS6nOgrcOO69wYwvdzZpKnMNJV5D4qZ8+W1VAX7gvwilv35Eer8hWqLYBzY8HBx7jmr+TvZ09elhkAZo9oWxrbUPEDxHmQBWOdI2bbOG3Lwi1Z72+xZ8wp+y50VOJJPtN+NtHMfoy8l3iqbzkEw6dXWzFJH+ojYjfaaHrbFTwxxNam/aEsnGUyVw6XuhUcNVMKVuiSFLqr2ZkWRWNygwFrhxr1NYwJsmVRgR91iDLdYbyOFuOdL5UQvtxJtHAgot1o4KyFFWwPULdruJYT8fxy+jaiffv8OUMB8ZG4k7eN1pdN0fF9KPB41wmElFFz7OJmDE98om7yRiSVmCvbuv2fbIYPJ0PycbV7soPSsSQF+v6toftk0H6ghQMKbfMwZ+2pV1MVCYt3ICmI7Ne4mUPn5blNZynXMxP2tqcI+59t9OO0kGFNvLBb8EeK9LaSDfzuTBEN0SCHt0MqGA6nhORiqf0Bwe7GmuiZWifPgu5G2PUnx72Qw/rR3bWhx3dDYyNCrMw04aW1aYgluBcZY/6fTBExyvZ8xFeohn3eJmQ9QbYJRWfkOUfPLzjmmwuE5cUbfSQX4QiEinYDKQA0YZOh46iJ0Kx2iInWp5s2gbpiufvxI9P6MQcBSz59fqK/DvcYf91OpZV9bkdnTUzdGFUlC9WrezjPae6sdF6bpqKNlhQtx1pDznGLbHNQMvPjZhKXVt2HpkHOz4/g1W6reDKw95B72DDwZBC7I2EEQotmah86MUP8bGgQ4OuGvUriw3F6bFLIGVUpDyrQwwxCic8NELzbyP6efnggIcaUyBr4AGRI+aoVJV/P1AzQ32h80YusjSO1fXoW0UdiiFdz3230Ln31Q7BvizzPsn1Kt8yhjydkH2VnehC43KTHz75H+ochbsS924NBV0jJRDeRC2Uf/pkYTHbGJ43/g3Wqi69x9cwX3Xu//zZFuPU4bB93DEI3iJ6ex7LxE0yPfS1IJLduJmc1CoWg9C4SHw+H4Jk/2GKxYKmA12kEpKB8w2LFp180ivfw3+3nmhC/OExI/dvBqJSRID3Bu77sa1BG9DASMLmK3yneantw6O7H8U70O5+ne/Vsf/iYfxS4NdP+PxVqP8XL+QdHt3yD4U1Twapk+Cv7hUpWklsvFtWOwLwnbJtanP+5ZL67jC+E0ud0R7D74gO47d/Melq+WLxc/Ok4CqvUSuxHnRSlefrXOFRp2+/P7iatRCi8nmJK6IsqH6NizyF8ZR48Q/f+uoM
+sidebar_class_name: "post api-method"
+info_path: previous-platform-api/easydmarc-previous-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Verify Domains via DNS Integration."}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v1/sender/domains/auto-verify"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Checks DNS integrations and verifies domains with active integration. Activates DMARC managed solutions for verified domains.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"X-EasySender-OrganisationId","in":"header","description":"Scopes the request to the specified organisation.","required":false,"schema":{"type":"string"}},{"name":"X-EasySender-WorkspaceId","in":"header","description":"Scopes the request to the specified workspace within the organisation.","required":false,"schema":{"type":"string"}},{"name":"x-request-source","in":"header","description":"Caller-product scope. Required on Resource Registry domain add/delete and on read endpoints that source-isolate per product (search, count, composite/search). Accepted values: \"easysender\" or \"platform\" (case-insensitive).","required":false,"schema":{"type":"string","enum":["easysender","platform"]}},{"name":"workspaceIds","required":false,"in":"query","description":"Scopes the request to workspaces within the organisation.","schema":{"type":"array","items":{"type":"string"}}},{"name":"workspaceId","required":false,"in":"query","description":"Scopes the request to workspace within the organisation.","schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"required":true,"content":{"application/json":{"schema":{"type":"object","properties":{"domainNames":{"minItems":1,"type":"array","items":{"type":"string"}}},"required":["domainNames"],"title":"DomainIntegrationCheckRequest_3"}}}}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"","content":{"application/json":{"schema":{"type":"object","properties":{"requestedDomainsCount":{"type":"number"},"domainWithIntegrations":{"type":"array","items":{"type":"object","properties":{"domainName":{"type":"string"},"dnsProviderKey":{"allOf":[{"type":"string","enum":["akamai-dns","azure-dns","cloudflare-dns","cloudfloor-dns","cloudns-dns","digitalocean-dns","dnsmadeeasy-dns","dnsimple-dns","dreamhost-dns","easydns-dns","gandi-dns","godaddy-dns","google-dns","hostinger-dns","ionos-dns","namecom-dns","namecheap-dns","ovh-dns","route53","transip-dns","wix-dns","it-glue-dns"],"description":"DNS provider key of the active integration","title":"DnsProvider_5"}]}},"required":["domainName","dnsProviderKey"],"title":"DomainIntegrationItem_3"}}},"required":["requestedDomainsCount","domainWithIntegrations"],"title":"DomainIntegrationCheckResponse_3"}}}},"400":{"description":"Request is invalid."},"401":{"description":"Request authentication is required."},"403":{"description":"Request is not authorized."}}}
+>
+  
+</StatusCodes>
+
+
+      

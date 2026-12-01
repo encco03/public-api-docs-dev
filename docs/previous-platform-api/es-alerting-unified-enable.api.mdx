@@ -1,0 +1,72 @@
+---
+id: es-alerting-unified-enable
+title: "Enable an alert."
+description: "Enables an alert by its ID."
+sidebar_label: "Enable an alert."
+hide_title: true
+hide_table_of_contents: true
+api: eJzlVlFv2zYQ/isE95IAtpRsffKesrQdMmBoEKfIgNQIaOlsE5FIjaScuIb/+76jJMduHDdp/Ta/WBJ5dx/vvvuOS5mTz5yugrZGDuQHo8YFeaGMUAW5IMYLoYMXF+8T2ZO2Iqd450WOveTv4h5tpne10RNN+R1Fe2ytlFMlBXJeDm6X0uAFJjrHkqN/a+0ILoKrqSc1B65UmGHNZzMqlRwsZVhUbOGDg3+5WvXWTv7pf1B+MSSTk+t/clNltO9Qtd5mpLCIt+3TDTOcwIswI8EgyAcRbHz1FWXxBMJuOEy20E5U4ekHIN5Yd+8rldFB8D103sSDDjNt4vJBQD/226B9b2uX0XfAnqsC1e9XzuZ1FoRn7Im4aiMLa/DcOMLDVCPgQuS2VICs8jzNqQA9QLS41SGGQLoqq03gDCh4jMZ97W2hsBPcE12wI0/KZbOeyGxtAv+VlfU6UNosHCfiLMuoCgAyVwUONRBfJKEmPtbki0TK8KWC54l1Jd6PMuURzGADHOk5Hb8pkT1Jpi7B9Y0o3AZtADnazPTDEyP8riAx7SiFW7ySImuHfh8rnmFXzikOgcSVfhc5dmM+LOQ3IV4jGzEGX1nUKyL/9eSE/7YjX8NlI2Mz5cWYyIhGoPJErnry3cnpc5urFqKqAcgEnUUwQnvRnbm1/e1lW2w2tnFhnf66Nnm3D2KmDBuNSUxAajaBjaesdjosooiOwW2wanA74uMHNWVtlWetBkt8g+LOLGszuiFEFYaqDmQ6P00bSqadYjcPPl3qfJWuVduTm3eSXbuCmz+Eyg/SNOBcqtIJszsv0WOJKiXD6BAOuVRNLf6IOM9qjr2uHDt6Ro0/yfBEIbFArwuFlvUgir1HoWoPlBtV6NjAvtpE9NqHj2gwFfD9r5trTvR4T/y3+WD7V1n0tsJw5bSZ2Bheh4IXeCC8//vs6lxcOpprW3tx2YqDOLu8gAfOfJOW0+QkOXmWLOwCByfkyGRMEte2y9fIUM8yyj1Ude6fInYqlIghmlnMLPMbwgteCKYI5n3Tn5uIfm/VGouu60xQWaBVWxmfOltXnvs0syaoLPB5W7lYB8fqNpOeGATV5lQ/9gs7jbnaszHV5TTlfUkV1XassnuOb/JzW1gUSv7yMf6wpopwTY9hCwWXhJuiVGYTZST++raTfJvzZTwZCPjdq1Fb/oC4KdINOVy1B1+2XXgr56exxdrR0HVi98iTYBAvSG07orm4Umy5XI4xnT67YrXiz43OcpPmEEvWs7UOvwj/ZwbHzsPd0+L5KIvDFp8lT46Dgft5bFvQRvzidEzy25J41F1vjsVLobvRahabMTtIqO9qhF3tneoQJdx/fd2Tnv336INW8geusK8FfvNCkd+E+n9xl92T0R1X/612Wd8rLj8Nedip7dn6zWSMtN7ZB9CxuOOaRzy0rIsfRz53xmr1H6QjDxo=
+sidebar_class_name: "post api-method"
+info_path: previous-platform-api/easydmarc-previous-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Enable an alert."}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v1/sender/alerting/alerts/{id}/enable"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Enables an alert by its ID.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"id","required":true,"in":"path","schema":{"type":"string"}},{"name":"X-EasySender-OrganisationId","in":"header","description":"Scopes the request to the specified organisation.","required":false,"schema":{"type":"string"}},{"name":"X-EasySender-WorkspaceId","in":"header","description":"Scopes the request to the specified workspace within the organisation.","required":false,"schema":{"type":"string"}},{"name":"x-request-source","in":"header","description":"Caller-product scope. Required on Resource Registry domain add/delete and on read endpoints that source-isolate per product (search, count, composite/search). Accepted values: \"easysender\" or \"platform\" (case-insensitive).","required":false,"schema":{"type":"string","enum":["easysender","platform"]}},{"name":"workspaceIds","required":false,"in":"query","description":"Scopes the request to workspaces within the organisation.","schema":{"type":"array","items":{"type":"string"}}},{"name":"workspaceId","required":false,"in":"query","description":"Scopes the request to workspace within the organisation.","schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"The alert has been enabled."},"401":{"description":"Request authentication is required."},"403":{"description":"Request is not authorized."},"404":{"description":"The alert cannot be found."}}}
+>
+  
+</StatusCodes>
+
+
+      

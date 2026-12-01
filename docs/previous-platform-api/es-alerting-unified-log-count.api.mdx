@@ -1,0 +1,72 @@
+---
+id: es-alerting-unified-log-count
+title: "Count alert logs."
+description: "Returns the total count of alert logs matching the filter."
+sidebar_label: "Count alert logs."
+hide_title: true
+hide_table_of_contents: true
+api: eJzlV9tu20YQ/ZUF+5IAEik3fVKfFKcpUrSIIblIAccQVuRI2pjcZXeXshVB/94zS1KX6JIaVp/qF5HcuZydy5nxKsrIpVaVXhkd9aMh+cpqJ/ychDde5iI1lfbCTIXMyXqRm5kThfTpXOlZEJuq3JONo05kSrKSDX3IYIrcOKhAblxpNVWUjaE9DgYhXUorC4Kqi/p3q0jjBVpPXUt/V+R815nKpgRB/qAsweZU5o46kWKkc5IZWRzvX+Ba5nDaLa3JqtQLlwJULIaNCWE0nmvLeJgp5+1SZKaQSguZZUlGOSAJqYOohQ9BOiuN0p6DImExKHeVM7mEJK4sWmevHEmbzjt1zPinKI1TnpL64HUsBmlKpQeQhcxxy774HJF0SwcnZD9Hwlh8KWF5amyB91epdHCmIQBDakGvOdAunVMho/4q8suSo4ZrIMw4IV0VCOeOUY50Yy+6X687m0j/1f0FQqMg1P1oZ1Ir12bvfIxHHNS6RppkoVbCqyspDZnGRbYG42NJPHWHkxA/GfvgSpnSRfA9ttbEo/Ko5XB8EdCPW5zuZPUClV3+S+Abg+4c1gNo0lrJLlB/hTsG+Tjmy0J+FuINsnvG4EqDsg/If+z1+GffMyykRnsCmeBMlmWu0mA7+eJYYHXowEy+UBq4xzJXeVWbD0S3I4Yemhwpq9vAh/Xh9wmRa2InkneNF1zNK5+zmwHr/25m18wWw+a+4zecGaj+1Ls6vPOwCbGs4Ej75sJCOdF6iqOg++a0LoS1qU0Yq74GFeg4Siur/DKQ8QR8hSv07+45F17OmKNrwJwhfANzzw3TPBiuZnM/x1uyuEpq3kla8q8fuhynpOV+R3bREn9lc25l70vXTxIPiLJUMRNYVoA1Y1lEDKLFN+Kk1nl7G1AOKva8SR4bOkjdr6R5NJFYgr2FBAk71Kx5IC0qx3nbBrQtTLbVhKHTPLwHh0pUW/Tbp1sO8+SM/+fZ2FTr9zQ6e244b0pPTXDfVBUz5rs/BsNrcWNpoUzlxE3D/2Jw8wEWOPJ1WK7iXtw7CBakUE5TsqTRwFBsOvdrKDbHg5HLvGzNbz22gyYWI/CKmBsuVYxSVIXgAnFC1lSxi+jnZv7i0LYkgaoUYI1mMM+sqUoXNw0v09DwDXNtnON0v5K2FYQ5zKF+4hoMsTojmKhilrBcXIaBOpHpA/vX2bXJDRIV/fA+/OFM5v6WnvweCk4Jt0Qh9Q7K0OI7hBF/G/TVlstetoM15eGBK0E6wNzrJjCrpkfvosVVaMFmO2j7tH0MnRpizb2KzuM0stpqNcEy8qfN12v+XM8D7uAMpD7Jd+bFyau9ZMAdvdkDLQ9HbtiteELwhLsYuJdj24N2zy9WMbbAs512m3leRP8X++6Z8B75f+Gi6T+/1Z4Bdn69/g8xvrRgzyzde6hr6TrBO2cHi9h6d1u4+TjiISb3Z+Y3Ey+0QLvF6uWOcVBQkLjl0Q0aajGHUQ5P2Jz+AfDrL3Q=
+sidebar_class_name: "post api-method"
+info_path: previous-platform-api/easydmarc-previous-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Count alert logs."}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v1/sender/alerting/alert-logs/count"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the total count of alert logs matching the filter.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"x-request-source","required":false,"in":"header","description":"Caller-product scope. Required on Resource Registry domain add/delete and on read endpoints that source-isolate per product (search, count, composite/search). Accepted values: \"easysender\" or \"platform\" (case-insensitive).","schema":{"type":"string","enum":["easysender","platform"]}},{"name":"X-EasySender-OrganisationId","in":"header","description":"Scopes the request to the specified organisation.","required":false,"schema":{"type":"string"}},{"name":"X-EasySender-WorkspaceId","in":"header","description":"Scopes the request to the specified workspace within the organisation.","required":false,"schema":{"type":"string"}},{"name":"workspaceIds","required":false,"in":"query","description":"Scopes the request to workspaces within the organisation.","schema":{"type":"array","items":{"type":"string"}}},{"name":"workspaceId","required":false,"in":"query","description":"Scopes the request to workspace within the organisation.","schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"","content":{"application/json":{"schema":{"type":"object","properties":{"total":{"type":"number","description":"Total number of alert logs matching the filter"}},"required":["total"],"title":"AlertLogCountResponse_3"}}}},"401":{"description":"Request authentication is required."},"403":{"description":"Request is not authorized."}}}
+>
+  
+</StatusCodes>
+
+
+      

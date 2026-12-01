@@ -1,0 +1,72 @@
+---
+id: es-email-investigation-preview-get-preview-credit
+title: "The organisation's remaining Email Preview credit"
+description: "Remaining previews for the organisation. `null` means the plan opens no preview account at all (not entitled); `0` means entitled but exhausted. The two render different screens."
+sidebar_label: "The organisation's remaining Email Preview credit"
+hide_title: true
+hide_table_of_contents: true
+api: eJzVVcFu20YQ/ZUFe0gLyKKcohfn5Lp26gIFBEdBD0EhD8kxuTG5y+wuZTOE/r1vlpQs2UaC9lbBgClxZ+bNmzdvh6RgnzvdBm1NcpbccEPaaFOq1vFG84NXd9apULGyriSjPcnJubo1XV3fqobJ+Pi6rcko2zK+GruLVpTntjNBEf7qWv1obFBsgg41Fz+9U7eLXYrdjyrrcOKxos4HLuZqhdThwSrHpmCnCn13x3gOCqgZxebJLEFVF2FdF2iB/VqaqNfabNgHXcZX6wnRuuSwf0aKQgdkaMlRw4GdT84+/T1LHPvWGs/4OiRvFwv5d0yU4KINylBWsxoTqQfyynd5zt7fgZ4eqIPTvEEjKJJbE4BcclHb1jqPwNLPXhIOic8r4Jan0LeMEqZrMnbJFp9Z8svi7esgptIZgf8cX21XF0pozhjlCRTeAEQvMP8LCJt95jxS5ITmoEdOkHmKmM55NGpKnDtG+FGmVvciKHYOSmrADZWYaQVJ5JgyRh4qDQE85jxGoVsfKHT+whb8ko/nJX5frZZqDED3iEA8ZvlqE1SAK4RRvTxoJ7iOn2e9grpOIP1GSa6CAiny3uaaIEv1oEMVVX+Aeiuy+dJpzAMiOmwBgoriRtrzVl/uQtY/x9lKu5x3TocecUOSMTm0CR1uJZBK0WRyKZJW14eSlrwAV1lRPWQddRwqfEk3p2ncgZOjHUgn3ad73Xt2m1H0Q9K5GqFVCK0/S9OAMGr1HHPui4ZcPqcmEUA7rB9EKaMYfo2IzzupvedcEr2Y1Xs2sqqsets5MQeoQQV7z0Z1XkRCSCJWkJOgiyUQNlEymx6uMBaChJM//lrJtLNv1P93OfYr8L2I2VEZmaE2dzaWnyZ9CeJ++/P85kIthXULdS5rClFS58trZBDmR1pO54v54gVZOIUNjnaHxRYbHi34axymV9aMxrtL/1SxnQrN1QfYmqqsh/2aQkEXSiTioeUYe4jonSqsmD9eup3bf4XWtZleqNLZrvU7F6E8uoih5qhdvD1W0pOCctsI1Y8ntS0jV984mOqmTOXcvI22klF+L/VNcWFri0ElP1zFj2x1HVb8GI5QyEha9N2QOUC5enaPvfFgeHfjjSu2nG6u/Y4cDWV4MtD/5105yTaArxQwdLTbOIdhco9PyeYUB1/xj3gLRKwigZEfOILIS8KGISPPH1293crPXzp2/XidbshpuYCiqSEA11J0uCG5516UnoslykpQ3Qm8F1fT9tDr3l/KAtLxvj/b1ph9ekWmP8gNmPHESmwHUGcTiGhDKARH/gcimi8x
+sidebar_class_name: "get api-method"
+info_path: previous-platform-api/easydmarc-previous-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"The organisation's remaining Email Preview credit"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/v1/email-investigation/preview/credit"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Remaining previews for the organisation. `null` means the plan opens no preview account at all (not entitled); `0` means entitled but exhausted. The two render different screens.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"The available credit was successfully retrieved.","content":{"application/json":{"schema":{"type":"number"}}}},"502":{"description":"The credit balance could not be read. Retryable.","content":{"application/json":{"schema":{"type":"object","properties":{"reason":{"type":"string","description":"Underlying error message that caused this exception"},"statusCode":{"type":"number","description":"HTTP status code"},"meta":{"type":"object","additionalProperties":true,"description":"Free-form metadata associated with the exception"}},"required":["statusCode"],"title":"ApiException_3"}}}}}}
+>
+  
+</StatusCodes>
+
+
+      

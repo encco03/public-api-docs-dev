@@ -1,0 +1,72 @@
+---
+id: es-alerting-unified-get-available-blocklists
+title: "Get available blocklists."
+description: "Retrieves all available blocklist hosts for the organization (reputation-monitoring RBL list)."
+sidebar_label: "Get available blocklists."
+hide_title: true
+hide_table_of_contents: true
+api: eJzlV9ty4jgQ/RWV9iWpMpjs7BP7RLIz2dnaS4pkKluVSVHCbkCDLXklmYRQ/Pt2yxdMMEyYZJ4mL7GR1H10+nLaKx6DjYzMnNSK9/kQnJGwAMtEkjCxEDIR4wTYONHRPJHWsZm2zrKJNszNgGkzFUo+CTrOTgxkufPPnVQr6bSRasqG538yOnra5QHXGRi/42OM7sCORALG4bZRruREQjyaghvVjke1Y4uHM2FECg6M5f27FVf4gkb+7bwXdnkNKgbT+ccDspWLgEu61gwELuLb9m2vI4Rj/UUM/JcDXs9p/2oziDyc8oaFQboAbZQGEP1EJBYCbqMZpIL3V9wtM8JjHV2br9dBO8RbbeY2ExG8Cb6Hyhp7kG4mVSMsrwT92CmddqzOTQRfAXuBGYO3y4yO88gxS9i7bFh6ZpgfQygM4cMUI2qWLNapQMgijsMYEowsE8pvNeiDIV2ZlsoRAwIt+sMdaXUicCcmEqucnVgQJpoFLNK5cvQvzbSVDsJi4bTLBlEEmUMgC5HgpfrsMweMifUx+cyRMvwlQ8uY2im+n0TCojOFG9CQXMDpUUQGHFSeYpo2vFAGlw74fZPph01G2DYnnnYMhVm+MEVqg/ZQVuxgF8YIcoHEpbYtOdoxvy3koxDXyO4Jg800xssj/7nXo3/bnge7/cwihqLlxczmmCPWTvIkWZK3SCsHypEdkWWJjDyO8IslY6uX06fHXyByFH1D7c/JAqKMWy4S8CetiNN9S397+vcsfjKydU3tO5RINW9dMGWt3uCCPSZFAp4KF80udPxN586lS4VtYsIyGmPtrJ+lUZuFTRbeEbs1lw3mNjyVrJQcPL8x5pOTLiEHv6Pijd5R9pOPX3pnu4k1LPNY5Ji1ypWZwqRlFaQu92ff7T+Lm5UuTKBuPvkjeMZClBvpll7xxtjNkIv+3T0lvBNTEkI+KCWUQKM8zjRJK8qoV0w3w5dwcRYWPSis9LZ4sGEttZ0tqbVgFpXO5iahtu9cZvth6BCsyGSX+lqcYnftipQTnArpNdVFEfxzj3eQE4g6YGRopylcgqLBANgSg8CEL0RsC3NQLLc0RWyorfoA2SoJCcqHD9haBRYs/+P2hggfH/B/nI264L92IthyQxGUaqK9+zKfaBT47a/B8IJdGVhInVt2VcoCG1x9RAvEfEHLWbfX7e2QhbswsSZgQGG/pFmsOYdZElDqnlllfuOx0p8uu8bk98Ocl1xMEEa5gnNf0ZmbiH4tdRoXTT3yYb/EJl0K+NToPLNVzxSR75mlUNTOcXU7kzYZhHpNVD92Ej31XB3YGMp0GtK+buZ1diyiOflX8YVONAaK//TB/+GaSNwNPLotFBQSHA6wzagGyktwbeOuv9OzvlPLwveflstUcniHEEOHorouSVyVpX3HF2e+XMsBoyrv6pFqubXEsWAJHFlYrcY463wyyXpNPxeqTYUfo/TisY2q72XiNWNI6yXnsNwdjPzohj9zmkPeDNzrsW1Bu6cXIwmbb9RBNTC/BaOHv00OoD38kfSmxH7D98lLgd/u4fwo1D/Eh8oBRlu+67aYLHYVMBprOyPwujluXL4n6RPbSvtMJ30FVPOgWjZsYwfyO25I8LELVVD9AICOcPL6Hwac1cg=
+sidebar_class_name: "get api-method"
+info_path: previous-platform-api/easydmarc-previous-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get available blocklists."}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/v1/sender/alerting/alerts/available-blocklists"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Retrieves all available blocklist hosts for the organization (reputation-monitoring RBL list).
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"X-EasySender-OrganisationId","in":"header","description":"Scopes the request to the specified organisation.","required":false,"schema":{"type":"string"}},{"name":"X-EasySender-WorkspaceId","in":"header","description":"Scopes the request to the specified workspace within the organisation.","required":false,"schema":{"type":"string"}},{"name":"x-request-source","in":"header","description":"Caller-product scope. Required on Resource Registry domain add/delete and on read endpoints that source-isolate per product (search, count, composite/search). Accepted values: \"easysender\" or \"platform\" (case-insensitive).","required":false,"schema":{"type":"string","enum":["easysender","platform"]}},{"name":"workspaceIds","required":false,"in":"query","description":"Scopes the request to workspaces within the organisation.","schema":{"type":"array","items":{"type":"string"}}},{"name":"workspaceId","required":false,"in":"query","description":"Scopes the request to workspace within the organisation.","schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"Available blocklists retrieved successfully.","content":{"application/json":{"schema":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string"},"zoneId":{"type":"string"},"zoneName":{"type":"string"},"zoneUri":{"type":"string"},"name":{"type":"string"},"link":{"type":"string"},"resourceTypes":{"type":"array","items":{"type":"string"}},"matchCodes":{"type":"array","items":{"type":"string"}},"matchBitmask":{"type":"number"},"description":{"type":"string"}},"required":["id","zoneId","zoneName","zoneUri","name","link","resourceTypes"],"title":"Host_3"}}}}},"401":{"description":"Request authentication is required."},"403":{"description":"Request is not authorized."}}}
+>
+  
+</StatusCodes>
+
+
+      

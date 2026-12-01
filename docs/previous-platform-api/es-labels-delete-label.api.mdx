@@ -1,0 +1,72 @@
+---
+id: es-labels-delete-label
+title: "Delete Label."
+description: "Deletes a `Label` and removes all its domain assignments."
+sidebar_label: "Delete Label."
+hide_title: true
+hide_table_of_contents: true
+api: eJzlV99P40YQ/ldW2xeQkhjae0qfKHDVVVRFwIlKHLrb2JNkhb3r212Hy0X+3/vN2g5JE1I48lZeYntnZ76Z+eYHC5mRT50ug7ZGDuUZ5RTICyW+XKgR5V+EMplwVNgZf81zoYMXmS2UNkJ5ryemIBP8QPakLckp1vMhgybyn3PW4D9nUWfzBrFSOVXgg/NyeLeQBi8Qj6e42JOOvlbaEXQEV1FPasZVqjDF2TrYmymJyuivFQmdAYUea3LCjkXAQVTIsHw6pULJ4UKGecmmfHDaTGRd95bW/+6fKz+/JpOR6//lJspo37nSIpiSwuEGhusUbvtokYGTDyLY+OpLShlRJuyKwsGah2OVe/oBiLfWPfhSpbQXfI+dNvGowxSJ5eO9gP7Wb432va1cSv8B9hQEg3els1mVBuEZ+0BctZaFNXhuFOFhomFwvuRiliUN0SJjIepgQyBcpdUgKHxS0Bgv97W3uYIkCCs6YweelEunPZHaygT+KUrrdaCkOTgciJM0pTIAyEzlcGooPklCTnzMySeJkOFLCc1j6wq8H6TKw5iBABTpGR2+KpA9SaYqUCQrVrh+WgPyfjXSj0+M8NuMxLAjFW7+QoosFfpdrNjArpxTbAKBK/w2cmzHvF/Ir0K8RHbPGHxpka+I/OejI/7Z7Dlda5wqL0ZERvgKzPB+XOU5CBlZmA1k3ZPvtqm4ahFrL7QBlXQne/y8rKrgCzpcGv3gq1242ru/7LRjbKPCOv19eeXdbu9SZfjaiMQYFcGXcMtTWjkd5rF1j1AYoOTw7p5jF9SEO7o8iwXpJT6hzU8tD4MmJrH5o48PZTI7ThpCJ82QSBbtAKg5ReRm3XioXM79IoTSD5MEoymoUg+4ILICZTlQhWTjHa5rzm6Tvt8iupOKDS6TzYo22PQ7GZ5cJOZoD0LFXIJPD8hs5cGNleh3BGJdrfu99uE9alIFfP/j9oYDPNph/3U6+P6LbvTWzHC+tBnbaF6HnA94hpz9eXJ1Ki4dzbStvLhs+4k4ufwADRz5JizHg6PB0UawIAXujcmRSZkarq2w75GZnjsvl13ZqX+y2DWugbhG/YupZV6jV4MMgnmB/aIp6VVEv7YNHoeuK2ZQGJXTdf6Js1UZF5DUmqDSwP62HWZpHKfrTHpiEBo9h/pbP7eTGKsdgokuJgnLDcrYoEcqfWD7Jju1uUWi5E/v4x/OVB5u6FtYQ8EpwVQJhTIrKJulS1x0G8tawBfRLbDvjdtZy4wASAkygeZatzFZtFV5J2fHsfraQdNUJh6G3XKGQuOssehiMcJw++jyuubPTZvmgs3Qa0f5Sht/1pu3zJ2t3jzQfHMSxlmNz5IHz97AvR3bGrR7fnGasb0yiAfddnQoXrYOb0XXDW8zX4XVoe7SX99DtF3d9pHq3VvyjjDuXtf3mvEf2JRfCvz2GTK8CvX/YmXeEdEt/2GsldVyBTk7vzi/Oee+vD6R/zVPI7G3lgM6XpS44cWgrpfVERcFro26/gfgU1MQ
+sidebar_class_name: "delete api-method"
+info_path: previous-platform-api/easydmarc-previous-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Delete Label."}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"delete"}
+  path={"/v1/sender/labels/{labelId}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Deletes a `Label` and removes all its domain assignments.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"labelId","required":true,"in":"path","description":"The unique identifier of the label.","schema":{"type":"string"}},{"name":"X-EasySender-OrganisationId","in":"header","description":"Scopes the request to the specified organisation.","required":false,"schema":{"type":"string"}},{"name":"X-EasySender-WorkspaceId","in":"header","description":"Scopes the request to the specified workspace within the organisation.","required":false,"schema":{"type":"string"}},{"name":"x-request-source","in":"header","description":"Caller-product scope. Required on Resource Registry domain add/delete and on read endpoints that source-isolate per product (search, count, composite/search). Accepted values: \"easysender\" or \"platform\" (case-insensitive).","required":false,"schema":{"type":"string","enum":["easysender","platform"]}},{"name":"workspaceIds","required":false,"in":"query","description":"Scopes the request to workspaces within the organisation.","schema":{"type":"array","items":{"type":"string"}}},{"name":"workspaceId","required":false,"in":"query","description":"Scopes the request to workspace within the organisation.","schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"The `Label` has been successfully deleted."},"400":{"description":"Request is invalid."},"401":{"description":"Request authentication is required."},"403":{"description":"Request is not authorized."},"404":{"description":"The `Label` cannot be found."}}}
+>
+  
+</StatusCodes>
+
+
+      

@@ -1,0 +1,72 @@
+---
+id: es-domains-count-discoverable-domains
+title: "Count Discoverable Domains."
+description: "Count discoverable `Domains` from Domains Hub that are not yet in EasySender."
+sidebar_label: "Count Discoverable Domains."
+hide_title: true
+hide_table_of_contents: true
+api: eJzlVlFv2zYQ/isH7qUFbMnZ9uQ9ZUnbdcCwIEmRAWmQ0tLZ5iKRGkk5UQ3/991RlC3XjtusfptfbJrk3cfv7r67pcjRZVZVXhktxuLM1NpDrlxmFmjlpED4dG5KqbT7BFNrSogr+K2egJ9LD9IiaOOhQQ9KwxvpmivUOdpEDISpyArbfp+TdXT3eXv9PmNH931H3RbdqqSVJXq0Toxvl0LTgm7/NdzYHv5pZ1Ir19keCMXw5yhpk1bbr7rKCIcjuAgW/6nRefAmLF2FmZoqzMH0DDJyPqgsEuypLBwOhMvmWEoxXgrfVIzHeav0TKxWg/0Qb4x9cJXM8Cj4Hjtr8Kj8nIjm7aOAfhpGp0NnapvhV8CeyaKg11XW5HXmwTH2BC6jZzCafreG6MdMkcMG2tCCzPM0x4IiC1KHo5Z8ANFVGaW9axOqvTxUzhSSTlIGQefslUNps/kAQvrwV1kZpzym7cbrBE6zDCtPQBayoEeN4aNAiokLMfkoiDL6pyLLU2NLWr/KpCNnmg6QIbXA1y8iciBQ1yWlac8LZ3B0IO76TD9uMsLtcxJop1DY5htTZG3QHcqKHezSWskuiLjS7UuO/ZiPC/lFiNfI7hiDqwzFKyD/cTTir23PZCEz2qP2vCerqlBZsJ3+7fjActcBBXFCkVvx28XPo5Ndo5fxDbImxNpHi6AcdKQkItz96fm7dJilkk0Yqz6HK3THYVZb5ZugdhPKZEIyvr3jx3o5YxEUUXYF/UXKODcspzP0QSz9nBbp4iRt0y+NQpr21TUNFcPUol10wlrbguvc+8qN09QTQlmphBM5L6mcElkKxtDBu2LSWtp/DSBPa3a95pAN7WTBO9TcAhAaKmuQVJ2OcsI8oIbaUUx7fHaBZ1uRhUH88ZZqSVI0xe8318zy5ID/l9lYZ8PXbgy23HDYlJ6a4F75gjdY+8//OL08gwuLC2VqBxdRB+D04j1ZYOZbWk6SUTLaIYtOUTZN0aKmAqGLsTI+h1xzrJhcLlVnfuOxE5wErqhuYW44U0ljKS2AM8SBbEuxj+iXKMwuNPHoiqSTqjIq9syaunJJLCiZhYKKyrB2TrvbmbTJIBJopvppWJhZ4OrAwVSVs5TPJVUQ1onMHti/zs9MYShQ4oe34UN7svDX+OS3UHBIqBv4UuoeynaiOe9PNLGWki/pX25U4+iDUMwdT6BTihXJ5iqytowVfCsWJ6E+YwvZjEN9FCESXMlUlxxkvrdcTqiHfbDFasV/t2rM9U0X+c5GrZ997ve0l71Pe8Bmt+GFlsz6zP3laOC+H9sWtDteWBXIZhEedIPQMRg9PHMeQHt4+D0qsf9h7vxW4DfPcP4i1P+LAfQAo3vm9S0m21MtjN7ezhi06s8S795wh5PbDfWLdhgqoBshddOzTQoUTlxzXycV6qCGPk+OaKr6F8+9Cu0=
+sidebar_class_name: "get api-method"
+info_path: previous-platform-api/easydmarc-previous-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Count Discoverable Domains."}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/v1/sender/domains/discoverable/count"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Count discoverable `Domains` from Domains Hub that are not yet in EasySender.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"X-EasySender-OrganisationId","in":"header","description":"Scopes the request to the specified organisation.","required":false,"schema":{"type":"string"}},{"name":"X-EasySender-WorkspaceId","in":"header","description":"Scopes the request to the specified workspace within the organisation.","required":false,"schema":{"type":"string"}},{"name":"x-request-source","in":"header","description":"Caller-product scope. Required on Resource Registry domain add/delete and on read endpoints that source-isolate per product (search, count, composite/search). Accepted values: \"easysender\" or \"platform\" (case-insensitive).","required":false,"schema":{"type":"string","enum":["easysender","platform"]}},{"name":"workspaceIds","required":false,"in":"query","description":"Scopes the request to workspaces within the organisation.","schema":{"type":"array","items":{"type":"string"}}},{"name":"workspaceId","required":false,"in":"query","description":"Scopes the request to workspace within the organisation.","schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"","content":{"application/json":{"schema":{"type":"number"}}}},"401":{"description":"Request authentication is required."},"403":{"description":"Request is not authorized."}}}
+>
+  
+</StatusCodes>
+
+
+      

@@ -1,0 +1,72 @@
+---
+id: es-email-verification-get-credit-stats
+title: "Getting Credit Stats."
+description: "Getting Credit Stats."
+sidebar_label: "Getting Credit Stats."
+hide_title: true
+hide_table_of_contents: true
+api: eJzlV1tv2zYY/SsE99ICtpS0e5n35KVp0AHDiiRbBqSBS0u0zFomNZJyohr+7zsfJdnyfEmz+m15iWV+l6Pvcg695Kl0iVWFV0bzAb+S3iudsQsrU+XZjRfeRbzHTSGtIJsPKaykG8m5UPloIa2aqCScjDLpR0nwGznyg1shrJhLL63jg/sl13iA+1/9S+GqG6lTafu/20xo5drgPa4Ix1QKHOJpG95NAiCO+alkVv5dSueZN+HRFTIBFJky0wlI0MlQARYfTETuZI+7ZAr0fLDkvioIj/MW78xXq95+iHfGzlwhEnkSfI9tNPao/FTpcHwS0E/9JmnfmdIm8hmwFyLP8XaFNWmZeOYIe8Sum8zMaHyuA+FDppCwYqlB3zUTaRqnMkdnmdDB1CIHQ7kKo7SnCghEDM595UwuYIkRYm2yV04Km0x7LDGl9vRvXhinvIzrg9cRGyaJLDyALESOlxqwT1yiJy705BNHyfBNgcgTY+d4fpUIh2QaBgikFvL1iwrZ41KXc4xpJwtNcJOAP3Qr/biZCLcvSSg7WmGrbxyRdUB3bCp2sAtrBaVA4eZu33Dsx3xayC9CvEb2QBhcYdCvgPzN2Rn9286MCInRXmpPZ6Io8oZs4i+ODJa7Ccz4i0w8dc4SaXlVh8esG7jSC69N0e/xnr0wVmVKw6FiGcZI81WPj0UuNDbqWWfnVZ4zsQA7inEuyRerX+M/7ily2qGKlQ4g0bhOi+478DdY2siopFc+p9A1bQfWHr2l9iPMj/sKe930UTmmNBZMpREPtueHbUWJDmvfdIBcW4SN79ujebSpQ6C8X1uXNz/tutwaw+ZCV+2sOeIk4h4xgZCEKasryMyEOYn5SOklwsHnYNkfkuVnVvNeFIoJw9IqXwUdGoNj0IHB/QONoRcZyRO/JEljf3YkjUoL+ZoaEj3IW1A0P8VDvDiPgwT2uxIY1/IXt/LnpF202lfanKjY+8IN4tjjxUShIuKadA7Gi8ScE5gW5w3NdT26vwS0w5ISr4eIAu2M0JXUJNOSVWBeJkCgDmtrZlJjqkjWNy1sd5NiNeXoNR/eg+4EBpb/encbZv9I/pfFWC/scx69rTTUP6UnJqRvJp3k+d1vw+sL9rFhaDb8+AGOVPC6GufRWXS2UyNYYbIm0krsEINjw1lfQwcdaVkYMfnINjlaFYjYuyCAjgFy6wiJwvhtGPzntUpCGieYkdJKKHNhrGcJFhktETMIJ+swctQwnUgCUzSUvQaA0+352cwNlJMK/NTPTRYqdMQwVvMsJruoCIo3Fskss1Dg9MLkBu3hP7wPfzgTub+VT34LBTUCMu2xnh2Uh+6MW3Vfboj8oEPTc4+0MSquAvOG11k2e3fPF+ek1DubR+UL0Wgmw/Zhl6aASj7L5RhXgz9svlrR17XI0U6mUCqQ9EYED0L+HtXe+1ozWe3eI8JNh2SPZPtk4L4f2xa0B3qwKqgbMWivvV+eoqLHr/JH0B7/TXHSwv6H6/y3Ar87UPMXof5f3OuPVHTPz6CtStZWNYzO2c7tctVV/6tLUiWxLYL/krCwAe3NXFed2GCgYHFLWgwWaqEGbUYiXNT+ASHmbhE=
+sidebar_class_name: "get api-method"
+info_path: platform-api/easydmarc-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Getting Credit Stats."}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/v1/email-verification/credit/stats"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Getting Credit Stats.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"X-EasySender-OrganisationId","in":"header","description":"Scopes the request to the specified organisation.","required":false,"schema":{"type":"string"}},{"name":"X-EasySender-WorkspaceId","in":"header","description":"Scopes the request to the specified workspace within the organisation.","required":false,"schema":{"type":"string"}},{"name":"x-request-source","in":"header","description":"Caller-product scope. Required on Resource Registry domain add/delete and on read endpoints that source-isolate per product (search, count, composite/search). Accepted values: \"easysender\" or \"platform\" (case-insensitive).","required":false,"schema":{"type":"string","enum":["easysender","platform"]}},{"name":"workspaceIds","required":false,"in":"query","description":"Scopes the request to workspaces within the organisation.","schema":{"type":"array","items":{"type":"string"}}},{"name":"workspaceId","required":false,"in":"query","description":"Scopes the request to workspace within the organisation.","schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"","content":{"application/json":{"schema":{"type":"object","properties":{"allocated":{"type":"number","description":"originally given"},"balance":{"type":"number","description":"still available"},"spent":{"type":"number","description":"already used"}},"required":["allocated","balance","spent"],"title":"CreditStats_3"}}}},"400":{"description":"Request is invalid."},"401":{"description":"Request authentication is required."},"403":{"description":"Request is not authorized."},"429":{"description":"Too many requests. Retry after the number of seconds in the `Retry-After` header."}}}
+>
+  
+</StatusCodes>
+
+
+      

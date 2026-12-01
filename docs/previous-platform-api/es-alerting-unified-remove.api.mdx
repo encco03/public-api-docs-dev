@@ -1,0 +1,72 @@
+---
+id: es-alerting-unified-remove
+title: "Remove an alert."
+description: "Removes an alert by its ID."
+sidebar_label: "Remove an alert."
+hide_title: true
+hide_table_of_contents: true
+api: eJzlVsFu4zYQ/RWCvSSALSftntxTmmSLFC0aJC5SIBsEtDS2iUikSlJOvIb+fd9QkmNvHG+y61t9sSRyZh5n3rzhUmbkU6fLoK2RQ3lFhZ2TF8oIlZMLYrwQOnhxcZbInrQlOcU7LzLsJX8f92gzva+MnmjK7l20x9ZSOVVQIOfl8HYpDV5gojMsOfqv0o7gIriKelJz4FKFGdZ8OqNCyeFShkXJFj44+Jd13Vs5+bd/rvzimkxGrv+3myqjfYeq9TYjhUW8bZ7uOsUJvAgzEgyCfBDBxldfUhpPIOyaw2QD7UTlnr4D4o11D75UKe0F32PnTTzqMNMmLu8F9FO/Ddr3tnIpfQPsqcpR/X7pbFalQXjGnoirNrKwBs+NIzxMNQIuRGYLBcgqywYZ5aAHiBa3OsQQSFdptQmcAQWP0bivvc0VdoJ7ogt24Em5dNYTqa1M4L+itF4HGjQLh4k4SVMqA4DMVY5DDcUnSaiJjzX5JJEyfCnheWJdgfeDVHkEM9gAR3pOh+9KZE+SqQpwfS0Kt0EbQN6tZ/rxmRF+W5CYdpTCLd5IkZVDv4sVL7Ar5xSHQOIKv40c2zHvF/K7EK+Q3TEGX1rUKyL/+eiI/zYjj+CykbGZ8mJMxERjgcoSWffkh6PjlzZXLURVAZAJOo1ghPaiO3Nr+8vrtthsbOPCOv15ZfJhF8RUGTYak5iA1GwCG09p5XRYRBEdg9tg1fD2jo8f1JS1VZ60GizxDYo7s6zNTXdFHYauDuVgfjxoSDnoNLt58IOlzmpONbl5p9aVy7nvQyj9cDAIOJIqdcLEzgq0V6IKyQg6cNdcpaYMv0WIJxUHXRWNHb1gxe9keJiQWKDNhUK3enDEPqBGlQe8tQJ0RGBfbQ567cNH9JYK+P7HzYhzPN4R/30+2P5NFr2NMFw0bSY2htch5wWeBWd/nVydiktHc20rLy5bXRAnlxfwwJlv0nKcHCVHL5KFXaDfhByZlPnh2k75HMnpWUG5fcrO/XPEToAScY0+FjPL1IbmghCCuYFR37TmOqJfW6HGouuaEiwW6NJWwafOVqXnFk2tCSoNfN5WKVbBsbrJpGcGQbA51U/93E5jrnZsHOhiOuB9SRmFdqzSB45vslObWxRK/vQx/rCm8jCip7CBgkuC6RAKZdZQNjed1UUn+Trny3gyEPCbt6K2/AFxB0g3lLBuD75s2+9Wzo9ji7VToWvB7pGHwBB3I/QUF4gNlssx5tE/Lq9r/twoK/dmBnkc52vK+yrqHxkVW8/0QIuXwyuOV3yWPCv2Bu7HsW1Au+MXpxnbO5N40F1oDsVrobthahbrMTtIKGt9h13tLWofJdx9Yd2Rnt03571W8jsurW8FfvNKkd+F+n9xe92R0S2X/Y12Wd0kzs7/PB+ds1JtDtWvRmIk9tZOgJLFHSOe7XW9aow467k36voLWCsLig==
+sidebar_class_name: "delete api-method"
+info_path: previous-platform-api/easydmarc-previous-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Remove an alert."}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"delete"}
+  path={"/v1/sender/alerting/alerts/{id}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Removes an alert by its ID.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"id","required":true,"in":"path","schema":{"type":"string"}},{"name":"X-EasySender-OrganisationId","in":"header","description":"Scopes the request to the specified organisation.","required":false,"schema":{"type":"string"}},{"name":"X-EasySender-WorkspaceId","in":"header","description":"Scopes the request to the specified workspace within the organisation.","required":false,"schema":{"type":"string"}},{"name":"x-request-source","in":"header","description":"Caller-product scope. Required on Resource Registry domain add/delete and on read endpoints that source-isolate per product (search, count, composite/search). Accepted values: \"easysender\" or \"platform\" (case-insensitive).","required":false,"schema":{"type":"string","enum":["easysender","platform"]}},{"name":"workspaceIds","required":false,"in":"query","description":"Scopes the request to workspaces within the organisation.","schema":{"type":"array","items":{"type":"string"}}},{"name":"workspaceId","required":false,"in":"query","description":"Scopes the request to workspace within the organisation.","schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"The alert has been removed."},"401":{"description":"Request authentication is required."},"403":{"description":"Request is not authorized."},"404":{"description":"The alert cannot be found."}}}
+>
+  
+</StatusCodes>
+
+
+      

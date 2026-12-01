@@ -1,0 +1,72 @@
+---
+id: es-alerting-unified-log-remove
+title: "Remove an alert log."
+description: "Removes an alert log by its ID."
+sidebar_label: "Remove an alert log."
+hide_title: true
+hide_table_of_contents: true
+api: eJzlVlFv2zYQ/isE95IAtpRsffKesiQtMmxYkXjIgDQIaOlsE5FIjaScuIb+e7+jJcduHDdp/Va/WBJ5dx/vvvuOC5mTz5yugrZGDuQllXZGXigjVEEuiMJOxGgudPDi4iyRPWkrcop3X+TYT/4u7tNmclcbPdaU38HkzkU/2F4pp0oK5Lwc3CykwQvMdI4lR//X2hHcBFdTT2oGUKkwxZrPplQqOVjIMK/YwgeHGLJpeisn//XPlZ9fkcnJ9f9xE2W075C13qaksIi3zVNeZTiFF2FKgkGQDyLY+OoryuIphF1zmGygHavC03dAvLbu3lcqo73ge+i8iQcdptrE5b2Afuy3Qfve1i6jb4A9VQUY0K+czessCM/YE3HZRhbW4HnpCA8TjYBzkdtSAbLK8zSnAvQA4eJWhxgC6aqsNoEzoOAxGve1t4XCTvBPdMEOPCmXTXsis7UJ/FdW1utA6XLhMBEnWUZVAJCZKnCogfgkCTXxsSafJFKGLxU8j60r8X6QKY9gBhvgSM/o8E2J7EkydQmur0XhNmgDyNv1TD88McJvCxLTjlK4+SspsnLod7HiGXblnOIQSFzpt5FjO+b9Qn4T4hWyW8bgK4t6ReS/Hh3x32bkIVw+ydlUeTEiYrKxSOWJbHry3dHxc7vLFqaqAcoEnUVAQnvRnbu1/e1lW2w2dunCOv15ZfLuWzAzZdhwRGIMcrMZ7DxltdNhHsV0BI6DXYObW05DUBPWWHnS6rHENyjv1LJOL7ss6jH0dSDT2XG6JGfa6ffyoY/QPl3ovOG0k5t1yl27gjUghMoP0jTgaKrSCZM8L9FqiSolo+gAXnHFliX5I8I8qTnwqoDs6BlDPpDh4UJijpYXCp3rwRd7j1rVHhDXCtGRgn21eei1D+/RZyrg+5/XQ871aEf8t/lg+1dZ9DbCcOG0GdsYXoeCF3gunP19cnkqPrbSIE4+XsCQE77MxnFylBw9yxF2gX1jcmQypoZrm+Vz5KZnEeUOMvQgnmJ08pOIs6i8GPCu6zJQUqDtnqTj95U8Q5PHShe1I4yEyoKYGcQeJVH3YKpYkwJu0syaoLLAp2y1YgUAq5v8eeINJJsT/MjEixnasTHV5STlfUkVpXaksvuJ4+44tYVFeeQv7+MPa6oIQ3oMGyi4EJgPoVRmDeXyzrNx5Um+Tvsing7Ue9UdqS1+QPwUqYcmNm0CFm0D3sjZcWywdj50Tdg9xjbEywA3JXTVFKDZaLEYYTr964qm4c9LneXuzCGWo2JNh19E/yODY+u57mn+fJTFYYvPkifH3sD9OLYNaLf84jRje2MSD7rrzaF4KXQ3Ws18PWYHCWVtbrGrvVPto4S7r6870rP7Hr3XSn7HFfa1wK9fKPKbUP8Ud9kdGd1y9d9ol9V94uz8r/PhOavV5lj9aihGYm/tBChZ3DHk6d40q8aI0557o2m+ADb8FDk=
+sidebar_class_name: "delete api-method"
+info_path: platform-api/easydmarc-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Remove an alert log."}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"delete"}
+  path={"/v1/sender/alerting/alert-logs/{id}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Removes an alert log by its ID.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"id","required":true,"in":"path","schema":{"type":"string"}},{"name":"X-EasySender-OrganisationId","in":"header","description":"Scopes the request to the specified organisation.","required":false,"schema":{"type":"string"}},{"name":"X-EasySender-WorkspaceId","in":"header","description":"Scopes the request to the specified workspace within the organisation.","required":false,"schema":{"type":"string"}},{"name":"x-request-source","in":"header","description":"Caller-product scope. Required on Resource Registry domain add/delete and on read endpoints that source-isolate per product (search, count, composite/search). Accepted values: \"easysender\" or \"platform\" (case-insensitive).","required":false,"schema":{"type":"string","enum":["easysender","platform"]}},{"name":"workspaceIds","required":false,"in":"query","description":"Scopes the request to workspaces within the organisation.","schema":{"type":"array","items":{"type":"string"}}},{"name":"workspaceId","required":false,"in":"query","description":"Scopes the request to workspace within the organisation.","schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"The alert log has been removed."},"401":{"description":"Request authentication is required."},"403":{"description":"Request is not authorized."},"404":{"description":"The alert log cannot be found."}}}
+>
+  
+</StatusCodes>
+
+
+      

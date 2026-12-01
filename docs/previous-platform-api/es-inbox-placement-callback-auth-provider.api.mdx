@@ -1,0 +1,72 @@
+---
+id: es-inbox-placement-callback-auth-provider
+title: "Handle callback from OAuth services."
+description: "Handle callback from OAuth services."
+sidebar_label: "Handle callback from OAuth services."
+hide_title: true
+hide_table_of_contents: true
+api: eJytVVFv2jAQ/iuW97JJNKHdnrKnrmu7TpqKWqY9VAhMcgSLxE5tBzVD+e+7MwkkLa3YNF5CbN/d5++++7LhCdjYyMJJrXjEvwmVZMBikWVzEa/Ywuic3Z6XbsksmLWMwQZ8wHUBRlDITYJBYKdSzfXTtMhEDDkoN20TTAWGTguj1zIBg5GFMCIHB8by6GHDFb5ghs4BA4+lNIB5nSlhwCXBKoRb4l4f63gJbNZGzphesNkNwRi1KMZg3Yzg2ngJueDRhruqoHrWGalS3AFV5giE69JlWq9wJc2FzPBZIRPwxCcD7qTLKKif/JZudjZqyk8/8roe7O4T6wR6d1mIzLaXeSzBVG+g6iYCY7T5f5mmXQb/PeuEQm2hlQVL+2fDIT367bkvY1SLXZQZ86rC0IDXA/7p0OE7RILdYtIyqdYik0lA6LmFuDTSVV4scxAGNRI9TAiBEylpaNsWtusLdQwFttSkzBSc1xyqJ+Lh+jT0Oj3Z6TQ0EMtC4j8bblop1WGrXiIBVd+KtTQZplk6V9goDB3iFYUMQNgqyYWJA5FzAtZivif+tgR98chpjDp0UqIXor4GRaMFrNKlYcJTyJxegWKlRQoZyQ7xyli0LaJcDTWD5s+VNrlwuP7915g4n79R/+9yUPxREYNeGeqlVAvtyzfzdInEff1xfnfBRgbWUpeWuugWmIWdj24wAzG/peU0GAbDF2ThKWZgAQZUDAwDmTapUPK39ybLtGJIFiva9PuKRVMoYPc4HmypUXsoUoYaYSQXy4T1sV1En1mi0R0wMd62LQUJKrbZYKnRZeEdMtbKidjRfZsB3BXH3b6S9gqKdU5UP51kOvVcvXEwlHka0rmg8FZGgqX6KrnQGZpGxN9d+R/uiQzN8Mn1UFBLCrx3LlQH5ZEfgF4fNv62NHtHxzfacAgqxF6g79QNK5tmXB/4+pSTaHoD602rHVl8iTpfjt3U4gxSQynHZjMXFn6arK5peWttNMuJtGKedaxvBdXeuNGBSsLHyUBfOdpa89Fnn5nvPm5CL0ZS4GFsr7L9/q5x8A/s+K/hQe6bRaGqLrQW/47lelJ37PX6kuZc9G3lmSn4Gx3Mjr3xJ8bkbtiftph3O6pU138A4Lb1iQ==
+sidebar_class_name: "get api-method"
+info_path: previous-platform-api/easydmarc-previous-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Handle callback from OAuth services."}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/v1/inbox-placement/recipients/{provider}/callback"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Handle callback from OAuth services.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"provider","required":true,"in":"path","description":"The `provider` of `InboxPlacementTest`.","schema":{"type":"string","enum":["outlook","gmail","yandex"],"title":"InboxPlacementOauth2Provider_3"}},{"name":"code","required":false,"in":"query","schema":{"type":"string"}},{"name":"error","required":false,"in":"query","schema":{"type":"string"}},{"name":"error_description","required":false,"in":"query","schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"Successful Handling."},"400":{"description":"Request is invalid."}}}
+>
+  
+</StatusCodes>
+
+
+      

@@ -32,6 +32,26 @@
 - **Users** — Create and manage user accounts, update personal info, and control access.
 - **Webhooks** — Create, update, delete, and monitor webhook deliveries for real-time event notifications.
 
+## Preview site (stage and dev)
+
+This fork is the internal preview of the docs, published to [developers.easydmarc.am](https://developers.easydmarc.am)
+from GitHub Pages. It is rebuilt on every push to `main`, on a manual run, and every six hours, from the live
+bundles the stage API gateway (`testapi.easydmarc.am`) generates from its own routes:
+
+| Section               | Spec                                                                          |
+|-----------------------|-------------------------------------------------------------------------------|
+| Platform API          | `https://testapi.easydmarc.am/openapi/easydmarc-platform-api.json`            |
+| Previous Platform API | `https://testapi.easydmarc.am/openapi/easydmarc-previous-platform-api.json`   |
+| Partner API           | `https://testapi.easydmarc.am/openapi/easydmarc-partner-api.json`             |
+| API (dev)             | `https://testapi.easydmarc.am/openapi/easydmarc-public-api-dev.json` (`/dev/v1/...`, routes labelled `env=dev`) |
+
+Every section is served by the stage gateway host, so "Try it" calls run against stage or dev, never production.
+
+The spec host is the repository variable `EASYDMARC_OPENAPI_BASE_URL` (`https://testapi.easydmarc.am/openapi`), and
+the dev spec is `EASYDMARC_DEV_API_SPEC_URL`; `.github/workflows/deploy.yml` reads both. The workflow downloads the
+specs, runs `docusaurus clean-api-docs all` (the plugin never overwrites an existing `sidebar.ts`, so without this
+step new endpoints never reach the sidebar) and regenerates.
+
 ## OpenAPI Specification
 
 The OpenAPI specs are in [`specs/`](specs/): [Platform API](specs/easydmarc-platform-api.json), [Previous Platform API](specs/easydmarc-previous-platform-api.json) and [Partner API](specs/easydmarc-partner-api.json).

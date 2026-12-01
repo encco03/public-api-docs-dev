@@ -1,0 +1,72 @@
+---
+id: es-alerting-unified-bulk-enable
+title: "Bulk enable alerts."
+description: "Enables multiple alerts by their IDs."
+sidebar_label: "Bulk enable alerts."
+hide_title: true
+hide_table_of_contents: true
+api: eJzlV9tuGzcQ/RWCfUkASWs3fXKffEvgAkUM24ULOIZB7Y4kRrvkluRKVgT9e89wd3WJZMVu9FY/eG9zOTycOUPNZUY+dboM2hp5Ii+N6ufkRVHlQZc5CZWTC170ZyKMSDtxdeF7siNtSU6xz1UGL/JP0U6b4VNl9EBT9tSv8vETxXCwL5VTBQVyXp48zKXBA/z+7l4qP7slk5HrfnZDZbRvo3akZkAjUviIp02ctykQeMYkHP1TkQ8i2PjoS0ojAmHXAjJmNtSOAHigck8d6dMRFUqezGWYlYzHB4clyMWisxvivXVjX6qUDoJv2kYTUx1G2sTPBwH93G2Sdr2tXEo/AHuucuxet3Q2q9IgPGPviZsms7AG93Ug3Aw1Es5EZgsFyCrLkoxy7KxQJpo65BCgq7TaBGZAIWJ07mpvcwVL1I5ok73zpFw66ojUVibwpSit14GS+sP7njhNUyoDgExUjkWdiC+SsCc+7skXCcrwpkTkgXUFnt+lyiOZgQEC6Qm9fxORHUmmKlCma1m4gpsE8nGd6emqIvyuJJF2bIWbvbJElgH9vqrYwq6cU5wCxBV+V3HsxnxYyG9CvET2WGNAsDObzdhiBSm4CohSawKZwJ9UWeY6jVGTr55BzbdD2/5XSgPvmWOdCpoiJTqLl0Kbq5ql484b6FtD9RBDAXfQIWezUxa/MwgequCmXssnFPpUzZ4+sHP09qVFScbovx4d8WWT3LvRUm1HakKiT2RELaBZTyLEb0fH215NOqEqsG5Cw43QXrR4G98PL/vC2Ng6hHX6W3SBj6e0cjrMomL30Y3og5OHR96woIYs5PXCmSG8g7yPLE8D9G8kX4URnpLJcVI3UdLOiPrGJzwiussR4clN2vlQuZzlKoTSnyRJAEhV6h73Y1ZAFXqqkAyjRXjLFVBTexZxnlace7mNHGirmD+R4RlGYgZ1Egoi41HadgzWKw+Ua5S29cuxGiI6zc1HSIJCaco/7u+Y6P6e/G+LsSztH3l0NtLwznFn3Kx66vJZFSUXatMDD21dPy643Qc2Qm1qmcfdxZ+nN+fiulE8cXp9hSS8OTVzx72j3tEWn7BCzQ3IkYEUwLHRgG+xIj3PBhYGQ1OxytGqak9cxIHiBZbXOkLyoSYrRfx9OXUwagZK55UjTLrSuiBSzDBsnxqjicSawrH2sH6oNOpHI4FLAPi6WWurGsMk4s147uZ2GBnaY5joYpiwXa+ME6Sv0vHQYaJl5za32Er5y8f4h28qD3f0HDZQ8KZx2xTKrKFkRWkUoFGG3vesz1fi+OqzW1MtASAS8A+9XzQszJumfZCT49iRzexrG7e95VG33rxoxRE3PRzn8z6m718uXyz4dT1HuKUzDAOWsuWceXEdPzMYd65tTLPtUR0PE3gteTIeDNzPY9uA9sgPTkeSWXo77RHuEIzuPy3vQbv/2H5QYv/Difm1wO9f4PxNqP8XR+c9jO74pbHBZG11XvPVveNAK4utw9xi/Rhx/fmWZ1u/ORQWNmMfp6Z8aMV/ZODfoXG4xFMjv5vLXJlhpYZsW8dkbVWb8/i7aRq7qT0JmtkaQqhZtLjjYwEUrV12PCYALoL/C2D7VD4=
+sidebar_class_name: "post api-method"
+info_path: platform-api/easydmarc-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Bulk enable alerts."}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v1/sender/alerting/alerts/bulk-enable"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Enables multiple alerts by their IDs.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"X-EasySender-OrganisationId","in":"header","description":"Scopes the request to the specified organisation.","required":false,"schema":{"type":"string"}},{"name":"X-EasySender-WorkspaceId","in":"header","description":"Scopes the request to the specified workspace within the organisation.","required":false,"schema":{"type":"string"}},{"name":"x-request-source","in":"header","description":"Caller-product scope. Required on Resource Registry domain add/delete and on read endpoints that source-isolate per product (search, count, composite/search). Accepted values: \"easysender\" or \"platform\" (case-insensitive).","required":false,"schema":{"type":"string","enum":["easysender","platform"]}},{"name":"workspaceIds","required":false,"in":"query","description":"Scopes the request to workspaces within the organisation.","schema":{"type":"array","items":{"type":"string"}}},{"name":"workspaceId","required":false,"in":"query","description":"Scopes the request to workspace within the organisation.","schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"required":true,"content":{"application/json":{"schema":{"type":"object","properties":{"ids":{"minItems":1,"type":"array","items":{"type":"string"}}},"required":["ids"],"title":"AlertBulkIdsRequestGateway_3"}}}}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"The alerts have been enabled."},"401":{"description":"Request authentication is required."},"403":{"description":"Request is not authorized."}}}
+>
+  
+</StatusCodes>
+
+
+      

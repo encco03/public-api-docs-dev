@@ -16,8 +16,7 @@
   },
   "servers": [
     {
-      "url": "https://api2.easydmarc.com",
-      "description": "Live"
+      "url": "https://testapi.easydmarc.am"
     }
   ],
   "tags": [
@@ -66,7 +65,7 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/CreateOrganization"
+                "$ref": "#/components/schemas/CreateOrganization_3"
               }
             }
           }
@@ -77,7 +76,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/ShortOrganization"
+                  "$ref": "#/components/schemas/ShortOrganization_3"
                 }
               }
             }
@@ -120,7 +119,7 @@
             "required": false,
             "in": "query",
             "schema": {
-              "$ref": "#/components/schemas/OrderEnum_2"
+              "$ref": "#/components/schemas/OrderEnum_3"
             }
           },
           {
@@ -161,11 +160,11 @@
                       "type": "array",
                       "description": "Array of items for the current page",
                       "items": {
-                        "$ref": "#/components/schemas/ShortOrganization"
+                        "$ref": "#/components/schemas/ShortOrganization_3"
                       }
                     },
                     "meta": {
-                      "$ref": "#/components/schemas/PageMeta_2",
+                      "$ref": "#/components/schemas/PageMeta_4",
                       "description": "Pagination metadata including total count, page count, and navigation flags"
                     }
                   },
@@ -229,7 +228,7 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/UpdateOrganization"
+                "$ref": "#/components/schemas/UpdateOrganization_3"
               }
             }
           }
@@ -240,7 +239,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/ShortOrganization"
+                  "$ref": "#/components/schemas/ShortOrganization_3"
                 }
               }
             }
@@ -298,7 +297,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/ShortOrganization"
+                  "$ref": "#/components/schemas/ShortOrganization_3"
                 }
               }
             }
@@ -391,7 +390,7 @@
                 "schema": {
                   "type": "array",
                   "items": {
-                    "$ref": "#/components/schemas/PlanV2"
+                    "$ref": "#/components/schemas/PlanV2_3"
                   }
                 }
               }
@@ -426,7 +425,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/PartnerProfileV2"
+                  "$ref": "#/components/schemas/PartnerProfileV2_3"
                 }
               }
             }
@@ -474,7 +473,7 @@
                 "schema": {
                   "type": "array",
                   "items": {
-                    "$ref": "#/components/schemas/SubscriptionV2"
+                    "$ref": "#/components/schemas/SubscriptionV2_3"
                   }
                 }
               }
@@ -515,7 +514,7 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/GetPartnerSubscriptionsBulkRequest"
+                "$ref": "#/components/schemas/GetPartnerSubscriptionsBulkRequest_3"
               }
             }
           }
@@ -528,7 +527,7 @@
                 "schema": {
                   "type": "array",
                   "items": {
-                    "$ref": "#/components/schemas/OrganizationSubscriptionsV2"
+                    "$ref": "#/components/schemas/OrganizationSubscriptionsV2_3"
                   }
                 }
               }
@@ -580,7 +579,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/SubscriptionV2"
+                  "$ref": "#/components/schemas/SubscriptionV2_3"
                 }
               }
             }
@@ -634,7 +633,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/SubscriptionV2"
+                  "$ref": "#/components/schemas/SubscriptionV2_3"
                 }
               }
             }
@@ -691,7 +690,7 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/UpdateSubscriptionAutoRenewRequest"
+                "$ref": "#/components/schemas/UpdateSubscriptionAutoRenewRequest_3"
               }
             }
           }
@@ -702,7 +701,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/SubscriptionV2"
+                  "$ref": "#/components/schemas/SubscriptionV2_3"
                 }
               }
             }
@@ -748,7 +747,7 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/PartnerSubscriptionAssignRequest"
+                "$ref": "#/components/schemas/PartnerSubscriptionAssignRequest_3"
               }
             }
           }
@@ -759,7 +758,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/SubscriptionV2"
+                  "$ref": "#/components/schemas/SubscriptionV2_3"
                 }
               }
             }
@@ -816,7 +815,7 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/UpdatePartnerSubscriptionRequest"
+                "$ref": "#/components/schemas/UpdatePartnerSubscriptionRequest_3"
               }
             }
           }
@@ -827,7 +826,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/SubscriptionV2"
+                  "$ref": "#/components/schemas/SubscriptionV2_3"
                 }
               }
             }
@@ -917,7 +916,7 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/PaymentSourceCreateRequest"
+                "$ref": "#/components/schemas/PaymentSourceCreateRequest_3"
               }
             }
           }
@@ -1183,7 +1182,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/BillingInfo"
+                  "$ref": "#/components/schemas/BillingInfo_3"
                 }
               }
             }
@@ -1228,7 +1227,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/BillingInfo"
+                  "$ref": "#/components/schemas/BillingInfo_3"
                 }
               }
             }
@@ -1302,14 +1301,14 @@
                 "schema": {
                   "allOf": [
                     {
-                      "$ref": "#/components/schemas/Page_2"
+                      "$ref": "#/components/schemas/Page_3"
                     },
                     {
                       "properties": {
                         "data": {
                           "type": "array",
                           "items": {
-                            "$ref": "#/components/schemas/PartnerOrganizationUser"
+                            "$ref": "#/components/schemas/PartnerOrganizationUser_3"
                           }
                         }
                       }
@@ -1356,7 +1355,7 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/PublicInviteUsersV1"
+                "$ref": "#/components/schemas/PublicInviteUsersV1_3"
               }
             }
           }
@@ -1396,7 +1395,7 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/CreateUsers"
+                "$ref": "#/components/schemas/CreateUsers_3"
               }
             }
           }
@@ -1407,7 +1406,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/CreateUsersResponse"
+                  "$ref": "#/components/schemas/CreateUsersResponse_3"
                 }
               }
             }
@@ -1467,7 +1466,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/UserBasicInfo"
+                  "$ref": "#/components/schemas/UserBasicInfo_3"
                 }
               }
             }
@@ -1506,7 +1505,7 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/PublicRevokeOrganizationAccessRequest"
+                "$ref": "#/components/schemas/PublicRevokeOrganizationAccessRequest_3"
               }
             }
           }
@@ -1560,7 +1559,7 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/PublicChangePersonalInfo"
+                "$ref": "#/components/schemas/PublicChangePersonalInfo_3"
               }
             }
           }
@@ -1612,26 +1611,11 @@
         "scheme": "bearer",
         "bearerFormat": "JWT",
         "type": "http"
-      },
-      "oauth2": {
-        "type": "oauth2",
-        "flows": {
-          "implicit": {
-            "authorizationUrl": "https://uac.easydmarc.dev/realms/easydmarc/protocol/openid-connect/auth",
-            "scopes": {
-              "openid": "openid",
-              "profile": "profile",
-              "email": "email",
-              "offline_access": "offline_access"
-            }
-          }
-        },
-        "scheme": "bearer"
       }
     },
     "responses": {},
     "schemas": {
-      "VendorEnum": {
+      "VendorEnum_3": {
         "type": "string",
         "enum": [
           "stripe_eu",
@@ -1642,7 +1626,7 @@
           "huawei"
         ]
       },
-      "BillingInfo": {
+      "BillingInfo_3": {
         "type": "object",
         "properties": {
           "name": {
@@ -1685,7 +1669,7 @@
             "nullable": true,
             "allOf": [
               {
-                "$ref": "#/components/schemas/VendorEnum"
+                "$ref": "#/components/schemas/VendorEnum_3"
               }
             ]
           },
@@ -1723,14 +1707,14 @@
           "updatedAt"
         ]
       },
-      "PartnerType": {
+      "PartnerType_3": {
         "type": "string",
         "enum": [
           "standard",
           "reseller"
         ]
       },
-      "PageMeta_2": {
+      "PageMeta_4": {
         "type": "object",
         "properties": {
           "page": {
@@ -1773,7 +1757,7 @@
           "hasNextPage"
         ]
       },
-      "Page_2": {
+      "Page_3": {
         "type": "object",
         "properties": {
           "data": {
@@ -1783,7 +1767,7 @@
             }
           },
           "meta": {
-            "$ref": "#/components/schemas/PageMeta_2"
+            "$ref": "#/components/schemas/PageMeta_4"
           }
         },
         "required": [
@@ -1791,14 +1775,14 @@
           "meta"
         ]
       },
-      "OrderEnum_2": {
+      "OrderEnum_3": {
         "type": "string",
         "enum": [
           "ASC",
           "DESC"
         ]
       },
-      "CreateOrganization": {
+      "CreateOrganization_3": {
         "type": "object",
         "properties": {
           "name": {
@@ -1819,7 +1803,7 @@
           "name"
         ]
       },
-      "ShortOrganization": {
+      "ShortOrganization_3": {
         "type": "object",
         "properties": {
           "id": {
@@ -1859,7 +1843,7 @@
           "ownerUserId"
         ]
       },
-      "UpdateOrganization": {
+      "UpdateOrganization_3": {
         "type": "object",
         "properties": {
           "name": {
@@ -1878,11 +1862,11 @@
           "name"
         ]
       },
-      "PaymentSourceCreateRequest": {
+      "PaymentSourceCreateRequest_3": {
         "type": "object",
         "properties": {}
       },
-      "PlanFeatures_2": {
+      "PlanFeatures_3": {
         "type": "object",
         "properties": {
           "domain_count": {
@@ -2117,7 +2101,7 @@
           }
         }
       },
-      "PlanFeaturesV2": {
+      "PlanFeaturesV2_3": {
         "type": "object",
         "properties": {
           "domainCount": {
@@ -2204,7 +2188,7 @@
           }
         }
       },
-      "PriceV2": {
+      "PriceV2_3": {
         "type": "object",
         "properties": {
           "id": {
@@ -2289,7 +2273,7 @@
           "updatedAt"
         ]
       },
-      "PlanV2": {
+      "PlanV2_3": {
         "type": "object",
         "properties": {
           "id": {
@@ -2306,7 +2290,7 @@
             "description": "The feature set of the plan including domain limits, email volume, and feature flags",
             "allOf": [
               {
-                "$ref": "#/components/schemas/PlanFeaturesV2"
+                "$ref": "#/components/schemas/PlanFeaturesV2_3"
               }
             ]
           },
@@ -2314,7 +2298,7 @@
             "description": "The list of prices associated with the plan. Each price represents a different billing cycle (monthly, yearly) with its amount, currency, and billing period.",
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/PriceV2"
+              "$ref": "#/components/schemas/PriceV2_3"
             }
           },
           "createdAt": {
@@ -2339,7 +2323,7 @@
           "updatedAt"
         ]
       },
-      "PartnerProfileV2": {
+      "PartnerProfileV2_3": {
         "type": "object",
         "properties": {
           "id": {
@@ -2357,7 +2341,7 @@
             "example": "reseller",
             "allOf": [
               {
-                "$ref": "#/components/schemas/PartnerType"
+                "$ref": "#/components/schemas/PartnerType_3"
               }
             ]
           }
@@ -2368,7 +2352,7 @@
           "partnerType"
         ]
       },
-      "SubscriptionItemV2": {
+      "SubscriptionItemV2_3": {
         "type": "object",
         "properties": {
           "id": {
@@ -2390,7 +2374,7 @@
             },
             "allOf": [
               {
-                "$ref": "#/components/schemas/PlanFeatures_2"
+                "$ref": "#/components/schemas/PlanFeatures_3"
               }
             ]
           },
@@ -2435,7 +2419,7 @@
           "updatedAt"
         ]
       },
-      "SubscriptionV2": {
+      "SubscriptionV2_3": {
         "type": "object",
         "properties": {
           "id": {
@@ -2466,7 +2450,7 @@
             "description": "The list of subscription items. Each subscription has at least one item.",
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/SubscriptionItemV2"
+              "$ref": "#/components/schemas/SubscriptionItemV2_3"
             }
           },
           "createdAt": {
@@ -2490,7 +2474,7 @@
           "updatedAt"
         ]
       },
-      "GetPartnerSubscriptionsBulkRequest": {
+      "GetPartnerSubscriptionsBulkRequest_3": {
         "type": "object",
         "properties": {
           "organizationIds": {
@@ -2509,7 +2493,7 @@
           "organizationIds"
         ]
       },
-      "OrganizationSubscriptionsV2": {
+      "OrganizationSubscriptionsV2_3": {
         "type": "object",
         "properties": {
           "organizationId": {
@@ -2521,7 +2505,7 @@
             "description": "Subscriptions for this organization, including expired and cancelled ones. Empty if the organization has none.",
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/SubscriptionV2"
+              "$ref": "#/components/schemas/SubscriptionV2_3"
             }
           }
         },
@@ -2530,7 +2514,7 @@
           "subscriptions"
         ]
       },
-      "UpdateSubscriptionAutoRenewRequest": {
+      "UpdateSubscriptionAutoRenewRequest_3": {
         "type": "object",
         "properties": {
           "autoRenew": {
@@ -2543,7 +2527,7 @@
           "autoRenew"
         ]
       },
-      "PartnerSubscriptionAssignRequest": {
+      "PartnerSubscriptionAssignRequest_3": {
         "type": "object",
         "properties": {
           "priceId": {
@@ -2568,7 +2552,7 @@
           "organizationId"
         ]
       },
-      "UpdatePartnerSubscriptionRequest": {
+      "UpdatePartnerSubscriptionRequest_3": {
         "type": "object",
         "properties": {
           "priceId": {
@@ -2581,7 +2565,7 @@
           "priceId"
         ]
       },
-      "PartnerOrganizationUser": {
+      "PartnerOrganizationUser_3": {
         "type": "object",
         "properties": {
           "id": {
@@ -2607,7 +2591,7 @@
           "name"
         ]
       },
-      "UserAvatar_5": {
+      "UserAvatar_6": {
         "type": "object",
         "properties": {
           "url": {
@@ -2617,7 +2601,7 @@
           }
         }
       },
-      "UserAvatarColorRgb_4": {
+      "UserAvatarColorRgb_6": {
         "type": "string",
         "enum": [
           "#DA6969",
@@ -2633,19 +2617,19 @@
           "#ABB0CB"
         ]
       },
-      "UserAvatarColor_4": {
+      "UserAvatarColor_6": {
         "type": "object",
         "properties": {
           "color": {
             "allOf": [
               {
-                "$ref": "#/components/schemas/UserAvatarColorRgb_4"
+                "$ref": "#/components/schemas/UserAvatarColorRgb_6"
               }
             ]
           }
         }
       },
-      "UserPersonalInfoChange_2": {
+      "UserPersonalInfoChange_3": {
         "type": "object",
         "properties": {
           "firstName": {
@@ -2668,7 +2652,7 @@
           "lastName"
         ]
       },
-      "Permission_2": {
+      "Permission_3": {
         "type": "string",
         "enum": [
           "owner",
@@ -2678,7 +2662,7 @@
           "viewer"
         ]
       },
-      "UserPermissionUser_2": {
+      "UserPermissionUser_3": {
         "type": "object",
         "properties": {
           "email": {
@@ -2690,21 +2674,21 @@
           }
         }
       },
-      "OrganizationInvitedPermission_2": {
+      "OrganizationInvitedPermission_3": {
         "type": "string",
         "enum": [
           "admin",
           "no_access"
         ]
       },
-      "UserPermissionOrganization_2": {
+      "UserPermissionOrganization_3": {
         "type": "object",
         "properties": {
           "role": {
             "example": "admin",
             "allOf": [
               {
-                "$ref": "#/components/schemas/OrganizationInvitedPermission_2"
+                "$ref": "#/components/schemas/OrganizationInvitedPermission_3"
               }
             ]
           },
@@ -2717,7 +2701,7 @@
           "role"
         ]
       },
-      "ProductInvitedPermissionRole_2": {
+      "ProductInvitedPermissionRole_3": {
         "type": "string",
         "enum": [
           "admin",
@@ -2725,7 +2709,7 @@
           "no_access"
         ]
       },
-      "ProductType_6": {
+      "ProductType_9": {
         "type": "string",
         "enum": [
           "dmarc",
@@ -2733,14 +2717,14 @@
           "inguard"
         ]
       },
-      "UserPermissionProduct_2": {
+      "UserPermissionProduct_3": {
         "type": "object",
         "properties": {
           "role": {
             "example": "admin",
             "allOf": [
               {
-                "$ref": "#/components/schemas/ProductInvitedPermissionRole_2"
+                "$ref": "#/components/schemas/ProductInvitedPermissionRole_3"
               }
             ]
           },
@@ -2752,7 +2736,7 @@
             "example": "dmarc",
             "allOf": [
               {
-                "$ref": "#/components/schemas/ProductType_6"
+                "$ref": "#/components/schemas/ProductType_9"
               }
             ]
           },
@@ -2767,7 +2751,7 @@
           "type"
         ]
       },
-      "UserPermissionResourceGroup_2": {
+      "UserPermissionResourceGroup_3": {
         "type": "object",
         "properties": {
           "resourceGroupId": {
@@ -2778,7 +2762,7 @@
             "example": "admin",
             "allOf": [
               {
-                "$ref": "#/components/schemas/Permission_2"
+                "$ref": "#/components/schemas/Permission_3"
               }
             ]
           },
@@ -2792,14 +2776,14 @@
           "role"
         ]
       },
-      "UserPermissionResource_2": {
+      "UserPermissionResource_3": {
         "type": "object",
         "properties": {
           "role": {
             "example": "admin",
             "allOf": [
               {
-                "$ref": "#/components/schemas/Permission_2"
+                "$ref": "#/components/schemas/Permission_3"
               }
             ]
           },
@@ -2822,34 +2806,34 @@
           "resourceId"
         ]
       },
-      "UserPermissionV1_2": {
+      "UserPermissionV1_3": {
         "type": "object",
         "properties": {
           "users": {
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/UserPermissionUser_2"
+              "$ref": "#/components/schemas/UserPermissionUser_3"
             }
           },
           "organization": {
-            "$ref": "#/components/schemas/UserPermissionOrganization_2"
+            "$ref": "#/components/schemas/UserPermissionOrganization_3"
           },
           "products": {
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/UserPermissionProduct_2"
+              "$ref": "#/components/schemas/UserPermissionProduct_3"
             }
           },
           "resourceGroups": {
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/UserPermissionResourceGroup_2"
+              "$ref": "#/components/schemas/UserPermissionResourceGroup_3"
             }
           },
           "resources": {
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/UserPermissionResource_2"
+              "$ref": "#/components/schemas/UserPermissionResource_3"
             }
           }
         },
@@ -2857,7 +2841,7 @@
           "users"
         ]
       },
-      "UserBasicInfo": {
+      "UserBasicInfo_3": {
         "type": "object",
         "properties": {
           "id": {
@@ -2896,7 +2880,7 @@
             "description": "Avatar image information for the user. May contain URL or image data.",
             "allOf": [
               {
-                "$ref": "#/components/schemas/UserAvatar_5"
+                "$ref": "#/components/schemas/UserAvatar_6"
               }
             ]
           },
@@ -2904,7 +2888,7 @@
             "description": "Color scheme for the user's avatar when no image is set. Used for generating colored initials.",
             "allOf": [
               {
-                "$ref": "#/components/schemas/UserAvatarColor_4"
+                "$ref": "#/components/schemas/UserAvatarColor_6"
               }
             ]
           }
@@ -2918,7 +2902,7 @@
           "emailVerified"
         ]
       },
-      "PublicInviteUsersV1": {
+      "PublicInviteUsersV1_3": {
         "type": "object",
         "properties": {
           "organizationId": {
@@ -2931,7 +2915,7 @@
             "description": "Permission configuration including user list and role assignments",
             "allOf": [
               {
-                "$ref": "#/components/schemas/UserPermissionV1_2"
+                "$ref": "#/components/schemas/UserPermissionV1_3"
               }
             ]
           },
@@ -2947,7 +2931,7 @@
           "permissions"
         ]
       },
-      "CreateUsers": {
+      "CreateUsers_3": {
         "type": "object",
         "properties": {
           "organizationId": {
@@ -2960,7 +2944,7 @@
             "description": "Permission configuration including user details and role assignments",
             "allOf": [
               {
-                "$ref": "#/components/schemas/UserPermissionV1_2"
+                "$ref": "#/components/schemas/UserPermissionV1_3"
               }
             ]
           },
@@ -2976,7 +2960,7 @@
           "requirePasswordChange"
         ]
       },
-      "CreateUsersResponse": {
+      "CreateUsersResponse_3": {
         "type": "object",
         "properties": {
           "users": {
@@ -2992,7 +2976,7 @@
           "users"
         ]
       },
-      "PublicRevokeOrganizationAccessRequest": {
+      "PublicRevokeOrganizationAccessRequest_3": {
         "type": "object",
         "properties": {
           "organizationId": {
@@ -3018,7 +3002,7 @@
           "userIds"
         ]
       },
-      "PublicChangePersonalInfo": {
+      "PublicChangePersonalInfo_3": {
         "type": "object",
         "properties": {
           "userId": {
@@ -3035,7 +3019,7 @@
             },
             "allOf": [
               {
-                "$ref": "#/components/schemas/UserPersonalInfoChange_2"
+                "$ref": "#/components/schemas/UserPersonalInfoChange_3"
               }
             ]
           },

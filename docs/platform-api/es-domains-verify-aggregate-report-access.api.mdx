@@ -1,0 +1,72 @@
+---
+id: es-domains-verify-aggregate-report-access
+title: "es_domains_verify_aggregate_report_access"
+description: "es_domains_verify_aggregate_report_access"
+sidebar_label: "es_domains_verify_aggregate_report_access"
+hide_title: true
+hide_table_of_contents: true
+api: eJyVVU1P20AQ/Sur7TXE0N7SU4BSUfUDBdoeIhRN7Imzjb3rzq4DqZX/3pm1Y5K0AsEB2eudj/fmvUmjXYUEwTh7nemRRj/LXAnG+tkaySw2M8hzwhwCzggrR2EGaYre64GugKDEgOT1aHo/0IS/a/Th3GUbPWriqyHkrIFqHOjU2YA2yCeoqsKksWryyzsrZz5dYgnyFDYVcitu/gvTIHVIegwGvXxt2/vKldtX9CmZSlJxzGfjg3IL1WFQwakWBqfBRyirgjNPd49nw9SVT1/exlcG0jUARCCBJmDp9xrzgYzN9Xa7HeyBnB50JllMkGp6vCNwEvkbR/ou490fsbdJy9vsnaSMOX3lrG/xvT09/RfmBENNDA9UcQx4CUEtYY3qA/jN5Zfx5EIx8QuT19zlUL9+DC+zEJv2mNZkAk9+2ug5AiGJKrZCBOSiEN1ijtwcwnmN6FhwSydKrZyP4oCw5LdkfZZ4tBlS0qVK+hwnbY6kV4JHWreqbXRNBYcvQ6j8KEkCzwEqM0QmLyuB0iGUWjDs4N0KPe1kziPIcS31e1YkkT7G9xGteAzVxtWkWigszRVaVXsmUQEn4ZnwLKS7WILDOhYH3cOVoxJ4bvrTzzu93Z3+v/7rcvRzfylicFBGxi6ymTz5/sPOY0c+fcFynMjYhYs4Otc8yfemgLDgLtT45pojZXItrWfD0+HpP2TzLUW4QEKbouJA5SgHa/5EnXvlLJsElcWHPYtUXY2h6kSqGPsuEDNlrHpwtPIV8Ozed25TYDO1AFOwtTqNqRSKgmcLK2Rz9iHXvfMgjc6zUB6A5K+HQnwSoBDE/DyeFC6PDD1zMTFlnsi9YcXW5BFCusrJ1Ta7cIXjOes3V/GPv0ER7vAxHHQhExVflWD3ukTfr5fWQqq3lupg9/Y8mEWvysCFEubYWIESATSdc6d6fRYtKd6VBN2S4AaP/NvOXhzMflyK+zm4aebg8TsV260csxBp0/4arYEMzOO+F30tEbK4khq9Qr6iL9o9eHInLcr1oo7r7ngnbge7CNncVXj27v3egrr5diuOmXc/h6XLJIbggQ/l/0jzg4tUxX0SzxpdgM1ryOVum1OGAocuP/JoRLVb13az1yHTE2/cybJhigYdlLh8uF1O/hdSgMiW
+sidebar_class_name: "post api-method"
+info_path: platform-api/easydmarc-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"es_domains_verify_aggregate_report_access"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v1/sender/domains/aggregate-report/verify"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+es_domains_verify_aggregate_report_access
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"required":true,"content":{"application/json":{"schema":{"type":"object","properties":{"domainNames":{"description":"List of domains to verify","example":["example1.com","example2.com"],"type":"array","items":{"type":"string"}}},"required":["domainNames"],"title":"AggregateReportAccessDomainVerifyRequest_3"}}}}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"Returns a list of domains that have EasyDMARC configured.","content":{"application/json":{"schema":{"type":"array","items":{"type":"string"}}}}}}}
+>
+  
+</StatusCodes>
+
+
+      

@@ -1,0 +1,72 @@
+---
+id: es-email-investigation-get-sending-sources
+title: "Retrieve Sending Sources."
+description: "This endpoint allows a user to retrieve their sending sources."
+sidebar_label: "Retrieve Sending Sources."
+hide_title: true
+hide_table_of_contents: true
+api: eJzlV9Fu2zYU/RWCe2kB20rWPXlPaZoWGTCsiDNkQBoYtETLrCVSIyk7ruF/37mUZEu14yaN35aXWBZ57+G5955Dr3kiXWxV4ZXRfMhvZ8oxqZPCKO2ZyDKzdEyw0knLvGFWeqvkQjI/k8oyh5VKp8yZ0sbSDXiPm0JaQcGuE4STbixzobKx0gvpvErDq3Eq/bjeO673YmshrMill9bx4f2aazwgxD/9K+FWI6yWtv+XTYVWrknQ44pAz6TASzx1zzKKAcYRVOD+t0R+OgI9ukLGaqpkwkwrIMGnhcpKYJ+KzMked/EMJ+DDNfergvA4MKBTvtn0DkO8M3buChHLk+BbNtHYUvmZ0uH1SUA/9uuk/aoCPwB7iV7A6QprkjL2zBH2AbupMzOj8bkKhA+pQsIVSwxqr5lIkiiRGSrLhA5LLXJsu4wYEL7uob5yJhNYiTZiTbI3Tgobz3osNqX29C8vjFNeRtWLtwN2Ecey8ACyEBkONWRfuERNXKjJFw7K8E2ByFNjczy/iYVDMo0FCKQW8u2LiOxxqcscbdrKQh1cJ+APbaaXu45wh5IE2lEKu3pmi2wDumNdsYddWCsoBYjL3aHmOIz5tJBfhHiL7IEwuMKgXgH5r2dn9O977ZKVUAXJYUvhmCvRF85NyyxbbcUroVyx0V5qT1FEUWQqDiiir45CrZ9Pnpl8lbGn2luSPq8qgIW349Sasjhwmh5foGGMHVdcHxjSFuH3rVDdjeDEK5/Rzis68HVbYkeVuo4qcb2puRu/oypTgt+eIrCpGWwAmi0yRRrJcpFRXxN1YfP5/uaLEiXVviaS9jeHoPqLUAdUPXxfzXod692RSiYGraSNZzOxCJqQK+co/NMhEdPJuLTKr4KNTCARGM7h/QN1kRcpuUvFGOtQRoTCfmaGjAsOFRzJz/AQLc6j0FP9jo1FtYX1dxYGzIvGv0qbkZx6X7hhFHnsE4UakF4kOVRrIHJOiBqwI+q4qnneB8hEaKs7KNDesH2SmuxWshUgbBkxc6nBHzmz2FalmS+KVXPSqz98RGkFRoH/cXdLNZkcyf+yGNtR+tGOXicNFVHpqQnpmx4HcR/+vLi5ZJ9rlWUXn6/DTFhXsXE+OBuc7XGEVeiPqbRSQ36wsdadb6GIjvyIxEjLJdvlaJR8wD4EE8MlyDaC9Q0tDQXbqfDvW6eDvU3RJ6WVcNfCWM9i+CZKIuYwP9ZS1UaDRBw0qJbdLQC87fbPrm/gfkTwYz8zaWDoyMJI5WlE6wZFcK2JiOekJTq5NJlBefgvH8Mf3onM38pH30FBhYDV+lzoFsqb5hZYqwwb7e5/He7XO5l9/c2ybhAPjBHKAwva1CSt60G954tzsub9UQ2j2R1WjN4MJ6Nd6/UEt4G/bbbZ0NeVr9EIJzCnSdbyvSdP9xqjPniwuVztXx3C5QZfc3Lqk4F7PbYOtAd6sIqwBdXtNVfKUzB6/PZ+BO3xnxEnJfYnbvDPBX73BOcvQv2/uMofYfTAL58Ok9WqCkbr3d41cdO+MHy6IhMTXc/8zvHCBDT3Sb1qxYYChRW3ZN1QoQZqsHIkwp3tPx+KgkI=
+sidebar_class_name: "get api-method"
+info_path: platform-api/easydmarc-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Retrieve Sending Sources."}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/v1/email-investigation/sending-sources"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+This endpoint allows a user to retrieve their sending sources.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"X-EasySender-OrganisationId","in":"header","description":"Scopes the request to the specified organisation.","required":false,"schema":{"type":"string"}},{"name":"X-EasySender-WorkspaceId","in":"header","description":"Scopes the request to the specified workspace within the organisation.","required":false,"schema":{"type":"string"}},{"name":"x-request-source","in":"header","description":"Caller-product scope. Required on Resource Registry domain add/delete and on read endpoints that source-isolate per product (search, count, composite/search). Accepted values: \"easysender\" or \"platform\" (case-insensitive).","required":false,"schema":{"type":"string","enum":["easysender","platform"]}},{"name":"workspaceIds","required":false,"in":"query","description":"Scopes the request to workspaces within the organisation.","schema":{"type":"array","items":{"type":"string"}}},{"name":"workspaceId","required":false,"in":"query","description":"Scopes the request to workspace within the organisation.","schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"The user email was successfully retrieved.","content":{"application/json":{"schema":{"type":"array","items":{"type":"object","properties":{"ptr_group":{"type":"string"},"vendor_name":{"type":"string"}},"required":["ptr_group","vendor_name"],"title":"EmailInvestigationSendingSourcesResponse_3"}}}}},"400":{"description":"The request is invalid or malformed."},"401":{"description":"Authentication is required to access this resource."},"403":{"description":"The user does not have permission to access this resource."}}}
+>
+  
+</StatusCodes>
+
+
+      

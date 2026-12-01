@@ -1,0 +1,72 @@
+---
+id: es-email-investigation-get-report-content
+title: "Retrieve Compliance Details."
+description: "This endpoint retrieves compliance-related details associated with an email investigation report."
+sidebar_label: "Retrieve Compliance Details."
+hide_title: true
+hide_table_of_contents: true
+api: eJzlV01v4zYQ/SsEe0kAW0rantxTmmQXKVA0SFKkQDYIaIm2iUiklqSceA39976hPizHH7vZNXppLrFFaubxzZt59JKn0iVWFV4ZzUf8bqYckzotjNKeWemtknPpWGLyIlNCJ3JoZSa8TFkqvVCZY8I5k6jw6EX5GROayRwrTGm86dVUUGzEKoz1ER9wU0gbnl2lyCjdU9j+tLb9aSr9U/3KU2K0l9rjzUJYkUsvreOjhyXX+IIIKsWSlZ9LZSUielvKAVd0mkL4GdbeHlGyqwtmJszjU50Dm1wyAw4+WnK/KCisw9n1lFfVoMv0z/BSuMUt+JF2+JedCq1ce5Im5UwKLG4kvU1watdk/FzioMyb8NUVMlETBfZML2C0dqSJyJz8Doj3xj67QiTyIPhe2mihzkqH5YOAfh02SYfOlDaRXwF7LrIMpyusScvEM0fYI3bTZGYQ242sA+HDVCHhgqUGItNMpGmcygwagk7DVoscneKJAYGI4eWhcoakzqBX1iY7clLYZDZAR5TaD0JjGKe8jOuF44idJYksqB3mIsOhRuwTl6iJCzX5xEEZnhSIPDE2x/ejRDgk09iAQGouj99F5IBLXeZoiF4W6pUmAX/sM/2yUoTbliTQjlLYxTdKpAvo9qliA7uwVlAKEJe7beLYjvmwkN+FuEP2SBhcYVCvgPznkxP690ai3bzs5uSLtOimEuJwblJm2aIbryklbKccQokC7yYBSmwSL9EWHjLNaW23CqjYAu/zsdICZFREIv91G7orDWmqtCNlNVdJnLnIKJbs1iMeAp1uBjorwZ32DVgG72jLQ0SLcFbQG57XTdXE+mUzFs3l0qHVUoOaaePZTMxD8+XKOQq/OyRiOpmUVvlFcIYxehFdMHp4pHJ5MSXD4JfBlq76PsOxjJPPDFkRPCeYDExjxOP5aRyMabhmTPFSpVXc1DSu3WO4cijgn7f2VNqMZpj3hRvFsUcMUaiImjTNMSoiFJTQtcBvqbK1pH4P8IncXqEp0IbCP0pNZirZAlR07JhnqcEldMFEV6FW1BSr4WfQfPjQSueP+zuqz3hP/vfF6CT7tTcGa2mooEpPTEivfEYL5GsXf57dnLNrK+fKlI5dNzOOnV1fIQIxX9NyGp1EJxtkYRdEM0EfUl/ixabrv4TKOnIDGgVFG36VsR2mEbtFo7CZQdOQf0AkjPRCt6Dwbh/Rb43pYNG2A+YLOgMTp3GjqTVl4druF0no/mbqdcmxuq6klYJgPkT16zAz08DVno2xyqcx7YuKMC7GInmm/Do9N5lBofhPH8If1kTm7+SrX0NBJYHT+VzoHsqbZoSx3sC7qJsjesv/cjXj/pN7ZiMoj5PEKCB8omqoXDZN/sDnp+Sfm22Op6Nwr2yyB+NZ63V0LsmAgiyXYzj43zarKnpcexFNgBSGMs56XrWTjx8x163nfJaLTbsPFxI85uSuBwP349jWoD3SF6sI2ztJPGqvgMdsxyV/K5z2SqIXfRwtTKigesSu5i56iLLuv/bvoWz/74+DVvc7rv7fCvx+R+Hfhfp/8RtgD6NbfjKtMVnvqmH01nZeLav+RejjJRmyWPf/N+4dOmFr62Achh13dA3BSGwhh2sJNVNV/QsvGcer
+sidebar_class_name: "get api-method"
+info_path: previous-platform-api/easydmarc-previous-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Retrieve Compliance Details."}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/v1/email-investigation/{id}/details/report-content"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+This endpoint retrieves compliance-related details associated with an email investigation report.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"id","required":true,"in":"path","description":"The ID of the report","schema":{"type":"string"}},{"name":"X-EasySender-OrganisationId","in":"header","description":"Scopes the request to the specified organisation.","required":false,"schema":{"type":"string"}},{"name":"X-EasySender-WorkspaceId","in":"header","description":"Scopes the request to the specified workspace within the organisation.","required":false,"schema":{"type":"string"}},{"name":"x-request-source","in":"header","description":"Caller-product scope. Required on Resource Registry domain add/delete and on read endpoints that source-isolate per product (search, count, composite/search). Accepted values: \"easysender\" or \"platform\" (case-insensitive).","required":false,"schema":{"type":"string","enum":["easysender","platform"]}},{"name":"workspaceIds","required":false,"in":"query","description":"Scopes the request to workspaces within the organisation.","schema":{"type":"array","items":{"type":"string"}}},{"name":"workspaceId","required":false,"in":"query","description":"Scopes the request to workspace within the organisation.","schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"Compliance details were successfully retrieved.","content":{"application/octet-stream":{"schema":{"type":"string","format":"binary"}}}},"400":{"description":"Invalid request parameters or malformed request."},"401":{"description":"Authentication is required to access this resource."},"403":{"description":"The user does not have permission to access this resource."}}}
+>
+  
+</StatusCodes>
+
+
+      

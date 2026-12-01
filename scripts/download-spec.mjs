@@ -19,6 +19,19 @@ for (const bundle of BUNDLES) {
     console.error(`${url} has no paths; refusing to publish an empty reference`);
     process.exit(1);
   }
+  // Stage preview only: the stage superset carries each route under /v1, /dev and /development, so its operation ids
+  // are suffixed (_2, _3) to stay unique. A bundle keeps only /v1; drop the suffix where the plain id is free, so
+  // the page URLs match production's.
+  const ops = Object.values(spec.paths).flatMap((item) => Object.values(item).filter((op) => op?.operationId));
+  const used = new Set(ops.map((op) => op.operationId));
+  for (const op of ops) {
+    const plain = op.operationId.replace(/_\d+$/, '');
+    if (plain !== op.operationId && !used.has(plain)) {
+      used.delete(op.operationId);
+      used.add(plain);
+      op.operationId = plain;
+    }
+  }
   writeFileSync(`specs/${bundle}.json`, JSON.stringify(spec, null, 2) + '\n');
   console.log(`Saved ${url} to specs/${bundle}.json (${Object.keys(spec.paths).length} paths)`);
 }

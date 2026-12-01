@@ -1,0 +1,72 @@
+---
+id: es-inbox-placement-get-test-recipients
+title: "Getting Test recipients."
+description: "Getting Test recipients."
+sidebar_label: "Getting Test recipients."
+hide_title: true
+hide_table_of_contents: true
+api: eJzlV01v4zYQ/SuEekkA20q6PbmnNN0NUrRokKRIgWzg0BJtcyORLEk59hr6731DSbZUO971rm/NJZI5nHl88/GoVZQKl1hpvNQqGkZXwnuppuxeOM+sSKSRQnk3iHqRNsJyMrtOYSjcSKqxXoxMxhORw2g0FX7ksW+02YdthlueCy+si4aPq0jhBdtliiUr/imkFXDnbSF6kSQEhvsZ1rqw7meCPcv0mekJe76muDdNWEL6zLxmY8EmulApYXXJTOQ8Gq4ivzQUz3mLY0Vl2VtD+Lv/nrvlnVCpsP0/7ZQr6Zrz1VhmgmNxC81dAi4c8wBFRyCqEJ9encHRJ1KkTLccDjpnnfDMiW+A+KDtizM49VHwvTbe2Kv0M6nC8lFAL/p10L7ThU3EF8Be8izD6YzVaZF45gj7gN3WkZlWeK4c4WEqEXDJUp1zQOZpGqciQ3ExroKpRQwGuoyWqD6cicNj2NyXTmcclqhi1gQ7cYLbZNZjCQrH07/caCe9iKuF0wG7SBJhPIDMeYZDDdnHSCAnLuTkYwTK8At6wE+0zfF+knCHYAoGcCTn4vQgInuRUEWOTmlFoSaqA0RPbaZfNxXhdgUJtCMVdvmVJbJ26PZVxRZ2bi2nECAud7uKYzfm40I+CPEa2RNhcEYjXwH5j2dn9K8bGR4SrTyGDa1xYzKZBN/xJ0cGq+0AevxJJJ4yZ2luelm5b03GA+hDUaDes2s1x6HlNIS+sWIiFzuse60gv3PnL2dcTUV6EbBTDXE8RSlaoe9lTt25HW6Tlsc2ZJDlpc/IeHsG367tbmtCR+8o9XD30y5Sb+scSsekQnNJDO5ge/62LS+QXeVr9mlrg7Te+25vHKUrF9rKz2EL9jiRFFb6ZRCnMboe/TZ8fKLC8HxKmlWdla0PSzRA0GaaZBCaFzQOmjWM4vl5HESxvxbFmASxv+EwXsm0pIoUdt5IYmEzGo/eGzeMwwZu5ID6P80xhQY8jwhOg/SOaq0qp18C3ouCoq8LgRxtNc+VUKTegi0xDRnHUHNoJf0iFCscCf6G2qZfyFdNSK9++NCUz28P90T4eE/8w3ysm+hLO3qdMJRBqSY6hK9LkyTz1z8ubi8ZemQudeEod2F8souba3gg5itazgdng7MtsmCFwpoIK1RClwpbD5TPoewcCQ1NGdO430Rs5vSA3WHcsZmmooU0oTIYFYljvJpgbUQ/13qGRdvMLtQn2qIRuqnVhQmXMJpDPAm9XA/UdXCsditpU0HQNaJ60c/0NHC1xzCW+TQmu4EJejTmyQvFV+mlzjQSFf3wIfxhjWdo/YXvoKCUQER9zlUL5Z57ZYf71WbS7ttT14BH8BicQzXK+vSruhkfo/l5uHl02pG2dhsSvwxxGUV/UbJo32o1hoT/ZbOypJ8rMaI+TaEo46wlVm8i/x513Xm0F7Hc1vtwIyF5Ink9Grjvx9aB9kQvVhK2A0k8ae6Ap+zQ6/9OnI3aqmUbYIMfNVA+waq+pR4j3/s/CPZwuf/L5Khp/4aPgq8F/vBGRRyE+n/xdbCH0R0fUx0mK6sKRmtt645ati8tV+9JR3lXtv8juqEDdrYM5mOwuKfbQ1muOyjcJqiJyvJfnk21aw==
+sidebar_class_name: "get api-method"
+info_path: previous-platform-api/easydmarc-previous-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Getting Test recipients."}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/v1/inbox-placement/test-recipients/{id}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Getting Test recipients.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"id","required":true,"in":"path","description":"The `id` of `InboxPlacementTest` to be found.","schema":{"type":"string"}},{"name":"X-EasySender-OrganisationId","in":"header","description":"Scopes the request to the specified organisation.","required":false,"schema":{"type":"string"}},{"name":"X-EasySender-WorkspaceId","in":"header","description":"Scopes the request to the specified workspace within the organisation.","required":false,"schema":{"type":"string"}},{"name":"x-request-source","in":"header","description":"Caller-product scope. Required on Resource Registry domain add/delete and on read endpoints that source-isolate per product (search, count, composite/search). Accepted values: \"easysender\" or \"platform\" (case-insensitive).","required":false,"schema":{"type":"string","enum":["easysender","platform"]}},{"name":"workspaceIds","required":false,"in":"query","description":"Scopes the request to workspaces within the organisation.","schema":{"type":"array","items":{"type":"string"}}},{"name":"workspaceId","required":false,"in":"query","description":"Scopes the request to workspace within the organisation.","schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"","content":{"application/json":{"schema":{"type":"object","properties":{"recipients":{"type":"array","items":{"type":"string"}},"emailInvestigationPrefix":{"type":"string"},"recipientsLastChangedAt":{"format":"date-time","type":"string"}},"required":["recipients"],"title":"InboxPlacementTestRecipientsResponse_3"}}}},"400":{"description":"Request is invalid."},"401":{"description":"Request authentication is required."},"403":{"description":"Request is not authorized."}}}
+>
+  
+</StatusCodes>
+
+
+      

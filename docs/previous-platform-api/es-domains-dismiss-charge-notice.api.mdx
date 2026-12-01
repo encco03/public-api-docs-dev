@@ -1,0 +1,72 @@
+---
+id: es-domains-dismiss-charge-notice
+title: "Dismiss Domain Addition Billing Notice."
+description: "Dismiss the domain addition billing notice ('domains will be incorporated into your current month's billing') for the organization. Persists for 1 year."
+sidebar_label: "Dismiss Domain Addition Billing Notice."
+hide_title: true
+hide_table_of_contents: true
+api: eJzlV11PIzcU/SuW+7AgTWZIu0/pUxa61VZqi4AVlQAhZ8bJWMzYU9sTyEb573uuZyYfJESw5KFSeUkc2/cen3t8fJnzTLrUqsoro/mAnylXKueYzyXLTCmUZiLLFM2ykSoKpSdMG69SyY5uebPCsUfMsJFkSqfGVsYKLzMMvGEzU1uW1tZK7VlptM8/uC7QLT9mY2NDLmMnQqtvghLF7Fxap5x3YbrPZlLYmEfcVNKGFV8yQJXuvs1/nzWo79Nc2Im8bwBiQyWsKKVHND64mXONATb+0/tNuNml1Jm0vb9DYteFjbgiGnIpMInRJjuXKSA05Fj5by2dZzgjDV0lUzVWOLZZC0igaaGyEojHonAy4i7NZSn4YM79rCI8zluwwReLaDfEa2MfXCVSeRB8j100VM3nqO+K/neCfuq1SXsOVQ8F2Af2VBQFTldZk9WpZ46wx+yizcwguAvZBMKXCeRgZ2uSTDJZoLJM6LDUIgcDXZWB7IgBgYhhc085U0CQDOJhXbIjB0mlecRSU2tPH2VlnPIyaSaOYzZMU1mRjqeiwKEG7JZL1MSFmtxyUIZfKkSGRkuMj1LhkExjAQKpqTx+E5ERl7ouIdO1LKTgNgG/W2f6caUItytJoB2lsLNXSmQZ0O1TxRZ2Ya2gFCCudLvEsRvzYSG/CfES2R1hcJVBvQLyn09O6OOZRIOfdIbXugwk4WqIw7lxXRSzmC8i7P64vZsmPu4Ke9GeQjmYJOSlsrhZ2395rahxPg0c4Wy0taOw3fvL3jw4QghhrPoWtmCPkzBm5WfBG0fQPRQ3uLkjaryYkGXys8ZgOX6Cj+aGfLeqfbBWn2OQTPtJI9akNeOkMeFeQ1rSkka1kHbaOXFtCzIG7ys3SBIPkKJSMSk/K3H/YlFygtEhvKQyNnX6FHAOa8q+rCoF2pLN71LTcyGbN0iEikE4D1Kz2tE7tqK0UwrFaomI2i+fcfmEx+9/XF8R0aM9+d8Wg/a/ake0kYYqp/TYhPTKFzRBj8XZn8OLU3Zu5VSZ2rHz1jjY8PwLIhDzDS39+CQ+2SILqyCoscQ7DaXTs7v+IjuyWLpfVRd+lbFzqJhd4qKz3JBYYcpQBiOROCaau7uO6FfWtQ44bZcq9AydxU+sqStHdzhF1yBST+dtrWSZHLObSlopCI5OVD/1CjMJXO1ZmKhyktC6uApOPBLpA+XX2akpDArFf/oc/jAnCn8ln/wGCioJng9fCr2GsmulmjvEhl0b9alto/4KFyR+Xop5ODB0+V/vxlpRerCRQAQw8EVbjnnrDjd82g8Xv33MWoBU03WPoJnWJXDnSUC0dT4f4UH9aovFgn5ungbyDqwVo2Lt6XiRvve8dTtP9yBn269v6A8auz8guPdj24B2RwOrCFvw+Kjryg7B6P4GeA/a/Z34QYn9gSb4tcCvX+D8Taj/F93wHkZ3/POwod5l+3H+lV5EsfkAP3s+g6q7HlXP1mLBVcKKK+oD4Cxd+tAXIBFa1u8r10er
+sidebar_class_name: "put api-method"
+info_path: previous-platform-api/easydmarc-previous-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Dismiss Domain Addition Billing Notice."}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"put"}
+  path={"/v1/sender/domains/charge-notice/dismiss"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Dismiss the domain addition billing notice ("domains will be incorporated into your current month's billing") for the organization. Persists for 1 year.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"X-EasySender-OrganisationId","in":"header","description":"Scopes the request to the specified organisation.","required":false,"schema":{"type":"string"}},{"name":"X-EasySender-WorkspaceId","in":"header","description":"Scopes the request to the specified workspace within the organisation.","required":false,"schema":{"type":"string"}},{"name":"x-request-source","in":"header","description":"Caller-product scope. Required on Resource Registry domain add/delete and on read endpoints that source-isolate per product (search, count, composite/search). Accepted values: \"easysender\" or \"platform\" (case-insensitive).","required":false,"schema":{"type":"string","enum":["easysender","platform"]}},{"name":"workspaceIds","required":false,"in":"query","description":"Scopes the request to workspaces within the organisation.","schema":{"type":"array","items":{"type":"string"}}},{"name":"workspaceId","required":false,"in":"query","description":"Scopes the request to workspace within the organisation.","schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"Charge notice dismissed successfully."},"204":{"description":""},"400":{"description":"Request is invalid."},"401":{"description":"Request authentication is required."},"403":{"description":"Request is not authorized."}}}
+>
+  
+</StatusCodes>
+
+
+      
