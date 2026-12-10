@@ -1,0 +1,74 @@
+---
+id: get-auth-token
+title: "Obtain authentication token"
+description: "Authenticates your client credentials and returns a bearer token required for accessing protected API endpoints."
+sidebar_label: "Obtain authentication token"
+hide_title: true
+hide_table_of_contents: true
+api: eJzFV/9u2zYQfhVC+ycJbNn50bUwtgFpsqQJVjSznXRLUxi0REtsJFIlqcSqYWDvsDfck+yOpG0pTuouGLb8E1kk77777rvjaRbETEeKF4ZLEfSCw9KkTBgeUcM0qWSpSJRxeEMixWJcoZkmVMREMVMqAc9kzKhiihh5ywS8/lxy2EomUhEaRUxrLhJSKGlYZOD94cUZYSIuJBdGhzfiRgStQBZMUYRwFgOIhBnEMUSDsFhQRXNmmNJB78PHVoAumDavZVwFvVmw8Bj0jCpZK4ikMAAUl2hRZBgKGO5M2/f3921AlbdLlTERyRjPzAIdpSyn+GSqgoF7Of4EUNGxQlyGM42rjocRj2tbtVEQHWxtsnjkKDs7RgaJHBvKBYTOhY3er+ZU0ITl+IgLUSRLeDySQsuMgUk2pXmRoRda8PC8H7+8Pvh8G0+q0zfD/vfX5jJ6FV9G6dWv+dXL+CCYtxYINYNcmW9GObDb/x2kgy/m1f7e7Rv+++D4l9Orwdv+cF/tXZ8nXP72vh/M561auj7UKH0IHtJsuLE2l1Lou7yP9sGOs6QLwOCys9ft4r+n1RyH5JDo0ipyUmbEq+gpHTuJZ3iQgPhoTA3toVp3dvreLznhLIv1zs6NaHupj9zhLcf4do8MU+YNlhosGUloDZMl2QPRITkTUVbGcCDlGpmGjQRDkIp/sSImKaMxQKSavHZgf6j7/SlEJGxaAL96BAa2RJmPmUIcFsMdzXjMTUXi0pUbegHGpYg12WJhEpL9bpf8SF6QnIsSWsC2NanYBCymo0dNH2b3tNKkS/76489lE7D7CYQhpAHWi0IqTAEas1tGKM0aT96Ii8pug4PtMYN6Ze1CQhVXNZdnUOFK0Iz4FYirBGtgE2jNsop0t1tE0wlyT3giwIi1qSPZ8Dqwv+XEZ8/2LLPMmCOkKMfgow01uB0GT3aXTxoF9+3NpJ62zZX6H6uoUdLdxl8YhthpVkKogXfpWQf/bOnVccCiLfmHQtzsf6nP9iZ11v2ht5VSN6eoKeAGg+4d0ram6c3onyP1h3FY2W8O4RnVsApytbDW5Rtab2jn0YQ2eH+Ms0VAj98RrjcvL4mDDfcCKvGE8gyg2t2767svBfXlg5tQFzTBUeSBGcQDgi4VqBxWZ4G7T3BmmcMSXCKpxOmmkNr2A2pS+NVB250FN5qpOzfnzAKYUmA9NabQvU4HCsLgHMCoruKcqiikeTCvuRxg53HNxQkO0dWSjobWUn7KBA5ezE16Pu+LToNz26rPWNrRBRzzkbX8wwkMVRRaYnD+fogsjr/i/5/ZWLbUTSdaDTeYJC4m0rr3EvkZiDt+e9g/IheK3XFZanIB1zsOhNhAwQIy72jZDbthd73EbZudMAXDI7PVwaZcG6QJl25Z5SZjqRIqfK/VRLoOXCycrnAU3j0MJhnUN+hBE0iyMuSem5R07nYXFw6N7IUjaN6IBFabIlmJI5I5sjhtZzKxNHxlY4fnSQf3hYXtCmMa3SYKZrz4SGYSchB8d2L/YI1mZsimpoEC2UZRw5hYQ/nOzpL1iwpLbSH0BrOz1a36f32AePUYiK0DeYE2NPfkznylQh9DQfvuhMWeYiHD+9lsTDW7VNl8jq/hHlaV+1K5o4rTMcoPegAcsPeuLW4QC07gLuz20LU629vtvL/ps2XeWpiAaZwV5onDdippNJ+LdwMslrH/dsrBGrytWW7VfzjYtFnID8rQhuOXqKhqSIAXu8M2ZuCm5SE7AucfoT//DbzLCzg=
+sidebar_class_name: "post api-method"
+info_path: previous-platform-api/easydmarc-previous-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Obtain authentication token"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/auth/token"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Authenticates your client credentials and returns a bearer token required for accessing protected API endpoints.
+
+
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"required":true,"content":{"application/x-www-form-urlencoded":{"schema":{"type":"object","properties":{"client_id":{"type":"string","description":"Client ID you obtained in API Client management in Account Console","example":"api.JRd7Z4qkdfyGHTR6ZtUc8dUchVQmV7d4"},"client_secret":{"type":"string","description":"Client Secret you obtained in API Client management in Account Console","example":"Szt832kHiYSDLGVSMRT3r2ZJgioXWR"}},"required":["client_id","client_secret"],"title":"AuthTokenRequest_3"}}}}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"Authenticated. A successful request returns a bearer token and related metadata:\n\n**Response Fields**\n- access_token (string): The token used to authenticate API requests. Include this in the Authorization header as Bearer <access_token>.\n- expires_in (number): Token validity duration in seconds (e.g. 300 = 5 minutes).\n- refresh_expires_in (number): Always 0 – token refresh is not supported.\n- token_type (string): Always Bearer.\n- not-before-policy (number): Internal policy value (typically 0), safe to ignore.\n- scope (string): Scope of access for the token (e.g. public-api).","content":{"application/json":{"schema":{"type":"object","properties":{"access_token":{"type":"string","description":"The token used to authenticate API requests. Include this in the Authorization header as Bearer <access_token>.","example":"00000000000000..."},"expires_in":{"type":"number","description":"Token validity duration in seconds (e.g. 300 = 5 minutes).","example":300},"refresh_expires_in":{"type":"number","description":"Always 0 - token refresh is not supported.","example":0},"token_type":{"type":"string","description":"Always Bearer.","example":"Bearer"},"not-before-policy":{"type":"number","description":"Internal policy value (typically 0), safe to ignore.","example":0},"scope":{"type":"string","description":"Scope of access for the token (e.g. public-api).","example":"public-api"}},"required":["access_token","expires_in","refresh_expires_in","token_type","not-before-policy","scope"],"title":"AuthTokenResponse_3"}}}},"400":{"description":"Authentication Failed"},"401":{"description":"Unauthorized"}}}
+>
+  
+</StatusCodes>
+
+
+      

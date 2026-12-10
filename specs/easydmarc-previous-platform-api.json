@@ -3162,6 +3162,50 @@
         ]
       }
     },
+    "/auth/token": {
+      "post": {
+        "description": "Authenticates your client credentials and returns a bearer token required for accessing protected API endpoints.\n\n",
+        "operationId": "getAuthToken",
+        "parameters": [],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/x-www-form-urlencoded": {
+              "schema": {
+                "$ref": "#/components/schemas/AuthTokenRequest_3"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Authenticated. A successful request returns a bearer token and related metadata:\n\n**Response Fields**\n- access_token (string): The token used to authenticate API requests. Include this in the Authorization header as Bearer <access_token>.\n- expires_in (number): Token validity duration in seconds (e.g. 300 = 5 minutes).\n- refresh_expires_in (number): Always 0 – token refresh is not supported.\n- token_type (string): Always Bearer.\n- not-before-policy (number): Internal policy value (typically 0), safe to ignore.\n- scope (string): Scope of access for the token (e.g. public-api).",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AuthTokenResponse_3"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Authentication Failed"
+          },
+          "401": {
+            "description": "Unauthorized"
+          }
+        },
+        "summary": "Obtain authentication token",
+        "tags": [
+          "Authentication"
+        ],
+        "security": [
+          {
+            "bearer": []
+          }
+        ]
+      }
+    },
     "/v1/audit-log": {
       "get": {
         "description": "\n      Query audit logs with comprehensive filtering options.\n\n      **Filtering by user:** Use 'userIds' parameter with comma-separated user IDs or 'userEmails' parameter with comma-separated user emails.\n\n      **Filtering by domain:** Use 'domainIds' parameter with comma-separated domain IDs.\n\n      **Filtering by domain group:** Use 'domainGroupIds' parameter with comma-separated domain group IDs.\n\n      **Filtering by action category:** Use 'actionCategories' parameter with one or more of:\n      - DOMAINS: Domain-related actions\n      - DOMAIN_GROUPS: Domain group actions\n      - MANAGED_SERVICES: Managed DMARC, BIMI, MTA-STS, EasySPF actions\n      - USER_MANAGEMENT: User invitation, revocation, permission changes\n      - BILLING: Billing details, plan upgrades, cancellations\n      - SECURITY_FEATURES: MFA setup/removal\n      - ORGANIZATION_SECURITY: SSO setup, account termination\n      - LOGIN_AND_LOGOUT: Login, logout, device actions\n      - INTEGRATIONS: Integration connections, token generation\n      - ALERTING: Alert creation, modification, deletion\n      - RUF: Failure report actions\n      - RUA: Aggregate report actions\n      - PERSONAL_SETTINGS: Name changes\n      - REPORTING: Scheduled report actions, whitelabel, SMTP setup\n      - LABEL_MANAGEMENT: Label creation, modification, deletion\n\n      **Filtering by specific actions:** Use 'actions' parameter with specific AuditLogAction values.\n\n      **Date range:** Use 'startDate' and 'endDate' parameters (ISO 8601 format).\n    ",
@@ -8773,6 +8817,68 @@
         "required": [
           "url",
           "expiringAt"
+        ]
+      },
+      "AuthTokenRequest_3": {
+        "type": "object",
+        "properties": {
+          "client_id": {
+            "type": "string",
+            "description": "Client ID you obtained in API Client management in Account Console",
+            "example": "api.JRd7Z4qkdfyGHTR6ZtUc8dUchVQmV7d4"
+          },
+          "client_secret": {
+            "type": "string",
+            "description": "Client Secret you obtained in API Client management in Account Console",
+            "example": "Szt832kHiYSDLGVSMRT3r2ZJgioXWR"
+          }
+        },
+        "required": [
+          "client_id",
+          "client_secret"
+        ]
+      },
+      "AuthTokenResponse_3": {
+        "type": "object",
+        "properties": {
+          "access_token": {
+            "type": "string",
+            "description": "The token used to authenticate API requests. Include this in the Authorization header as Bearer <access_token>.",
+            "example": "00000000000000..."
+          },
+          "expires_in": {
+            "type": "number",
+            "description": "Token validity duration in seconds (e.g. 300 = 5 minutes).",
+            "example": 300
+          },
+          "refresh_expires_in": {
+            "type": "number",
+            "description": "Always 0 - token refresh is not supported.",
+            "example": 0
+          },
+          "token_type": {
+            "type": "string",
+            "description": "Always Bearer.",
+            "example": "Bearer"
+          },
+          "not-before-policy": {
+            "type": "number",
+            "description": "Internal policy value (typically 0), safe to ignore.",
+            "example": 0
+          },
+          "scope": {
+            "type": "string",
+            "description": "Scope of access for the token (e.g. public-api).",
+            "example": "public-api"
+          }
+        },
+        "required": [
+          "access_token",
+          "expires_in",
+          "refresh_expires_in",
+          "token_type",
+          "not-before-policy",
+          "scope"
         ]
       },
       "UserRole_4": {

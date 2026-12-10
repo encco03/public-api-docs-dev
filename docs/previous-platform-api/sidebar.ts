@@ -24,6 +24,12 @@ const sidebar: SidebarsConfig = {
               label: "Generate login magic link",
               className: "api-method post",
             },
+            {
+              type: "doc",
+              id: "previous-platform-api/get-auth-token",
+              label: "Obtain authentication token",
+              className: "api-method post",
+            },
           ],
         },
         {
