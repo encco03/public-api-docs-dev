@@ -10,6 +10,24 @@ const sidebar: SidebarsConfig = {
       items: [
         {
           type: "category",
+          label: "Authentication",
+          link: {
+            type: "doc",
+            id: "platform-api/easydmarc-platform-api",
+          },
+          collapsible: true,
+          collapsed: true,
+          items: [
+            {
+              type: "doc",
+              id: "platform-api/get-auth-token",
+              label: "Obtain authentication token",
+              className: "api-method post",
+            },
+          ],
+        },
+        {
+          type: "category",
           label: "Aggregate Reports",
           link: {
             type: "doc",
