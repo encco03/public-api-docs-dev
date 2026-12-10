@@ -1,0 +1,72 @@
+---
+id: es-email-verification-get-credit-stats-v-2
+title: "Get email verification credits"
+description: "Returns the organisation's email verification credits: allocated, used and left."
+sidebar_label: "Get email verification credits"
+hide_title: true
+hide_table_of_contents: true
+api: eJzlV01v20YQ/SsL9tAW0FdsX6qb6ziGCxQxYqcuYBjyihxJG5O77O5SsiL4v/fNkpQoS5alJj3FF4vc2Zk3M28+uIgScrFVuVdGR/3oE/nCaif8hISxY6mVk3z0sxOUSZWKKVk1UnF4KWJLifKuL2SaGryjpCUKR4mQOhEpjXwnakUmJxvELxMYIDcIigZNRYMx+UGpbOC89G4wPcLNXFqZkSfrov7dItJ4gIa/2+fSza9JJ2TbHxsYob8VKfZiQhKHeFp37vK9MKMN18ILS/8U5LyQsXdC6Y441eL06lI80pzvSAEsXpMVWQEpB+NC+b6YKT8xhcfvNS3K4ecoRIIlxEnvGBqDMj+RXgwpNXqMKBth9As0mZwjdHJKrBS6WyGYWzSK2YQ0C3FcHKQMINg1ZRx+xqQQ2qg/kqmjVuTiCTIQ9ReRn+ccUOet0uPo+bm1Pca3xj66XMb0ZoCvYyTbrYUCLvKjyylGuhl+rS04ovRGPg4D3Yqe2kqDI1qmUd/bghpuPLUrGG1nChvTG/CvrEmKeCOVGYTFyJqsLx4IYXEhLA8ALR7yVPqRsdmD+CWWjgAFp055NaVfO+JjTX1X5v2RKA/aE+kl84pkPBF5ZVYyx0TlOieWEy+1myGrJ71eg2xr9NREiRMaROrjyNXIwQhokelMzl0DZwu0QaGi+tgCu+IOCngrIl1kqMdoFQou1Up/dL87I7MVl9w2syE9wG/ne5JrqdDt4tOGN9JaySaUp8xtq4XtmL8LZLlfDbxep/eMwuWgFQXsR70e/1u3fXNIB2d7sUHStGdNMs/TSqL7xbG6xSYcM/xCsefcW27xXpVglqOgIQrGDLfU21lpfDU9OlzPQ5lKjVrd+7rzKk2FnMI5OUwpKEG/KV3ZF4FFS5iH4dXhTthI813DpRW62gRy4ZVPaansOsyvY6YQ1JxsS82nVW9ReipTVTp+0nv3uqwswBHt67wpVzeK+u7xTjsYDkGFseprfeXoty2sMQb9Ts+XXaQjsBLYuZAjVHTgaRlK7l6OwJmEnQgHD0GyfcqSD6LssWUwIVhY5edhjA8Jjcni5z0T2csxT/foPHDzrwY3ObSY/hPDawMWhLAQ+AkeutOjbuByu8nlbsnlblggOD9kp/XqUNiU2773uet3ux6OyVx1uIMlmbRxR2YRg6lxXjPXSzr/HtCeFmx4ySZWtMGlC9Lc7UnMMWuwSKAl8YR/xJAuHAq3kcK6ullXFY5W9eMDmqgEc6M/bm9CNeywf5iOZRG/daO1Zobzp/TIBPMV03k5eP/n6aczcVX1fZ5GuMgBL6PxrtPr9DZixDMLewxZQg0JXKxa1NdqSlbbmKaZWNmoZwumHuqcOcA1z7MyrEJgQzkpMe5ilGq9IsnViAzDdyJdmI9mpoU1KS2bHnY+dq7q9ku7OF2nzYouscnKzSM14xCYHYJdlY27LNfJw/gcyvhxbE2hkzOTGmQl+ulD+MOZTP0NPfk1FBz/3DiPqmygvCC/o52/jPti1dz/jw2/oosH9C6ShYH4XMVuUZXsXRQW+s2i5RQEE0znULgowwnc5TuLxRA71WebPj/z63LGcjknwIxOv5rBr3r7LUvDVrdAp801Bj28YNGIt4ZvBbfnerAfujVw9/xgFaML7bdVL8KHxfSH/IzaEe7dH6TflRv/4VNqX+C3r5DmINQ/8BfUjjhv+Qxdi28pdYqNIfeNs40t/Lm5EV2c86SW64vBi7EeCrv+4tHzhm601iBxw/sJ2msNNewrMITl9V9eFVS5
+sidebar_class_name: "get api-method"
+info_path: platform-api/easydmarc-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get email verification credits"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/v2/email-verification/credit/stats"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the organisation's email verification credits: allocated, used and left.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"X-EasySender-OrganisationId","in":"header","description":"ID of the organisation the request acts in. An API key of a partner must send it: without it the request is refused with 403. A key that belongs to one organisation may leave it out, and is refused with 403 when it names another organisation.","required":false,"schema":{"type":"string"}},{"name":"X-EasySender-WorkspaceId","in":"header","description":"Scopes the request to the specified workspace within the organisation.","required":false,"schema":{"type":"string"},"x-internal":true},{"name":"x-request-source","in":"header","description":"Product the request is made from: `easysender` or `platform` (case-insensitive). Operations that keep the data of each product apart require it and answer 400 without it. An API key needs none: its requests are always `platform`, whatever it sends.","required":false,"schema":{"type":"string","enum":["easysender","platform"]},"x-internal":true},{"name":"workspaceIds","required":false,"in":"query","description":"Scopes the request to workspaces within the organisation.","schema":{"type":"array","items":{"type":"string"}}},{"name":"workspaceId","required":false,"in":"query","description":"Scopes the request to a workspace within the organisation.","schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"The organisation's email verification credits.","content":{"application/json":{"schema":{"type":"object","properties":{"allocated":{"type":"number","description":"Credits allocated."},"balance":{"type":"number","description":"Credits still available."},"spent":{"type":"number","description":"Credits already used."}},"required":["allocated","balance","spent"],"title":"CreditStats_3"}}}},"400":{"description":"Request is invalid."},"401":{"description":"Request authentication is required."},"403":{"description":"Request is not authorized."},"429":{"description":"Too many requests. Retry after the number of seconds in the `Retry-After` header."}}}
+>
+  
+</StatusCodes>
+
+
+      

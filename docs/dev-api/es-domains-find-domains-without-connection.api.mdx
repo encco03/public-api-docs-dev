@@ -1,0 +1,72 @@
+---
+id: es-domains-find-domains-without-connection
+title: "Find domains without a connection."
+description: "Returns the requested domains that do not have `connection`, in the order requested. `esp`: no ESP among their features; a root counts as connected when one of its subdomains is. `google_postmaster`: the domain itself is not in Google Postmaster; a subdomain in it does not make its root connected. A disabled credential still counts. Domains the organisation has not added, and those outside the caller's workspaces or granted domains, are left out."
+sidebar_label: "Find domains without a connection."
+hide_title: true
+hide_table_of_contents: true
+api: eJztV1tv2zYY/SsE97AW8CXZ9uQ9pUladMDWIMmQAWmQ0BIts5FIjaSceIb/+85HUbJUO26z5mlbHmLT+i5H57tyxVPpEqtKr4zmE34ufWW1Y34umZV/VtJ5mbLUFEKFX4XHgWnj2VwsJLtLjNYyIeW7AVM66BmbSrvRHrE76cq7CbTY6cUZE4XRGQkqy2ZSwJ90PzPBrIHVxFTaOyYci5bh/WEuNTMahmdM4aGrpg0g5WA9MybL5W1pnC8EPFr4Ihy1EKnIHJouwMYP74I8O2vlyXtrlAUVKMtaoRD3MriN+CKqETtiqXJimgNhYmUqtVciZ86rPI+vMWInLXFESyY0NIgssFdbF2kq0wETOoWMcZCqvFOpDBqJyHNpv3fswdh7V4oEkIxlmRW6ExVoW8lyOfOkPOIDbkppg5v3KUIq3W2UvJ0pnbaHBwWPlb/dhBCqpbCikODE8cn1imscYOKP4alwywupEdjhh857wMGAK0qcuRR4iFM/ny4SgOmlE/MmHF0pEzVTeI8uMQSfBBUY5ZOZyJ0ccJfMZSH4ZMX9siQ8zlulM75eD3ZDvGr4ehF8LfuMKGuT/AVAPw6j06EzlU3kF8Aeh3wYltakVeKZI+wjdh49o0TwvTaEL5mCw2VTBMizcSpzRDbkGkQtfDDQVRpFFRdKu1YeKmdyAUmkEWucvXJS2GQ+qFObPgoUnPJyXD94jYJIEllSYi5EjpeasI9cIiYuxOQjp9T9yEtYnhlb4PwqEQ7ONARgSC3k62cROeBSVwXStOOFMjg64Dddph82GeF2OQm0IxR2+ZUp0inJPVmxhV1YK8gFiCvcruTYjfllIT8LcYvspsYAY29MuiSJDSRvKyBCJ/Fog/RIlGWukmB1/MkRqNW2aTP9hMZDMbPUsrySgZJOQyJLef5hFprRk+F3JU5bU4ADsFc+J526Dx+3hi/J1PpmDeLCk9/AePBdKP2+Ds3h4Bkx61BxzXsNtWt/C5C7qnvwBth5zTAZDVZdaVAfwesPBwf00Y80fz7rX34dcv3TLm8RHc1SpVHlKh3xIHv4tKyokGaYjTUsUm24iro/7vUThiRMGKv+CirQcTKprPLLkBVTtB8Ee3J9QxnqRUaTq+GXKMc4mxsahJQaYcT5OU5oh4vx4nBcN45xnIrjOBWHvSA6aRfNSKxsTh3a+9JNxmMPmKJUI2pBaYFGOBIFJyANxguivw7gm4D0qCL3LetkaKt+30lNE1yyJRoyE+irDtVs7rEHVQ5B6pDalCzZilQM4pe36IICecF/ubokqqd7/D/PRptXX9IY9NxQ7Cgtzzdt5PRRFCVVRL/sY033ivO6yVAqW6VnJrxFrCca/ie/Hp0fs6Oz9+wVYvsa+hS02t7h6GB0sMXzRuusmqJygvKJSaoC5IoYfKovkYT6io25VcPTfjps0gDzkfh6HOYmC0j3CI5VkY1JblSGxjYVyX1mMWfTY5MbsM2/exv+8Ezk/lI++h4K4rXue7qD8i2WvXZzj2mNRXdD8+hzPlabXvL/ReDfcBGIxeeRMGPsRdgY1jFjV7ENXiMDFlQph6HNxR0qGsS3He0QzW1OnRS6q9UUK9zvNl+v6ed6GaEm2RDSLitP5tm3bFc7X+9eLrf3vbCR0rik9erFwH07th60GzpYRdjCOBs094CXYHT/lWsP2v13vxcl9h9cu74W+NUTnD8L9X/i/rWH0R3X1R6TtdRxzdcw7Ngbia3ddKNRA98r293jzj5c0GYxjbeQwqSkY8UD3ZLwP2zFJsQv7F3htxXPhc4qkZFsbZPGpuhvQ5/tMt1rh9DLDkJ0viBxSUsZul9DUVjS6GaxXv8N4PLP8A==
+sidebar_class_name: "post api-method"
+info_path: dev-api/easydmarc-api-dev
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Find domains without a connection."}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/dev/v1/sender/domains/without-connection"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the requested domains that do not have `connection`, in the order requested. `esp`: no ESP among their features; a root counts as connected when one of its subdomains is. `google_postmaster`: the domain itself is not in Google Postmaster; a subdomain in it does not make its root connected. A disabled credential still counts. Domains the organisation has not added, and those outside the caller's workspaces or granted domains, are left out.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"X-EasySender-OrganisationId","in":"header","description":"Scopes the request to the specified organisation.","required":false,"schema":{"type":"string"}},{"name":"X-EasySender-WorkspaceId","in":"header","description":"Scopes the request to the specified workspace within the organisation.","required":false,"schema":{"type":"string"}},{"name":"x-request-source","in":"header","description":"Caller-product scope. Required on Resource Registry domain add/delete and on read endpoints that source-isolate per product (search, count, composite/search). Accepted values: \"easysender\" or \"platform\" (case-insensitive).","required":false,"schema":{"type":"string","enum":["easysender","platform"]}},{"name":"workspaceIds","required":false,"in":"query","description":"Scopes the request to workspaces within the organisation.","schema":{"type":"array","items":{"type":"string"}}},{"name":"workspaceId","required":false,"in":"query","description":"Scopes the request to workspace within the organisation.","schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"required":true,"content":{"application/json":{"schema":{"type":"object","properties":{"connection":{"allOf":[{"type":"string","enum":["esp","google_postmaster"],"title":"DomainConnectionType"}]},"domainNames":{"minItems":1,"type":"array","items":{"type":"string"}}},"required":["connection","domainNames"],"title":"DomainsWithoutConnectionRequest"}}}}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"","content":{"application/json":{"schema":{"type":"array","items":{"type":"string"}}}}},"400":{"description":"Request is invalid."},"401":{"description":"Request authentication is required."},"403":{"description":"Request is not authorized."}}}
+>
+  
+</StatusCodes>
+
+
+      

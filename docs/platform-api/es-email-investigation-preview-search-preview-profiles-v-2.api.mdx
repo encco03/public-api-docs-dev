@@ -1,0 +1,72 @@
+---
+id: es-email-investigation-preview-search-preview-profiles-v-2
+title: "Search Email Preview profiles"
+description: "Returns a page of your Email Preview profiles, oldest first, optionally filtered by name."
+sidebar_label: "Search Email Preview profiles"
+hide_title: true
+hide_table_of_contents: true
+api: eJy1V21v2zYQ/isE91WxnQzFAH9zk6bwsLVGkqEfgsCgJdpiQ5EaSTlWDf/33h0lv8ie3WJbPgS2RN7Lc889d17zTPrUqTIoa/iQP8hQOeOZYKVYSGbnrLaVYx8KoTSbOLlU8o2Vzs6Vlj5hVsP1wObK+QDfyIrQuoYnOkgnMzarmRGF7PGE21I6gSfGGXiSfirR6lSZJdhQC3o1LaOPqZfCpfn2a+tyurwBS6VwYBMceD58fkm4k39XYOO9zWo+XNNXBc75MLhKJjy1JkgT8JUoS61SctX/6jHlNfdpDpHgp1CXEkKzs68yDejHYcxBSU/nKKQn6Yq9sz44ZRZwthCrP6RZhJwPb969Szq4ToQLiGbIZQsf4cKCZYUIaZ6wVHh5pYyXxquglrLHPhcq4AGtAGOAdQt8j28QhIXEQLqOFmTUUSERdrj4eQ44XUpPmUyu9jIzVTGTjmMmc1FpgO8aslRGFVVBn084jncS5gPkC7gwEdg1RevVN3ne+OCc9U90HhFUQRaeQdzEULC9SfYK/tyk0TgEbgQVtGzim/7GNy/dC4Tj3kHi+niflA3vJxH9R6LBQ6TcRxHkm6inv0Ic0bAvLdSQEL0ZDI4LNNp2VtlpJyzWD1P1h6uKcO0BL5wTNZxqn2+6SI8JX6Kq8i3GgI4NQt/aKsZ2XMVzxQo50IBYTvxvuhX0wkRWgw9/opAU4YHnTjkfGrAR/eTfAnHpenaq6TvQ3XVanJDDNr989xOKwYnbIsuAU/6xms/V6rKZeC4irjJgkppDAgeyowyUxW/Z1zjosXvrWKZ8qUUNldE1uU+1AiPjzB8TeXzn24DjKX8Uf3IJ7CYLLH3qJPQSoTy3DtgCrzN4chUU4JdcyPtLLs1Blm/Cs8YkJVKV2X9tXguQ5cbuCfpmvKl9t4j7qO7y/gkFatTmZRM1x8u0cirUpAYzUCdoSRiLG7QoFjgio0V2YBIdwgzNLQ7j0nqivMDxxfvLmz7N5quD2dxvKNNvBasfJyKKrXTLOI3XvHIabOQhlH7Y7we4L0rVk8LXWQHHe6LgGFob9SNKWuyx9xT7qMIgthRBQ0f1+CgN7hIybiciTQFdmHqvUKXK09wBI8j+VGB05AKuNeAkzYf7lgi/f3lCjszO+P85G1utvnQjOXCD1USpf9jtMx9Woii17O4fO6K2a0Azvq/bUXs9QGvKzC0l01ILynD35+jhlk20CNgJbDQZgxksX8T2ujfoDY4Qh1Mg3HPY6UwqGVxk1i2EUd+IGh61HPvDgKLsfJSNjx4bkc6H3MfVgL2pkDPgGRMmY4AKbD9aw7pIz4XBoNirrKOQ5dBsKFn2zTBn9yalSGkaRYXd5QZvD0m4I19qC6zS6krbBQFz5mBfFYs+nuuVhPRMpK8LB4Mou7XaQo35L/f0R0tWeJKrcBAF4o+NVQizF2VcH/5ho+7Cvt4tBP/rat6QMEAKfSiaMiSZCM26EYVnTpv3CVmgUUne49BsE2nEAVo9R3UBC+v1DHbcv5zebPAxcNzVcYFfCqfEDBkKugUXpMhIxNYcSACB3UYUrp4wTjyuKxor3RUJ14B4YwSaUIazZ/cFcPL5EZtx1vyCKGyGd5zAnPD/kNMPGOI6/cTAZ2uuhVlU1IA82sSai0MB6bT//s4mTL0XIcBDJ55QxwCipEmFdI0W1813dQa9Tw==
+sidebar_class_name: "post api-method"
+info_path: platform-api/easydmarc-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Search Email Preview profiles"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v2/email-investigation/preview/profiles/search"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns a page of your Email Preview profiles, oldest first, optionally filtered by name.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"required":true,"content":{"application/json":{"schema":{"type":"object","properties":{"searchTerm":{"type":"string","maxLength":255,"description":"Part of the profile name to match, case-insensitive. Omit to list all profiles."},"page":{"description":"Page to return.","allOf":[{"type":"object","properties":{"index":{"type":"number","default":1,"minimum":1,"description":"Page number, starting at 1."},"size":{"type":"number","default":10,"minimum":1,"description":"Number of items per page."}},"required":["index","size"],"title":"Page_7"}]}},"required":["page"],"title":"EmailInvestigationPreviewProfileSearchRequestGateway_3"}}}}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"A page of preview profiles.","content":{"application/json":{"schema":{"allOf":[{"type":"object","properties":{"items":{"type":"array","items":{},"description":"Items of this page."},"totalCount":{"type":"number","description":"Number of items that match the request, on all pages."}},"required":["items","totalCount"],"title":"PageResponse_3"},{"type":"object","properties":{"items":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","description":"ID of the profile."},"name":{"type":"string","description":"Name of the profile."},"addressSuffix":{"type":"string","description":"Suffix that identifies the profile in its preview address. For display only."},"clientIds":{"description":"IDs of the clients of the profile.","type":"array","items":{"type":"string"}},"created":{"format":"date-time","type":"string","description":"When the profile was created."},"updated":{"format":"date-time","type":"string","description":"When the profile was last updated."}},"required":["id","name","addressSuffix","clientIds","created"],"title":"EmailInvestigationPreviewProfile_3"}}}}]}}}}}}
+>
+  
+</StatusCodes>
+
+
+      

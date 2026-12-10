@@ -1,0 +1,72 @@
+---
+id: es-email-verification-bulk-delete-batch-items-permanently-v-2
+title: "Delete verifications permanently"
+description: "Permanently deletes the given verifications, made with `POST /email-verifications`. Only `ready` verifications whose request (same `batchId`) has finished are deleted: IDs of verifications that are not found, not `ready`, or whose request still has verifications running are skipped. A deleted verification cannot be restored."
+sidebar_label: "Delete verifications permanently"
+hide_title: true
+hide_table_of_contents: true
+api: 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
+sidebar_class_name: "delete api-method"
+info_path: platform-api/easydmarc-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Delete verifications permanently"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"delete"}
+  path={"/v2/email-verification/batch-items/bulk"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Permanently deletes the given verifications, made with `POST /email-verifications`. Only `ready` verifications whose request (same `batchId`) has finished are deleted: IDs of verifications that are not found, not `ready`, or whose request still has verifications running are skipped. A deleted verification cannot be restored.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"X-EasySender-OrganisationId","in":"header","description":"ID of the organisation the request acts in. An API key of a partner must send it: without it the request is refused with 403. A key that belongs to one organisation may leave it out, and is refused with 403 when it names another organisation.","required":false,"schema":{"type":"string"}},{"name":"X-EasySender-WorkspaceId","in":"header","description":"Scopes the request to the specified workspace within the organisation.","required":false,"schema":{"type":"string"},"x-internal":true},{"name":"x-request-source","in":"header","description":"Product the request is made from: `easysender` or `platform` (case-insensitive). Operations that keep the data of each product apart require it and answer 400 without it. An API key needs none: its requests are always `platform`, whatever it sends.","required":false,"schema":{"type":"string","enum":["easysender","platform"]},"x-internal":true},{"name":"workspaceIds","required":false,"in":"query","description":"Scopes the request to workspaces within the organisation.","schema":{"type":"array","items":{"type":"string"}}},{"name":"workspaceId","required":false,"in":"query","description":"Scopes the request to a workspace within the organisation.","schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"required":true,"description":"IDs of the verifications to delete.","content":{"application/json":{"schema":{"type":"object","properties":{"ids":{"uniqueItems":true,"description":"IDs of the email lists or of the verifications, depending on the operation. Each ID may appear only once.","type":"array","items":{"type":"string","format":"uuid"}}},"required":["ids"],"title":"EmailVerificationFilteredByIdsRequestGateway_3"}}}}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"The verifications that could be deleted among the given IDs were deleted. The response has no body."},"400":{"description":"Request is invalid."},"401":{"description":"Request authentication is required."},"403":{"description":"Request is not authorized."},"429":{"description":"Too many requests. Retry after the number of seconds in the `Retry-After` header."}}}
+>
+  
+</StatusCodes>
+
+
+      

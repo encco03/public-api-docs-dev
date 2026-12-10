@@ -1,0 +1,72 @@
+---
+id: es-email-investigation-preview-get-preview-v-2
+title: "Get the Email Preview of a report"
+description: "Returns the render state of each client tile of a report, with the URLs of its screenshot and thumbnail. Use the URLs as they are: they carry their own query strings. The response is empty when the report has no preview."
+sidebar_label: "Get the Email Preview of a report"
+hide_title: true
+hide_table_of_contents: true
+api: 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
+sidebar_class_name: "get api-method"
+info_path: platform-api/easydmarc-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get the Email Preview of a report"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/v2/email-investigation/{reportId}/preview"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the render state of each client tile of a report, with the URLs of its screenshot and thumbnail. Use the URLs as they are: they carry their own query strings. The response is empty when the report has no preview.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"reportId","required":true,"in":"path","description":"ID of the report.","schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"The preview of the report, or an empty response.","content":{"application/json":{"schema":{"type":"object","properties":{"reportId":{"type":"string","description":"ID of the report."},"status":{"description":"Status of the preview.","allOf":[{"type":"string","enum":["PENDING","PROCESSING","COMPLETED","FAILED","SKIPPED"],"description":"Status of the preview.","title":"EmailInvestigationPreviewStatus_3"}]},"reason":{"description":"Why the requested preview was not rendered. Set only when `status` is `SKIPPED`.","allOf":[{"type":"string","enum":["QUOTA_EXCEEDED","NOT_ENTITLED","NOT_ADVANCED"],"description":"Why the requested preview was not rendered. Set only when `status` is `SKIPPED`.","title":"EmailInvestigationPreviewSkipReason_3"}]},"failureReason":{"description":"Why the preview failed.","allOf":[{"type":"string","enum":["EML_UNAVAILABLE","VENDOR_UNAVAILABLE","ATTEMPTS_EXHAUSTED","TEST_UNREACHABLE"],"description":"Why the preview failed.","title":"EmailInvestigationPreviewFailureReason_3"}]},"mirroredAt":{"format":"date-time","type":"string","description":"When the screenshots of every tile were saved."},"clients":{"description":"The tiles of the preview, one per client.","type":"array","items":{"type":"object","properties":{"clientId":{"type":"string","description":"ID of the client of the tile."},"catalog":{"description":"The client, as listed in the client catalog. Absent when the client is no longer offered; the screenshot is still available.","allOf":[{"type":"object","properties":{"id":{"type":"string","description":"ID of the client."},"displayname":{"type":"string","description":"Device name, for example `Gmail App Pixel 4`."},"client":{"type":"string","description":"Client family, for example `Gmail App`."},"os":{"type":"string","description":"Operating system, for example `Android 10 (Dark Mode)`. Clients that render in dark mode say so here."},"category":{"type":"string","description":"Category of the client."},"browser":{"type":"string","description":"Browser the client runs in, for web clients."}},"required":["id"],"title":"EmailInvestigationPreviewClient_3"}]},"state":{"description":"Render state of the tile. The images exist once the state is `AVAILABLE`.","allOf":[{"type":"string","enum":["AVAILABLE","FAILED","IN_PROGRESS","EXPIRED"],"description":"Render state of the tile. The images exist once the state is `AVAILABLE`.","title":"EmailInvestigationPreviewClientState_5"}]},"screenshotUrl":{"type":"string","description":"URL of the full-size screenshot. Use it as it is: it changes when the tile is re-rendered."},"thumbnailUrl":{"type":"string","description":"URL of the thumbnail. Use it as it is: it changes when the tile is re-rendered."}},"required":["clientId","state","screenshotUrl","thumbnailUrl"],"title":"EmailInvestigationPreviewClientState_6"}}},"required":["reportId","status","clients"],"title":"EmailInvestigationPreview_3"}}}}}}
+>
+  
+</StatusCodes>
+
+
+      

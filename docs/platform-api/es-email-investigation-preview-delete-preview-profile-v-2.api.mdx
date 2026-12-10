@@ -1,0 +1,72 @@
+---
+id: es-email-investigation-preview-delete-preview-profile-v-2
+title: "Delete an Email Preview profile"
+description: "Deletes a profile. Previews already rendered with it are not affected."
+sidebar_label: "Delete an Email Preview profile"
+hide_title: true
+hide_table_of_contents: true
+api: eJytVV2PozYU/SsWfWmlDKTTfcpbOsm0qVop2mZVVaNRdAM3wTvGZm2TmRTx3/deAwlMoq0qlRcM9v0+57iOMnSplaWXRkezaIEKPToBorRmLxXGYm3xKPGV/imLkJ2ERZ2hxUy8Sp8L6QVYFNrQe7/H1GMWR5PIlGiBna4ycotuiwVItZX6iM7LQ9jalq3rbRainj+70NvjPTkqwUJBu9ZFs6c60vRBDmVGWxa/VJISiWbeVjiJJFdQgs9pb1zWaiHMXvgcz2XREZfmlFQ0q6O9sQV4OldVwbE/lRzEeSv1IWqaZ47lSqMdOj5/P53yaxxjc/EuXsGJtqgsFrzRm4ucdrQRO5Od4qiZRB+mH65d/W0qOnjkroquKRfX3HSfSydWC64iNdqj9uwEylLJNLQ2+ezYUz0osivK7D7TkLixlmfkZVsSjbazGBf/vpOfePbqRFsCrTVWFOgcHJBSAi9SqBwBI6SHbym2VlSm8+Ar92AyHITQVbFDexXi181mLVoDkbIF2RMCbhYBWSbZDNR6UE4Lh7HXR4t4x4MW7CsDDwKcM6kE30OZ8THIuhki7GlYAuHBS684k3kpl73J9icyatjOYVpZ6U8BsjskglhaPjOQPBwYydGS+SBWQz6wX0ouN0yZFj6BAAToWZQc75PAobsRh5IOH0mHD5fUMmsY3WiPPWkqq8hD7n3pZklC/PZQypgmfsoKsGkMRcSp9Vn/yZhpYfFzyH1ecQrn7rOjq6n9gpoZj+JkKisgTQkXwpsX1KJyDBcgJwRUAmjPPfbVNWfSLR57Jv7214bnvvtG/P/m40yGf7OYjMLwNKXemxC+m/mSGrf4Y/7xQawV+ICp+XpFhtzwths/xtN4etUjOkVKsCfx1CkKMhTGHkDLf8IonTA6YFAT3S8xyi5GLOZKCUaDY3ZY34KWcCFAZ0GEU1CqBzNoTkq84KmlJguP9BTjVQtrCCi9eEAaxKMT1nNc2h3D5gKX1BTc17c7ZQ6hMd84mMjikPC5uAxqsoP05WBNpbMHowxNJfruMTxMZuU3+OZHWXD/S+N8AXqQZXtNcY0tjdZjkXzf+Pqikv/fDdehxFPGCc1IBp0Lnag7zj5F4Qa7wdogvyFoK8SBubSc0fVDRMypYDav6x04/GRV0/DvLxValhRaHsFK2DEaid6ZdLwm1diDcu+Vb1j89x87QftB3LwSb9bU/QR9YoiDqviLlgSt9iZunulUTp0LKld3G/OUZXFgcnU9NUO9Wyx/X26WjIIx2d9RNQS4mRE1K5zYsOY0zTnBoEGcY9N8BVh6FVo=
+sidebar_class_name: "delete api-method"
+info_path: platform-api/easydmarc-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Delete an Email Preview profile"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"delete"}
+  path={"/v2/email-investigation/preview/profiles/{id}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Deletes a profile. Previews already rendered with it are not affected.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"id","required":true,"in":"path","description":"ID of the profile.","schema":{"format":"uuid","type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"The profile was deleted. The response has no body."},"404":{"description":"You have no preview profile with this ID.","content":{"application/json":{"schema":{"type":"object","properties":{"reason":{"type":"string","description":"Underlying error message that caused this exception"},"statusCode":{"type":"number","description":"HTTP status code"},"meta":{"type":"object","additionalProperties":true,"description":"Free-form metadata associated with the exception"}},"required":["statusCode"],"title":"ApiException_3"}}}}}}
+>
+  
+</StatusCodes>
+
+
+      

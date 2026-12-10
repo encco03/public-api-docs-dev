@@ -1,0 +1,78 @@
+---
+id: webhooks-create-webhook
+title: "Create a webhook."
+description: "Creates a new webhook configuration in the current organisation. Requires the Organisation header. An organisation can have at most 5 webhooks. Has side effects: writes the webhook config. Alerts are sent to the webhook once an alert rule selects it; non-alert events in `events` are sent to it directly."
+sidebar_label: "Create a webhook."
+hide_title: true
+hide_table_of_contents: true
+api: eJztWFtv2zYU/iuE9rIBvqTZ+rD0Kc3aNcO2BmmKFgiClpaOZTYSqZGUHdfIf993SMmSbDdZhz3soXkIIvLcrx+zSTJyqVWVV0YnJ8mZJenJCSk0rcSKZgtjbkVq9FzltZVMJZQWfkEira0l7YWxudTKhbuJuKS/amUhgUle967EgmRGdiJO9YBFpBJ3cklCelEa58XTVq+biFfSCacyEjSfU+rdiVhZ5RvxQ/MguSDrYbsl4dgybwZkRqdQooVkMmHrgskKliqUfya00eN4RUtwO/bzY/zz40Cm8iKDi6kv1pNklJiKYmDOMwTwXWP6hzREsvkEWSWtLMmTdcnJ9SbR+AD5+/Fpmppa+zOjnSloHEP2uRU4ShSnJcYOXzaGF5rmsnA0Sly6oFImJ5vEryuW6LxVOk/uRzuZPc9gvporssLMQ1xMT5X43pOW2v8QblgLIRPKCbqjtPaUCZlLpZ2fiHcLQgZL5XE6CuQ5HF3JtYBJhRMzmd62oZ8r6/xQER/LGr9hTSpZcu1g0wKJlmlKDqk1SOXFubiltRMl5CLwmXg/CM34PBNsDuLyTKzYIkhsKDUpfNjRvpN8AKliRoXRuQvJdKw/myT3NzG68Pu5ydYc0S7Y3taINeoMUfJ8JauqYPMhdfrJcYA3+6kws0+oEs695SLxihzfxtTvJmw3X03liECNbMKzyijt39rinzO3TOLt5e9BSChn5s9oLusCvlzf7DL/udsIfoEotV2Ewie1JDcSrk4XAmnLTInSmCzJcnll2z5UuTZom8BdKOdPuubDSegmTjofTOBGnhNivdO03JruQMdy4zUhkNbKNTeKp9IdaAS4Hdun8Xsw7mrnTdmMplAPoYJWKKCew6Eo3OMav5BvVNzB/lzKoj5QCGxwV3nXgb0lRq688gV1KX4VJ8P9Llcom2HV9JjP+sPpMjr44ZilBDGuwjSKxh8fPdkPW1teccZlXAncufO6iCPxP2oUlR2M2+H+eaxFBtX/r0rnf5v9yyZhgVm509SjQXuiZwabRWrW2mTs1B+0qa6yB27NcDU9arri9XWgDreJ6Bnbt6xvx57W/Rj0vGcLfjo62i/Yy26hKY1gKh74THuguFva3pIKqMeJ1rmG98cH9WgTRRirPm9Zft5nudouqQYPyQKRyNZhI/IkLOWdKuuSt3YPGbG8p4dcfavprkIhcluSxVAWZK2xk5Aeh2UO/LQOEMSwece8AXj3eZkzMtkCGI703VhWapwWKvZN3IJ0h952UBaBTKjvHcptdTMHCwfwWRiGRxUAXgBDfoGv6fJ42nqUsHVsbxRbcw8nC+8rdzKdAvF5KJiQdOuslDadyDJs7NahNzxSYsM9J4A1e1qzhm2JsqC9LfkraYZuJNamth36uAWaqB0qulcCSYO0QjsFBTiJf7w0tpTomOS3d1ecldkD+r9OxnZWPsYxGqjhRPOovezQzIs7WVYFdeijAw6Dodk7bmbldXt005uF27RvyZt8b0fBDU8iPTchBE2/vkDyfvnj9PJMXBTSz+EAwzxmhtCYkSeTo8nRXp4YDFqaAx4wggfjANU50SA7frF0OqpGB8ORQnDBAXN4CRwRtjtKD3AkC8A+BW6lZusDojTYEzLxIuEuZAhiVlpYjFHX7jeZ+l44t3p5eg1KtyvZ1JSc27txYfIQmAcIp6rMp0w3qUJ8GVTnFg+F7MwUBpWRfPcy/OBOFv4KTTmwgmuAe62UumdlXPt43DVNN9kN9aZb3d+egl//FGy60CMbU9SfCiu3jmgkjrzrZHkMwlVvyC54JOJis5lJR2jD+3s+Ru/adYTnS2mVnHEPXd9sIUnowgyRw0X3HPxiNr89/x5+/n0heXHMPf5Kb+cfeNrZeBZjP75iuR3FHiDuOKCEKv8gbX+XXrx+w6N/1rxWS5Mxj5Ur/j8BfsMa/u+Ej6t6E882SSF1XsucaaNM/vkbWtFPEw==
+sidebar_class_name: "post api-method"
+info_path: platform-api/easydmarc-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Create a webhook."}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v2/webhooks"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+```
+x-api-clients: true
+```
+
+
+
+Creates a new webhook configuration in the current organisation. Requires the Organisation header. An organisation can have at most 5 webhooks. Has side effects: writes the webhook config. Alerts are sent to the webhook once an alert rule selects it; non-alert events in `events` are sent to it directly.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"X-AccountConsole-OrganizationId","in":"header","required":false,"schema":{"type":"string"},"description":"Identifier of the organization (tenant) the request is executed against. When omitted, the gateway falls back to the first organization the authenticated user has access to. API keys may send X-Organization-Id instead; when they send neither, the organization the key belongs to is used."}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"required":true,"content":{"application/json":{"schema":{"type":"object","properties":{"name":{"type":"string","description":"Webhook name"},"endpointUrl":{"type":"string","description":"Webhook endpoint URL"},"events":{"default":[],"description":"Non-alert events this webhook receives, such as domain.verified. Alerts ignore this list: an alert is sent as alert.triggered to the webhooks its alert rule selects.","type":"array","items":{"type":"string"}},"headers":{"description":"Custom headers to send with webhook requests","type":"array","items":{"type":"object","properties":{"key":{"type":"string"},"value":{"type":"string"}},"required":["key","value"],"title":"WebhookHeader"}}},"required":["name","endpointUrl"],"title":"CreateWebhookRequest_2"}}}}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"201":{"description":"Webhook created successfully.","content":{"application/json":{"schema":{"type":"object","properties":{"id":{"type":"string"},"name":{"type":"string"},"endpointUrl":{"type":"string"},"events":{"type":"array","items":{"type":"string"}},"headers":{"type":"array","items":{"type":"object","properties":{"key":{"type":"string"},"value":{"type":"string"}},"required":["key","value"],"title":"WebhookHeaderResponse"}},"isActive":{"type":"boolean"},"createdAt":{"type":"string"},"updatedAt":{"type":"string"},"organizationId":{"type":"string"}},"required":["id","name","endpointUrl","events","isActive","createdAt","updatedAt","organizationId"],"title":"WebhookResponse"}}}},"400":{"description":"Request is invalid."},"401":{"description":"Request authentication is required."},"403":{"description":"Request is not authorized."},"409":{"description":"The organisation already has the maximum of 5 webhooks."},"500":{"description":"Unexpected server error."}}}
+>
+  
+</StatusCodes>
+
+
+      

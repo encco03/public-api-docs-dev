@@ -1,0 +1,78 @@
+---
+id: webhooks-delete-webhook
+title: "Delete a webhook."
+description: "Deletes a webhook configuration in the current organisation. Requires the Organisation header. Destructive: future events will no longer be dispatched to this endpoint."
+sidebar_label: "Delete a webhook."
+hide_title: true
+hide_table_of_contents: true
+api: eJztVttu20YQ/ZUB+5IAEiUrTtuoT67lFC4aNHAdOEBgFCtyKC1M7rK7S10i6N97hqQu9EVtHgtUDxI5OzuXMzNntIlS9onTZdDWRONowjkH9qRoydO5tQ+UWJPpWeWUaJA2FOZMSeUcm0DWzZTRvj6L6Yb/qrTDbVH5/eiI5qxSdjFN2AdXJUEveExZFSrHxAtY8rTUeU7GUm7NjB1NmVLtSxWSOacULGxqT2zS0moT4qgX2ZKboK5TBH7XhOv/TOsM2leolcqpAhLno/GXTWTwAnWd4sg18eI6guJepAUBuJzjrAtLa46uJ+LZI6ZCReNNxCtVlLkYnI6Ss+ydOu+fjd6c999+/8OP/XdDNe0nKWciEgmuhnUp2kBBm1m03fb2EX3uXySJrUy4tMbbnPsNgF93KbbhNUh2gs9U7vk4qkdOHidznQJwnWmgbLO6VvbIFb0KbJQJr+sT8YKakWC/4qQKKIaaKW18iOluzoZsoQOkvVp9pgIv1ZoQUu5pqpKHpnRMmXY+dB2JWFX4RjSJEsuVR0xzhfZLEvboIxvTxcdreuC1pwJ2PRqAPneg6V+nJOEAl59oKRHBYqtpWOPF9Z4mKQJYRZtJv4knSRH+0zja3gu6vkQd2Aueo+G5/DzfEk2/peSrOuasyvN1LKCfD4dPb90c8NRmoXKdtrpnL+seYVSPoKdd7du7b076MbYxYZ3+ur9yIiHRz9CIjerb57L4ZHhVclKnzW6BorFz1sXS0JFHmzgd1vW4WfE8wuO9oBrUTKZwP6wRZKu+KnU/ybWwwG4SeYUm9HDWDC0qBa9dzV4E+CpubohxDPncChU0FalHH6M8jgaL0aBlMz/Y6HQrI1yH3VivXC6DFULpx4MB2C/AT8zKr9NCuSRWRd0Su7z+kDlrGuNnVo7dRSVu9mMnhp4QyC9shK2Y1rZyh/Z+QLtWHlN6VOQdwdSsUjuApHl4b12hAuS/3t1KcaYn/H+bDbn/r270Om6k3tpktnavQ82EVwBu8uHi5pI+5ipkuCwzLPUC4A0aZ/EwHj7BSCbdccbYLAkIw7rOyHpqx9bwkg4+ytYHiAL7QyruCQV0AQslzAm1JwUmQB6UgJTQsbVcmR2xwKYKNelobCG7NOTAvl54HqsvqCRIci1J7/3itNs2h3ZJbCG4rvq5ndXAnFAc6GI2EL24BFMDcDDmzMnwXdrcoirRd+/rD85UHm4xF50oBP/S+lAocxRls8QPOzx+DPWmTg3t9t/a+G3nBaAwQN2xD7dtGTbtrH+JFiMo7qYdj2NsegzvHCDJ8WYzVZ4/uXy7FTFI0glR3QubOK2m0sGgBAQiz4fl+iJ8r1oI0tfU/ZPwbLCtUJn1gb8iPDYEh1C399Bqd/y3BfL/Vj+91V+oSIP8P//52hers2omV79d3V5hDP8GpMvqZA==
+sidebar_class_name: "delete api-method"
+info_path: platform-api/easydmarc-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Delete a webhook."}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"delete"}
+  path={"/v2/webhooks/{id}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+```
+x-api-clients: true
+```
+
+
+
+Deletes a webhook configuration in the current organisation. Requires the Organisation header. Destructive: future events will no longer be dispatched to this endpoint.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"id","required":true,"in":"path","description":"Webhook ID.","schema":{"example":"b2c1f9a4-1234-5678-90ab-cdef12345678","type":"string"}},{"name":"X-AccountConsole-OrganizationId","in":"header","required":false,"schema":{"type":"string"},"description":"Identifier of the organization (tenant) the request is executed against. When omitted, the gateway falls back to the first organization the authenticated user has access to. API keys may send X-Organization-Id instead; when they send neither, the organization the key belongs to is used."}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"204":{"description":"Webhook deleted successfully."},"400":{"description":"Request is invalid."},"401":{"description":"Request authentication is required."},"403":{"description":"Request is not authorized."},"404":{"description":"Webhook not found."},"500":{"description":"Unexpected server error."}}}
+>
+  
+</StatusCodes>
+
+
+      

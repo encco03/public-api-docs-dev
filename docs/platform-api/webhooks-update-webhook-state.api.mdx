@@ -1,0 +1,78 @@
+---
+id: webhooks-update-webhook-state
+title: "Update webhook active state."
+description: "Enables or disables an existing webhook in the current organisation. Requires the Organisation header. Has side effects: events are/are not dispatched while in the new state."
+sidebar_label: "Update webhook active state."
+hide_title: true
+hide_table_of_contents: true
+api: eJztV21v2zYQ/iuE9qUFYjtJ0231PrlpumbAsCBNkAJBMNDSyWYjkRpJ2XEN//c9R8qWHDvJCuzLgBmII5P3xueO95yWSUYutaryyuhkmJxpOS7ICWNFplx8llrQg3Je6YmY03hqzL1QWvgpibS2lrSH+ERqyLOVvrikv2plockif3S2xJRkRrYvPkknnMpIUJ5T6t1Q0Ax24MvSAH9CG88BVNKnU8rEfKoKWjvVNBfOS0/95CAxFdlg+zxD+DcxPPdnXWUQaH5+ZmHIVtLKkjxZlwxvl4nGD+ioDFs2hgwb3tZ0kCgGA96n2NtGqLEpzj+we4fwSpkMlwk9yLIq2OD4OD3K38mT3tHxm5Pe2x9/+rn37lCOe2lGOS/xClT9omJp5y2ATVarg01EX3qjNDW19qdGO1NQL2L4bX3OJrwI5lbwuSwcdaN65OTxYc4zoK5yRVaYPIBrOq7EK09aav867LAXcl4oh3KgtPbIi5xIpZ3vi5spaWFK5bF6EMQnwHwuFwIhFU6MZXovvAk7ubLObzviZVnjG9Gkki3XDjFNUSYyTcmhlExfjC7OxT0tnChh15HOxJctaHrnmeBwgMsvKBkKdhtJTQo/7MHuIXkBVsWYCqMn7ImPCP9ZP1ndRXRx7vcmWzCijyslNRooed6SVVVw+LA6+OoY4OVuKsz4Kyqeq9Fy7XpFjneVG6VezagjOTbIvdRcGh2vt60ogvPKh5q73qn3yxg2tKO+q1BM0dfx4SH/21/X4WaJeH8y4eoAf14XxYLr/d86bba3OGP979lABiujtL+2xf790D06W9JaueCL4ql0e1SgE6/PP1F64hAomr3BzGRR7zvGozSy+lq4k8kmD59CdJdN2oLycyWCzFjijI383piafD6xa7b7y4uhh5YZkrWdmk0iOsF2I+vGseN1F4PO6TmCk31le9l2JaUBpuJby7JHT8t2Og03AKiuD9fovnnWD3MTmzBWfduonDx9o1g+RzuPom/3neJa00OFGuMbR3aG1kfWGtsPyDs0W6v8IpCWYc/HeLzj3uTlhLlsw3sM4kNPVqqXFipeidil6AHX1sFZpL5Quo8kN4XLGmwcVDk1WeTBdBr4E3w4TAaz40EzB7jBUmUr5sEQdTRe8yVNpt5XbjgYeKAGN32SbpGV0qZ9WYa+uj7WZ+4Z8Ua9J3C/HdXsZlODbGiHhX8lzbxPYmFq23LEPXp+7XhQaXO8ZulwX4IDrMSHj8aWElci+e3minMzfsb/99nYNMOXNA623HC6uZdetpxztp4ruhwRUsRjQG5CpM29OQPGH34fXZ6Ki0L6HH6YMzmzyE0E7qh/2D/cgZOZ1VJOGOZSEDSmv+7lxDjYTl6tj6rxAWIuCsHF4Zg9rBdzcK1AmWB0zHikEymGAB7jeB3jZEPksCl9IHmF0c/MtbBoZ27NMzIN3aoZijZ+uYtsVVhbWakpOQUPvcJMAjDPCA5UORmwXL9Ch0NuMKFMLF/TU1MYJDD54WP4YE8W/go3aCsKTlVlnC+l7kQZeXgzJsuQr3Za3UJ92bLpf2/ubqrWA5YBCkEFDqojPcc+cZvMjiG47hR4HKrQ5adAjbeXy7F0BN5YrXgZFW+5x91xI7KKMQjtpMGjnW6fBPFVA0D2WmxP6XuDXZO+bml4mOAx9kaEurrbTAnfGcj/Y/XzY/UTGYnIv/z2s0kWvzNFpdOIfe+K7bYSOzNqqwEnVPlnZbsceDG6Ov3EbaJ5DShNxkpWzvkFDN+hdkwohsBlYW2ZFFJPajlh2WiUP38DWr5dmQ==
+sidebar_class_name: "patch api-method"
+info_path: platform-api/easydmarc-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Update webhook active state."}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"patch"}
+  path={"/v2/webhooks/{id}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+```
+x-api-clients: true
+```
+
+
+
+Enables or disables an existing webhook in the current organisation. Requires the Organisation header. Has side effects: events are/are not dispatched while in the new state.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"id","required":true,"in":"path","description":"Webhook ID.","schema":{"example":"b2c1f9a4-1234-5678-90ab-cdef12345678","type":"string"}},{"name":"X-AccountConsole-OrganizationId","in":"header","required":false,"schema":{"type":"string"},"description":"Identifier of the organization (tenant) the request is executed against. When omitted, the gateway falls back to the first organization the authenticated user has access to. API keys may send X-Organization-Id instead; when they send neither, the organization the key belongs to is used."}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"required":true,"content":{"application/json":{"schema":{"type":"object","properties":{"isActive":{"type":"boolean"}},"required":["isActive"],"title":"UpdateWebhookStateRequest"}}}}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"Webhook state updated successfully.","content":{"application/json":{"schema":{"type":"object","properties":{"id":{"type":"string"},"name":{"type":"string"},"endpointUrl":{"type":"string"},"events":{"type":"array","items":{"type":"string"}},"headers":{"type":"array","items":{"type":"object","properties":{"key":{"type":"string"},"value":{"type":"string"}},"required":["key","value"],"title":"WebhookHeaderResponse"}},"isActive":{"type":"boolean"},"createdAt":{"type":"string"},"updatedAt":{"type":"string"},"organizationId":{"type":"string"}},"required":["id","name","endpointUrl","events","isActive","createdAt","updatedAt","organizationId"],"title":"WebhookResponse"}}}},"400":{"description":"Request is invalid."},"401":{"description":"Request authentication is required."},"403":{"description":"Request is not authorized."},"404":{"description":"Webhook not found."},"500":{"description":"Unexpected server error."}}}
+>
+  
+</StatusCodes>
+
+
+      

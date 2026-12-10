@@ -38,6 +38,8 @@ jobs:
           # Stage preview: https://testapi.easydmarc.am/openapi once the three bundles are on stage.
           EASYDMARC_OPENAPI_BASE_URL: ${{ vars.EASYDMARC_OPENAPI_BASE_URL }}
           EASYDMARC_DEV_API_SPEC_URL: ${{ vars.EASYDMARC_DEV_API_SPEC_URL }}
+          # testapi.easydmarc.am refuses GitHub's runners (403): keep the specs committed under specs/ then.
+          EASYDMARC_SPECS_FALLBACK: committed
 
       - name: Regenerate API docs from the published specs
         # clean first: the OpenAPI plugin never overwrites an existing sidebar, so new tag groups

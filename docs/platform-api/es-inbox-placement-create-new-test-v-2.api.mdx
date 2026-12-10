@@ -1,0 +1,72 @@
+---
+id: es-inbox-placement-create-new-test-v-2
+title: "Create an inbox placement test"
+description: "Creates a test in the `draft` status, with the `code` to put anywhere in the body of the test email. Get its seed addresses with `GET /inbox-placement/test-recipients/{id}`, start it with `POST /inbox-placement/{id}/start`, then send the test email to the seed addresses. An API key must name the workspace to create the test in, with `workspaceId` in the body or the query: without it the request is refused with 400."
+sidebar_label: "Create an inbox placement test"
+hide_title: true
+hide_table_of_contents: true
+api: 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
+sidebar_class_name: "post api-method"
+info_path: platform-api/easydmarc-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Create an inbox placement test"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v2/inbox-placement"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Creates a test in the `draft` status, with the `code` to put anywhere in the body of the test email. Get its seed addresses with `GET /inbox-placement/test-recipients/{id}`, start it with `POST /inbox-placement/{id}/start`, then send the test email to the seed addresses. An API key must name the workspace to create the test in, with `workspaceId` in the body or the query: without it the request is refused with 400.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"X-EasySender-OrganisationId","in":"header","description":"ID of the organisation the request acts in. An API key of a partner must send it: without it the request is refused with 403. A key that belongs to one organisation may leave it out, and is refused with 403 when it names another organisation.","required":false,"schema":{"type":"string"}},{"name":"X-EasySender-WorkspaceId","in":"header","description":"Scopes the request to the specified workspace within the organisation.","required":false,"schema":{"type":"string"},"x-internal":true},{"name":"x-request-source","in":"header","description":"Product the request is made from: `easysender` or `platform` (case-insensitive). Operations that keep the data of each product apart require it and answer 400 without it. An API key needs none: its requests are always `platform`, whatever it sends.","required":false,"schema":{"type":"string","enum":["easysender","platform"]},"x-internal":true},{"name":"workspaceIds","required":false,"in":"query","description":"Scopes the request to workspaces within the organisation.","schema":{"type":"array","items":{"type":"string"}}},{"name":"workspaceId","required":false,"in":"query","description":"Scopes the request to a workspace within the organisation.","schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"required":true,"content":{"application/json":{"schema":{"type":"object","properties":{"testName":{"type":"string","description":"Name of the test."},"providers":{"type":"object","additionalProperties":{"type":"number"},"example":{"3f1c2a9e-6b1d-4c1e-9a7b-2d4e5f6a7b8c":2},"description":"Number of seed addresses to use from each mailbox provider, keyed by provider ID. They are picked at random from the provider's active addresses, so a number cannot exceed the provider's `limit` from `POST /inbox-placement/recipient-list`. When neither this nor `weightId` is given, the test uses every active seed address."},"weightId":{"type":"string","format":"uuid","description":"ID of a weight: the result is also weighted by the share of each mailbox provider in it. Without `providers`, the test uses every active seed address of the weight's providers."},"includeEmailInvestigation":{"type":"boolean","description":"Whether you will also send the test email to Email Investigation for a full analysis. Unless it is `false`, the response includes `emailInvestigationPrefix`."},"workspaceId":{"type":"string","description":"ID of the workspace to create the test in."}},"required":["testName"],"title":"InboxPlacementTestCreationRequest_3"}}}}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"201":{"description":"The created test.","content":{"application/json":{"schema":{"type":"object","properties":{"id":{"type":"string","format":"uuid","description":"ID of the test."},"workspaceId":{"type":"string","description":"ID of the workspace the test belongs to."},"testType":{"description":"Type of the test: `manual` (one run) or `recurring` (runs on a schedule).","allOf":[{"type":"string","enum":["manual","recurring"],"description":"Type of the test: `manual` (one run) or `recurring` (runs on a schedule).","title":"InboxPlacementTestType_3"}]},"name":{"type":"string","description":"Name of the test."},"code":{"type":"string","description":"Code of the test. For a `manual` test, put it in the body of the test email: it is how received emails are matched to the test."},"sender":{"type":"string","description":"From address of the received test email. Absent until an email is received."},"status":{"description":"Status of the test: `draft` until it is started, `processing` while it waits for the test email, then `completed`, or `not_received` when no seed address received the email.","allOf":[{"type":"string","enum":["processing","completed","not_received","draft"],"description":"Status of the test: `draft` until it is started, `processing` while it waits for the test email, then `completed`, or `not_received` when no seed address received the email.","title":"InboxPlacementStatus_3"}]},"targets":{"description":"Seed mailboxes to send the test email to. Not included in search results.","type":"array","items":{"type":"object","properties":{"recipient":{"description":"Seed mailbox.","allOf":[{"type":"object","properties":{"emailAddress":{"type":"string","description":"Seed address to send the test email to."}},"required":["emailAddress"],"title":"InboxPlacementTestTargetRecipient"}]}},"required":["recipient"],"title":"InboxPlacementTestTarget"}},"attributes":{"nullable":true,"description":"Details of the test email, or `null` when the test has none yet.","type":"object","allOf":[{"type":"object","properties":{"htmlContent":{"type":"string","description":"HTML body of the test email, from the first copy received."},"imageBase64":{"type":"string","description":"Screenshot of the HTML body, as a Base64-encoded image."},"emailInvestigationReportId":{"type":"string","description":"ID of the Email Investigation report of the test email."},"includeEmailInvestigation":{"type":"boolean","description":"The `includeEmailInvestigation` value the test was created with, when given."}},"title":"InboxPlacementTestAttributes_3"}]},"statistics":{"description":"Progress and placement counts of the test.","allOf":[{"type":"object","properties":{"total":{"type":"number","description":"Total number of assessment targets"},"awaiting":{"type":"number","description":"Number of targets awaiting results"},"received":{"description":"Received message statistics","allOf":[{"type":"object","properties":{"total":{"type":"number","description":"Total received count"},"placement":{"description":"Placement breakdown of received messages","allOf":[{"type":"object","properties":{"inbox":{"type":"number","description":"Count of messages delivered to inbox"},"spam":{"type":"number","description":"Count of messages delivered to spam"}},"title":"InboxPlacementAssessmentStatisticsReceivedPlacement_3"}]}},"title":"InboxPlacementAssessmentStatisticsReceived_3"}]},"notReceived":{"type":"number","description":"Number of targets not received"},"weightedInbox":{"type":"number","description":"Weighted percentage of targets delivered to inbox"},"weightedSpam":{"type":"number","description":"Weighted percentage of targets delivered to spam"},"weightedMissing":{"type":"number","description":"Weighted percentage of targets that never received the message"}},"required":["total"],"title":"InboxPlacementAssessmentStatistics_3"}]},"emailInvestigationPrefix":{"type":"string","description":"Local part of the Email Investigation address to send the test email to as well. Returned when a test is created with `includeEmailInvestigation` not set to `false`."},"started":{"format":"date-time","type":"string","description":"When the test was started."},"stop":{"format":"date-time","type":"string","description":"When the test stops waiting for the test email."},"created":{"format":"date-time","type":"string","description":"When the test was created."},"updated":{"format":"date-time","type":"string","description":"When the test was last updated."},"ptrGroup":{"type":"string","description":"Domain of the reverse DNS (PTR) name of the IP address that sent the test email, such as `amazonses.com`."}},"required":["id","testType","name","code","status","attributes","created","updated"],"title":"InboxPlacementTest_3"}}}},"400":{"description":"Request is invalid, or an API key named no workspace."},"401":{"description":"Request authentication is required."},"403":{"description":"Request is not authorized."}}}
+>
+  
+</StatusCodes>
+
+
+      

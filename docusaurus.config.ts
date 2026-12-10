@@ -208,10 +208,10 @@ const config: Config = {
           title: 'API Reference',
           items: [
             { label: 'Getting Started', to: '/platform-api/easydmarc-platform-api' },
-            { label: 'DNS Lookup', to: '/platform-api/dns-lookup-for-a' },
-            { label: 'Aggregate Reports', to: '/platform-api/get-report-raw-data' },
+            { label: 'DNS Lookup', to: '/previous-platform-api/dns-lookup-for-a' },
+            { label: 'Aggregate Reports', to: '/platform-api/domain-reports' },
             { label: 'Organizations', to: '/partner-api/create-organization' },
-            { label: 'Authentication', to: '/platform-api/create-magic-link' },
+            { label: 'Authentication', to: '/previous-platform-api/create-magic-link' },
           ],
         },
         {

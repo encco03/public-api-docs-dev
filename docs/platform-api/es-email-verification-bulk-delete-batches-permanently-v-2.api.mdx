@@ -1,0 +1,72 @@
+---
+id: es-email-verification-bulk-delete-batches-permanently-v-2
+title: "Delete email lists permanently"
+description: "Permanently deletes the given email lists with all of their verification results. Only lists whose `status` is `ready` are deleted: IDs of lists that are not found or not `ready` are skipped. A deleted list cannot be restored."
+sidebar_label: "Delete email lists permanently"
+hide_title: true
+hide_table_of_contents: true
+api: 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
+sidebar_class_name: "delete api-method"
+info_path: platform-api/easydmarc-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Delete email lists permanently"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"delete"}
+  path={"/v2/email-verification/batches/bulk"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Permanently deletes the given email lists with all of their verification results. Only lists whose `status` is `ready` are deleted: IDs of lists that are not found or not `ready` are skipped. A deleted list cannot be restored.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"X-EasySender-OrganisationId","in":"header","description":"ID of the organisation the request acts in. An API key of a partner must send it: without it the request is refused with 403. A key that belongs to one organisation may leave it out, and is refused with 403 when it names another organisation.","required":false,"schema":{"type":"string"}},{"name":"X-EasySender-WorkspaceId","in":"header","description":"Scopes the request to the specified workspace within the organisation.","required":false,"schema":{"type":"string"},"x-internal":true},{"name":"x-request-source","in":"header","description":"Product the request is made from: `easysender` or `platform` (case-insensitive). Operations that keep the data of each product apart require it and answer 400 without it. An API key needs none: its requests are always `platform`, whatever it sends.","required":false,"schema":{"type":"string","enum":["easysender","platform"]},"x-internal":true},{"name":"workspaceIds","required":false,"in":"query","description":"Scopes the request to workspaces within the organisation.","schema":{"type":"array","items":{"type":"string"}}},{"name":"workspaceId","required":false,"in":"query","description":"Scopes the request to a workspace within the organisation.","schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"required":true,"description":"IDs of the email lists to delete.","content":{"application/json":{"schema":{"type":"object","properties":{"ids":{"uniqueItems":true,"description":"IDs of the email lists or of the verifications, depending on the operation. Each ID may appear only once.","type":"array","items":{"type":"string","format":"uuid"}}},"required":["ids"],"title":"EmailVerificationFilteredByIdsRequestGateway_3"}}}}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"The `ready` lists among the given IDs were deleted. The response has no body."},"400":{"description":"Request is invalid."},"401":{"description":"Request authentication is required."},"403":{"description":"Request is not authorized."},"429":{"description":"Too many requests. Retry after the number of seconds in the `Retry-After` header."}}}
+>
+  
+</StatusCodes>
+
+
+      

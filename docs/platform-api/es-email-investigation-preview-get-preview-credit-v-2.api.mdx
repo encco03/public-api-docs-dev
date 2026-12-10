@@ -1,0 +1,72 @@
+---
+id: es-email-investigation-preview-get-preview-credit-v-2
+title: "Get Email Preview credits"
+description: "Returns the number of Email Previews the organisation has left. `null` means the plan does not include Email Preview; `0` means none are left."
+sidebar_label: "Get Email Preview credits"
+hide_title: true
+hide_table_of_contents: true
+api: eJzNVcFu4zYQ/ZUBe3UsN4te0pM3TbIpUMDYetHDYuGMqLHNDUVqScqJK/jfd4aSEysJtmhP9SVSxJl58+bNY6cqijqYJhnv1IX6SKkNLkLaEri2LimAX8NVjcbCItDO0EP/0YcNOhNR4mCLESyt0xTuXGvtHdSEQ5LGooPKUwTnExinbVvROOGvcDc7hjjvCDBQn05NlG8o5CK3FcOjuCIJXRm3o5jMJn9aNX2i1YbS07MOVJm02p1zkgYD1pQoRHXx+ctEBYqNd5H4tVPns5n8GfOwHPXfHDsXVBPufehTAGrvErkkKbBprNEZUvE1Sp5ORb1lxPKU9g1x5j6rOvBvon6Znb9du0cPJTJ9ml99a6vMYEkQCKsp8KTCHixyV/8Fhi+/kk7CTRCKk+nJ4NxDxHAupmDchs+NMX5yFQW7509AITAhNcWIG+KZYwKNbaSKn00EetTUR3G/MWFq46Wv6DUjL0t8WC4X0Adw/xzB8TzEN5vAitniMLSLk3ZSaOll1utAdLb2oQbJVWFCwBi9NkxkBQ8mbbNsT1AfRC/fWsMTYfWctsBKSiZZQTJvzNUxZPUuT1faJd0Gk/Yc16mSWNdBBHiQQNyIGFW/Cbencpa8DG7rRfEs6SzgtOWXYndeZP2fjfRfDPosetUoKRx2vdo71QbLoduUmnhRFInDsDFTnvO+qjHoKdZKAB2x/ilK6cXwPiOet1L7iXNJ9GpWN+RkTQn2vg2AWrMaIPl7ctBGEQlyEpYny1LQ5RIcNlAyGR6ueSzIEla//7WUaZc/qP/vcjytwD9FTEZlZIbGrX0uP0z6ion77Y/5x0tY8PJlJc0XtxwohPds/DydTWevOOJTvLprCiQbzYGDh/6dZxiBfTS7Lj3Ac41mqDGFubUgMoiyEyH1UmVBALoqO6ZGa48SZs+Vcve07xdSDNokrvHgIHhL8WgZqLNlOKxHvfHXsWye5aJ9Lbw+nlm/ycT84GBh6k0h56ZN9pAS9f0m+NZVl956nor66Tr/ZIVtWtJjGqEQ/hsfU43uBOUNpfEFMrhlfEl59+yK/7+LbdBZ4p4LzmWyP2Yuu2HdP6t8eb2x8Nm2cwkZY7/0vMJbpkrCuq7ESJ+CPRzk399aCvv+4tthMFiKjtmFOIBvkmxJnWKpiEa1eJiIGW0r8F7dJYdTc7q5ko3B8YK+WK+cffiEbn+Sm2HmE0vxCYY6GUBk3+BCbKHfAdlS/34=
+sidebar_class_name: "get api-method"
+info_path: platform-api/easydmarc-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get Email Preview credits"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/v2/email-investigation/preview/credit"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the number of Email Previews the organisation has left. `null` means the plan does not include Email Preview; `0` means none are left.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"The number of previews left, or `null`.","content":{"application/json":{"schema":{"type":"number"}}}},"502":{"description":"The credit balance could not be read. Retry later.","content":{"application/json":{"schema":{"type":"object","properties":{"reason":{"type":"string","description":"Underlying error message that caused this exception"},"statusCode":{"type":"number","description":"HTTP status code"},"meta":{"type":"object","additionalProperties":true,"description":"Free-form metadata associated with the exception"}},"required":["statusCode"],"title":"ApiException_3"}}}}}}
+>
+  
+</StatusCodes>
+
+
+      

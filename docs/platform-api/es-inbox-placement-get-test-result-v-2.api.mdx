@@ -1,0 +1,72 @@
+---
+id: es-inbox-placement-get-test-result-v-2
+title: "Get the results of an inbox placement test"
+description: "Returns where the test email landed at each seed address (inbox, spam or missing), grouped by provider, with the totals of the test."
+sidebar_label: "Get the results of an inbox placement test"
+hide_title: true
+hide_table_of_contents: true
+api: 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
+sidebar_class_name: "get api-method"
+info_path: platform-api/easydmarc-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get the results of an inbox placement test"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/v2/inbox-placement/{id}/result"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns where the test email landed at each seed address (inbox, spam or missing), grouped by provider, with the totals of the test.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"id","required":true,"in":"path","description":"ID of the test.","schema":{"type":"string"}},{"name":"X-EasySender-OrganisationId","in":"header","description":"ID of the organisation the request acts in. An API key of a partner must send it: without it the request is refused with 403. A key that belongs to one organisation may leave it out, and is refused with 403 when it names another organisation.","required":false,"schema":{"type":"string"}},{"name":"X-EasySender-WorkspaceId","in":"header","description":"Scopes the request to the specified workspace within the organisation.","required":false,"schema":{"type":"string"},"x-internal":true},{"name":"x-request-source","in":"header","description":"Product the request is made from: `easysender` or `platform` (case-insensitive). Operations that keep the data of each product apart require it and answer 400 without it. An API key needs none: its requests are always `platform`, whatever it sends.","required":false,"schema":{"type":"string","enum":["easysender","platform"]},"x-internal":true},{"name":"workspaceIds","required":false,"in":"query","description":"Scopes the request to workspaces within the organisation.","schema":{"type":"array","items":{"type":"string"}}},{"name":"workspaceId","required":false,"in":"query","description":"Scopes the request to a workspace within the organisation.","schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"The results of the test.","content":{"application/json":{"schema":{"type":"object","properties":{"id":{"type":"string","format":"uuid","description":"ID of the test."},"workspaceId":{"type":"string","description":"ID of the workspace the test belongs to."},"name":{"type":"string","description":"Name of the test."},"totalCount":{"type":"number","description":"Number of seed addresses in the test."},"status":{"description":"Status of the test: `draft` until it is started, `processing` while it waits for the test email, then `completed`, or `not_received` when no seed address received the email.","allOf":[{"type":"string","enum":["processing","completed","not_received","draft"],"description":"Status of the test: `draft` until it is started, `processing` while it waits for the test email, then `completed`, or `not_received` when no seed address received the email.","title":"InboxPlacementStatus_3"}]},"attributes":{"nullable":true,"description":"Details of the test email, or `null` when the test has none yet.","type":"object","allOf":[{"type":"object","properties":{"htmlContent":{"type":"string","description":"HTML body of the test email, from the first copy received."},"imageBase64":{"type":"string","description":"Screenshot of the HTML body, as a Base64-encoded image."},"emailInvestigationReportId":{"type":"string","description":"ID of the Email Investigation report of the test email."},"includeEmailInvestigation":{"type":"boolean","description":"The `includeEmailInvestigation` value the test was created with, when given."}},"title":"InboxPlacementTestAttributes_3"}]},"startDate":{"format":"date-time","type":"string","description":"When the test was started. Absent until then."},"created":{"format":"date-time","type":"string","description":"When the test was created."},"testType":{"description":"Type of the test: `manual` (one run) or `recurring` (runs on a schedule).","allOf":[{"type":"string","enum":["manual","recurring"],"description":"Type of the test: `manual` (one run) or `recurring` (runs on a schedule).","title":"InboxPlacementTestType_3"}]},"fromAddress":{"type":"string","format":"email","description":"From address of the received test email. Absent until an email is received."},"ptrGroup":{"type":"string","description":"Domain of the reverse DNS (PTR) name of the IP address that sent the test email, such as `amazonses.com`."},"result":{"description":"Results per mailbox provider.","type":"array","items":{"type":"object","properties":{"provider":{"description":"Mailbox provider and its placement counts.","allOf":[{"type":"object","properties":{"id":{"type":"string","format":"uuid","description":"ID of the mailbox provider."},"name":{"type":"string","description":"Name of the mailbox provider."},"country":{"description":"Country of the mailbox provider.","allOf":[{"type":"object","properties":{"code":{"type":"string","description":"Country code."},"name":{"type":"string","description":"Country name."}},"required":["code","name"],"title":"InboxPlacementProviderCountry_3"}]},"region":{"type":"string","description":"Region the mailbox provider serves."},"segment":{"description":"Audience of the mailbox provider: `B2C` (consumers) or `B2B` (businesses).","allOf":[{"type":"string","enum":["B2C","B2B"],"description":"Audience of the mailbox provider: `B2C` (consumers) or `B2B` (businesses).","title":"InboxPlacementProviderSegment_3"}]},"statistics":{"description":"Number of this provider's seed addresses per placement.","allOf":[{"type":"object","properties":{"inbox":{"type":"number","description":"The email landed in the inbox."},"spam":{"type":"number","description":"The email landed in spam."},"missing":{"type":"number","description":"The email was not received."}},"required":["inbox","spam","missing"],"title":"InboxPlacementTestStatistics_3"}]},"mtrMs":{"type":"number","description":"Average time from sending to receipt of the test email at this provider, in milliseconds."},"weight":{"type":"number","description":"Share of this provider in the weight (`audienceList`), in percent. Only for tests created with a weight."}},"required":["id","name","region","segment","statistics"],"title":"InboxPlacementTestProviderOverview_3"}]},"recipients":{"description":"Result for each of this provider's seed addresses.","type":"array","items":{"type":"object","properties":{"deliveredTo":{"description":"Where the test email landed: `inbox`, `spam`, or `missing` while it has not been received.","allOf":[{"type":"string","enum":["inbox","spam","missing"],"description":"Where the test email landed: `inbox`, `spam`, or `missing` while it has not been received.","title":"InboxPlacementRecipientDeliveredStatus_3"}]},"senderIp":{"type":"string","nullable":true,"description":"IP address the test email was sent from, or `null` until it is received."},"received":{"format":"date-time","type":"string","nullable":true,"description":"When the test email was received, or `null` until then."},"headerContent":{"type":"string","nullable":true,"description":"Headers of the received test email, one `Name: value` per line, or `null` until it is received."},"emailAddress":{"type":"string","description":"Seed address."},"mtrMs":{"type":"number","description":"Time from sending to receipt of the test email, in milliseconds."},"attributes":{"type":"object","additionalProperties":true,"nullable":true,"description":"What the mailbox provider reported about the received email, such as its folder, labels or categories. The keys depend on the provider."}},"required":["deliveredTo","senderIp","received","headerContent","emailAddress"],"title":"InboxPlacementTestRecipientOverview_3"}}},"required":["provider","recipients"],"title":"InboxPlacementTestResult_3"}},"totalStatisticsPercentages":{"description":"Percentage of the seed addresses per placement, from 0 to 100.","allOf":[{"type":"object","properties":{"inbox":{"type":"number","description":"The email landed in the inbox."},"spam":{"type":"number","description":"The email landed in spam."},"missing":{"type":"number","description":"The email was not received."}},"required":["inbox","spam","missing"],"title":"InboxPlacementTestStatistics_3"}]},"totalStatistics":{"description":"Number of seed addresses per placement.","allOf":[{"type":"object","properties":{"inbox":{"type":"number","description":"The email landed in the inbox."},"spam":{"type":"number","description":"The email landed in spam."},"missing":{"type":"number","description":"The email was not received."}},"required":["inbox","spam","missing"],"title":"InboxPlacementTestStatistics_3"}]},"totalStatisticsWeightedPercentages":{"description":"Percentage per placement, from 0 to 100, with each provider counted by its share in the weight (`audienceList`). Only for tests created with a weight.","allOf":[{"type":"object","properties":{"inbox":{"type":"number","description":"The email landed in the inbox."},"spam":{"type":"number","description":"The email landed in spam."},"missing":{"type":"number","description":"The email was not received."}},"required":["inbox","spam","missing"],"title":"InboxPlacementTestStatistics_3"}]},"audienceList":{"type":"string","description":"Name of the weight the test was created with: the share of each mailbox provider in your audience. Only for tests created with one."}},"required":["id","name","totalCount","status","attributes","created","testType"],"title":"InboxPlacementTestOverview_3"}}}},"400":{"description":"Request is invalid."},"401":{"description":"Request authentication is required."},"403":{"description":"Request is not authorized."},"404":{"description":"No test with this ID exists."}}}
+>
+  
+</StatusCodes>
+
+
+      

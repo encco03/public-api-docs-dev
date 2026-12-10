@@ -1,0 +1,72 @@
+---
+id: es-inbox-placement-download-pdf-v-2
+title: "Download PDF Inbox Placement Test Result."
+description: "Download PDF Inbox Placement Test Result."
+sidebar_label: "Download PDF Inbox Placement Test Result."
+hide_title: true
+hide_table_of_contents: true
+api: eJzlV9tu2zgQ/RWC+9ICvjXNk9/SpilSYNEgySILFEE8lsY2EYrUkpQd1/C/7wwl2VZ8Sdz0rQGMyCZneHjmzEULmaJPnMqDskb25bmdGW0hFVfnF+LSDO2TuNKQYIYmiFv0QVyjL3ToyJa0OTpgu8uULNE/KN7/kNf7H9LK2UOejh6mJ2SSg4MMAzov+z8W0tAXMlUpLTn8r1AOyVVwBbakYjg5hAmtNTHeTlAMVDoQdiQGEeMKIiMciGDFEMXIFiYVQB8fwAVMGbNPJpiB7C9kmOd8tg9OmbFcLlsrOP+2v4Cf36BJ0bW/uzEY5et7VrgmCLS4hezynDEFwmc3zOIPfD2mD5LghTIdcWbE2dWleMQ524AgaoJBJ7KCdnk6XKjQFzMVJrYI9Nzwojw9jgqPadwhTnsfyWN0FiYQ6PramrFnJqx5hiaDudAIU2Sn5LsVOdrhUcwmaHgT8+JplyUIruGs0wjcCLTHX+D4zrpHn1MIXyT4JiHR+QYVdEX+6nNM1Egx/NpbvIgyW/E4DnRLPrWVIcka0KU2N67x1K5gtL0tXIIvwL9yNi2SrVBmtFmMnM36YoBEi4+0kL6dGFA2hZF12UC8S8AjQaFVr4Ka4vuO+F6noC/j/oiYR+8pBGBdISQTkVfHAmtMVFfnwEJMED+jqJ72ehtia8jTIKZeGBJSn5Z8jZwUQV5Az2DuN3C2SDYQcEo+VSlkfxThLYmmyKg8yDUVXDkq//L+cERmay35XcfG8BB+N3+luFYO/SE9bd0GnAM+QgXM/K5c2I35t0CG1+XA/jy9ZxQ+J1lhxH7S6/G/Z2cXCZHiR4UWddcga3acWIqOCWwCea5VEo/s2iQgJUpwCBmv7VcABxrIXg6VAbr2kumSp7tQXK/TSJkpaEVlPu79sH8vFESHCRWusvSVnFe2Hw+eQ3UwurBO/YwmZOMxKZwK89jWhkiZ4ejxnpkMMOZuJ591U0lL1AonlpvnGEPsjtTt+rI7PenGVtpetdLuQqXLLrXRbt1TOX7opnUnLZzmshNC7vvdbiCkkKsOZ1CagUs6xDhjqWHeMPVlbD9FsGcFH72KBDvaEttXNFxtUMyp1lEj4+iT3B6pSRSeArfBa60u9lWx0aoeLurYfru7ZbaHB84/zsdKUy9ZtBrHcPiUGdl4vAqaF7g5nf99dv2Z4xXrDldDMmTCSzY+dHqd3hZHXDOpj6JDk/AIUrfLn1WVrqYBgzOxPqOubVR1tRasAl/OLGUrJj2UlZrKbQJa1y0a1iU6Fv8J+FifSSHCWY2+zkWaOfhyVbVZnUurTdms5ZLYrOx82o4jMQc2dlU27vK+Th6TdwjJ49jx8PXZaktRkX9dxD9aA00j2lNooGD+c+tDBmYD5TGDaCMEi3X5OcpJJYlA8LoUECq6y4qfRZWYP2ScYZ+lJv3SjwMsZSdjqfOTsm1Ct2KzxWJIrfsfp5dL/rks5Zy1KVXjod4o9Xtv8pbetPNmpJrtbkn1s+CtkpvTW8G9sgu9Dl0D3D1/cYrRHUnju+uq0L8Xb3mL2Im5bvxmvgm2vgtJZMmjSzUZHgf7j3yvOCCMw29ov1XFv/Bu8Vrgd3vkfRTqP/iV4gDPO97LGvyWu85ohMnDxtreaXW5Oax9/cIjBDQnlmfzRkzwnRWBmkHcccuDEzWEGnIcpLhGLJf/A9urHmo=
+sidebar_class_name: "get api-method"
+info_path: platform-api/easydmarc-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Download PDF Inbox Placement Test Result."}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/v2/inbox-placement/{id}/pdf/download"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Download PDF Inbox Placement Test Result.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"id","required":true,"in":"path","description":"The `id` of `InboxPlacementTest` to be found and started.","schema":{"type":"string"}},{"name":"X-EasySender-OrganisationId","in":"header","description":"ID of the organisation the request acts in. An API key of a partner must send it: without it the request is refused with 403. A key that belongs to one organisation may leave it out, and is refused with 403 when it names another organisation.","required":false,"schema":{"type":"string"}},{"name":"X-EasySender-WorkspaceId","in":"header","description":"Scopes the request to the specified workspace within the organisation.","required":false,"schema":{"type":"string"},"x-internal":true},{"name":"x-request-source","in":"header","description":"Product the request is made from: `easysender` or `platform` (case-insensitive). Operations that keep the data of each product apart require it and answer 400 without it. An API key needs none: its requests are always `platform`, whatever it sends.","required":false,"schema":{"type":"string","enum":["easysender","platform"]},"x-internal":true},{"name":"workspaceIds","required":false,"in":"query","description":"Scopes the request to workspaces within the organisation.","schema":{"type":"array","items":{"type":"string"}}},{"name":"workspaceId","required":false,"in":"query","description":"Scopes the request to a workspace within the organisation.","schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"Successful Downloading.","content":{"application/octet-stream":{"schema":{"type":"string","format":"binary"}}}},"400":{"description":"Request is invalid."},"401":{"description":"Request authentication is required."},"403":{"description":"Request is not authorized."}}}
+>
+  
+</StatusCodes>
+
+
+      

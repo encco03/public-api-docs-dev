@@ -1,0 +1,72 @@
+---
+id: es-inbox-placement-calculate-available-credit-v-2
+title: "Get inbox placement credits"
+description: "Returns the number of inbox placement credits the organisation has left. Each test uses one credit."
+sidebar_label: "Get inbox placement credits"
+hide_title: true
+hide_table_of_contents: true
+api: eJzlV99v2zgM/lcE3csdkF/r+pS33NYVPeCwou2hBwxFythMrKss+SQ5aRbkfx8p20ncpGl7G+5lfWkcS+THj+RHZiVT9IlTRVDWyKG8wlA640XIUJgyn6ATdiqUmdhHUWhIMEcTROIwVaE6Zd0MjPLABkQGXmichp44gyQTAX0QpUcvrMH6Vk92pC3QxQsXKflEP44OxhsH4wR0UmoIOIY5KA0TjePq+nh+QgYKcJBjQOfl8MtKGnogQ393z8Avr9Gk6Lqfd3CRm45UHF+GQC/pqR32xUcOcy8c/sLhvyWHAQkFrExPjIwYXV6IB1zyHRCEJRjiKS/plCfnQoWhWKiQ2TLQ55YV5enjlChJ4wlxOnhPFqOxkEEQE9TWzIhZGylroclhSeTCHNko2e4IYGf7FsUiQ8OHmBdPpyxBcC1jnAXGpIhUOZyC9tiRPskwBzlcybAsmFAfnDIzuV53DnN8a92DLyhpLxJ8nVDOfYsKCpEffYGJmiqG31iLgSizl4+3ge7Ix64yVCMGtBwGV+JOGI/dGkbX29Il+AL8S2fTMtlLZU6HxdTZfCjukWjxkZZ7Ai3uqZjD1Lr8XvyagEeCQm+9CmqOv/XE56YDfJX3B8QiWk8hANcVcv8UtVvgGhN16JxYTjwYv6Csng4GO8XWKk+DmHphqJCGgtu1Rk4VQVZAL2Dpd3B2qGyo4+ZkU1WF7N9EeEciKQb1o9xSwa1a25d3xzOy2NaSP+Q2pofwu+Uri2tj0B+rp71owDlgFypg7g/1wmHMPwQyvK4Hnu/TO0bhCyorjNhPBgP+1/Z909L2RsujbJPxxFKGTOBrUBRaJdFt/x/Pd1f7vitLzAvl9/SQv6ttwygzB63Snoxn3z1/FkoK3ITaeyVyFbv13fdH/ZDiRRPWqa/xCt3xmJROhWWcGBOkHnD08Y45CzDjQSIv4py7bMaQpFc0ZTLLU2qGIQ6ekNFDf37SjzOru5lZ/YpITg+6eTOZSqdZVUIo/LDf53kIhepxg6Q5uKQHuWQADbZrZrdK3e8R4ahkfxuy2dBeLZ2jYTFBsSQpozlFFc8D5IFmQOmpLnbIbIqHbdUUdOoPn6hHgdIu/7i9YYonR/y/zcambF660Wm54ZwpM7XRvQqaX/Ds+fjn6OoDJynKCosdXWTCKzbe9Qa9wR5HLIk0JtGhod6ii3VTfa1FuB72Bhdi66ORLhJVrQWn3gtKIElxnLRUBJUQk5rSwqKbCQxbBY7azksRd5hdGOGsRt+0Ga0UHFwtJhu/9LZdNttySWxeDTZtZ5GYIwf7Kp/1+VyviOo8geRh5mxp0g9WW8qK/OVT/KN3oMMNPoYWCua/sD7kYHZQnmN4bh18SvpqqyX/015Zl0+gUPpklfR3XXO5qjv3i4z745Pe5XxU3Uu9mFHMfHC1mtDc/svp9Zq/rnScezolVLSQbnX+2ai/ZzAdjIVqan9UkqSWfFTyZPpecK8cQa9D1wJ3xw9OMbqou51m2Xobpz/lqn6E7uM/en5obfyHdf21wG+fKZo3of6Jt/QjPB/4qdPitzo1orWhCDvv9pa/9e42dH7G4xra28GT2R4bu9mqzXLHNklrPHHDSwrJawM1Li3kiHbJb6LXzRU=
+sidebar_class_name: "get api-method"
+info_path: platform-api/easydmarc-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get inbox placement credits"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/v2/inbox-placement/credit"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the number of inbox placement credits the organisation has left. Each test uses one credit.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"X-EasySender-OrganisationId","in":"header","description":"ID of the organisation the request acts in. An API key of a partner must send it: without it the request is refused with 403. A key that belongs to one organisation may leave it out, and is refused with 403 when it names another organisation.","required":false,"schema":{"type":"string"}},{"name":"X-EasySender-WorkspaceId","in":"header","description":"Scopes the request to the specified workspace within the organisation.","required":false,"schema":{"type":"string"},"x-internal":true},{"name":"x-request-source","in":"header","description":"Product the request is made from: `easysender` or `platform` (case-insensitive). Operations that keep the data of each product apart require it and answer 400 without it. An API key needs none: its requests are always `platform`, whatever it sends.","required":false,"schema":{"type":"string","enum":["easysender","platform"]},"x-internal":true},{"name":"workspaceIds","required":false,"in":"query","description":"Scopes the request to workspaces within the organisation.","schema":{"type":"array","items":{"type":"string"}}},{"name":"workspaceId","required":false,"in":"query","description":"Scopes the request to a workspace within the organisation.","schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"The number of credits left.","content":{"application/json":{"schema":{"type":"number"}}}},"400":{"description":"Request is invalid."},"401":{"description":"Request authentication is required."},"403":{"description":"Request is not authorized."}}}
+>
+  
+</StatusCodes>
+
+
+      

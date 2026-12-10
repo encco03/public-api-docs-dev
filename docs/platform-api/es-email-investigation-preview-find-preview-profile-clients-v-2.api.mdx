@@ -1,0 +1,72 @@
+---
+id: es-email-investigation-preview-find-preview-profile-clients-v-2
+title: "List the clients of an Email Preview profile"
+description: "Returns the clients of a profile, in the profile's order. A client that is no longer offered is returned with its `id` only."
+sidebar_label: "List the clients of an Email Preview profile"
+hide_title: true
+hide_table_of_contents: true
+api: eJzFVk1v4zYQ/SuEeugu4NjeNCffvPlqii5qpF4URRA4Y2kscUORWpJyohr+750hpUR2nKTtpblEMufzzZsnbpIMXWpl5aXRySS5Rl9b7YQvUKRKovZOmJUAUVmzkgoHQupw2L7/SMc2QzsU09aeTsEL6YQ2Qhmdo6UAK7SY8Y82xKfnB+kLISn6nczuhNGqGSaDxFRogUu5yqgYdAssQaqF1Gt0XubhaFFZXEt8WKykzp5e2noWbdGL9TGFq8BCiR6tSyY3m0TTC4WVGR1Z/F5LKiqZeFvjIJHcfQW+oLNdSK7OGIFez1yoSwsqLZlskpWxJXiyq+sQ2DcVJ3HeSp0n2+0t53KV0Q4d2x+Px/xvN8d8F+69ZKnRno7YDapKyTTgMPrm2HfTq6XNDdZCQ37SY+l6v5vlN0w942IZaC9jRVT2s01b9+sgxDKHyZZMpKsUNBHW9yKc0ZxSFGw8EASawEcoK4Xi7pJnLKZVJWbyEZU4uQvRY6L3A59G2q2glKp5LXQMadz74X6LFNS5cI0jAPciTnVmjczEp7H4cAb2XnwxGX68G4rTdnyB/hY1LQXvSsY2JdkIB41wRhS0CrE/8Jgb2/yDDlvLAyNYWvPg0L4f43M07PkLW9OiSx0bfMBlx0AKvO0vyA0zhGjspVec4ZxBveqv5CwuYYRg8RP5bznEyfjkJdX/NLUoYI2sD+3ydlyPouAL0omrs/9C/FcIbhFaj7cx+spDUw3PHq0lUEp0DnKMM02hdiRcoTx8TDF6UZvOg6/dKc24l0LX5ZLmsp/i5/l8JqKDSNmD/EmhDjYBWSbZDdSs106Uq92oFxbxiIVIcKwMPAhwzqSSiJN1qGK/6r0B91roDXpayfPO5XmqDtPaSt8ESV0iWKbfzS0LnYeclTYyROxQhONScYVhYc8xDInVdpKM1sejIPNHOzI/askxasnhRhuZbUctR1mC0a47Za+tokiF95WbjEaeokAlhzT2JivBpkMoE66vK/13Jk7kxufQwLTmUp5GwIFejO4SNSsDisbUVkCaEjmEN/eoRe2YM0BBqDZiafeB4FgtQoP24aL7XPzyxzws8Bv5/12Mp414z2Owk4ZHKvXKhPTdhhNwZ1+m16dipsAHYk1nV+TIgEc0Pg3Hw/ELjMiKtI+/9pq0nnXF2By0/CuMlL5t8fKgaeefc1RtDrpDKCWYFY5XxPrIXOKHAJ0J6oN2UKmO0aC5KHGPTdzPAly4UJgHLawhwnQKAmlQkPbr/5SXTndp80yX1JSM6+ORMnkA5g3DkSzzEdsNqyApS0jvc2tqnZ0aZWgqyQ8X4Y83Wvk5PvqdKhj/yjhfgu5V+at0/sUlTIu4WLNd2dyfwuZZN//v+1xLNE9Nj2jMMuhlAHPTrv9NEm5qBwQgyHhoNAp6EAF6nIRrVqcDtNUFoceBNpslOPxq1XbLP3+vkT+uN/S4BithydQmraBbCz+TDq1AuX0t7YP34bqVyI/i4CXwYHfdHUzzDWwNquY3eiSexrvn9pasCoQs6OamPZimLLQ9lxcfvG1fQS/PeY9hVzb2lj5EP1gOIRUs5qxehFZXXVAzLnC7/Rv4ny/7
+sidebar_class_name: "get api-method"
+info_path: platform-api/easydmarc-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"List the clients of an Email Preview profile"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/v2/email-investigation/preview/profiles/{id}/clients"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the clients of a profile, in the profile's order. A client that is no longer offered is returned with its `id` only.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"id","required":true,"in":"path","description":"ID of the profile.","schema":{"format":"uuid","type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"The clients of the profile.","content":{"application/json":{"schema":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","description":"ID of the client."},"displayname":{"type":"string","description":"Device name, for example `Gmail App Pixel 4`."},"client":{"type":"string","description":"Client family, for example `Gmail App`."},"os":{"type":"string","description":"Operating system, for example `Android 10 (Dark Mode)`. Clients that render in dark mode say so here."},"category":{"type":"string","description":"Category of the client."},"browser":{"type":"string","description":"Browser the client runs in, for web clients."}},"required":["id"],"title":"EmailInvestigationPreviewClient_3"}}}}},"404":{"description":"You have no preview profile with this ID.","content":{"application/json":{"schema":{"type":"object","properties":{"reason":{"type":"string","description":"Underlying error message that caused this exception"},"statusCode":{"type":"number","description":"HTTP status code"},"meta":{"type":"object","additionalProperties":true,"description":"Free-form metadata associated with the exception"}},"required":["statusCode"],"title":"ApiException_3"}}}}}}
+>
+  
+</StatusCodes>
+
+
+      

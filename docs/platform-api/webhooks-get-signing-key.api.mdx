@@ -1,0 +1,78 @@
+---
+id: webhooks-get-signing-key
+title: "Get webhook signing key for the current organisation."
+description: "Returns the HMAC signing key used to sign outbound webhook payloads, allowing receivers to verify authenticity. Requires the Organisation header. Read-only."
+sidebar_label: "Get webhook signing key for the current organisation."
+hide_title: true
+hide_table_of_contents: true
+api: eJztVl1v2zYU/SsE97IBspxm20v25GVtlg3FCqdFCgTBQEvXMmuK1EjKtmr4v/dcSbbsuEmxtz3ML7JI3g+ee+652sqcQuZ1FbWz8kpOKdbeBhEXJH5/O7kWQRdW20IsqRF1oFxE164JV8eZq20u1jRbOLcUlWqMU3lIhDLGrdnIU0Z6RT6wFZ563ghVw7eNOtOxScWU/qm1py7gX75QVgfFuYgFqZw8n1D5yFnTpDKRriLfbt/mSPa+ixz+LijedXn+SQ2OVcqrkiICy6uHrbR4wfGPo0mWIeV47WxwhkZdvM97h4nUDEEXGG++yw2R5soESmTIFlQqebWVsanYY4geMeUueYLibc43nGvyws3bq7mjUOL7SFbZ+EO7w1EoRKGDoA1ldQTGqlDahpiKe0AlXKkjVpP2eKEirVUjkJIJYqayJWPLO3Pt4eYkEC8f8FbsGSX0YqGCUFlGgeuSism7Wy5vECX8BkJJP55AM7rNBacDXH4Ra84IHvuTljRefHJ+SV5g0szIOFu0DMAVmUKp3D0yuqFCHSgwnpcXF/w4RfHuiHqeADWtcINQt5nPa9NRInMWcEY2V1Vl+J4wH38K7GN7XjM3+0RZZJJ4ZlPUXQZh4M95fXfHZHg4PouLRB0NDeliddpfDYZs+tPXLjcdyq7tShnNsPDZV8+fPSolIwzTfVa97Y8vxrGuc+G8/tyb/Py11D5Y2lTAiMEmj7YV5L3zaYtDAEU9WrdtLMfuLvH3kSsaVcH9dmhLBmczUpUeZUYjb2xGX6OPaIOKBQTr2nPJmD85mUhgUlNnwc7RzgvHTY9ebzs8LvAyXl2Oe/0J474so2WrAV3qXYTaG27sGKtwNR5H4IFYKanQ5KXyWarKlpL7u90xZzpa/ErKk5/UHO1AC3Ykn/b8DVnWJhKNq/3QXku0Sx2YxkP1ZC8l7GvWBsBK9+eN86UCmeUf9++5QLMX4v87H4dm+JZFchKGa67t3LXhe6a/BnC/vZ1Mr8U7o+IcxqwhXDMA3qHxKr1IL84wYqXxNCdPNoNgOX8iGUH0smFpLYYYVR8DQmWM4MIHgQL6KNbQHgEKCAUlwj1EBlEEa9t1ZffCBp8qtqKnI2KsrfBQ/7AXD5W14tEPiUNc7J7SZqBL5krGdTMyrmiBeeHgWJfFmM+lFZQEgEOxC8+D89oZh6rI7960P+wpE9+jN06yYPwrF2Kp7FGWNxQPc/d4QjOkjCB4DIz306CbqOnTcmwH7fyvz/2ekRHojMEHzOldX55tLwUPcnWJg3sx4PY4kgM09wIg8rHtdqYCffBmt+NlqKNnMXtkxfFazZjh0LNk/x3A+pEjOWwMXwLP4vj/5H958j9Tym4EfPsDrR8KEjb7uQETquLR3tlXwMn4uHkNTdx9ARHc2NY=
+sidebar_class_name: "get api-method"
+info_path: platform-api/easydmarc-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get webhook signing key for the current organisation."}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/v2/webhooks/signing-key"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+```
+x-api-clients: true
+```
+
+
+
+Returns the HMAC signing key used to sign outbound webhook payloads, allowing receivers to verify authenticity. Requires the Organisation header. Read-only.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"X-AccountConsole-OrganizationId","in":"header","required":false,"schema":{"type":"string"},"description":"Identifier of the organization (tenant) the request is executed against. When omitted, the gateway falls back to the first organization the authenticated user has access to. API keys may send X-Organization-Id instead; when they send neither, the organization the key belongs to is used."}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"Signing key retrieved successfully.","content":{"application/json":{"schema":{"type":"object","properties":{"signingKey":{"type":"string"}},"required":["signingKey"],"title":"SigningKeyResponse"}}}},"400":{"description":"Request is invalid."},"401":{"description":"Request authentication is required."},"403":{"description":"Request is not authorized."},"500":{"description":"Unexpected server error."}}}
+>
+  
+</StatusCodes>
+
+
+      

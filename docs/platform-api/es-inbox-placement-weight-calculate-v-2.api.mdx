@@ -1,0 +1,72 @@
+---
+id: es-inbox-placement-weight-calculate-v-2
+title: "Calculate a weight from a file"
+description: "Counts the email addresses of each provider in a CSV or Excel file of at most 10 MiB and returns the shares. Nothing is saved: create the weight with `POST /inbox-placement/weights`."
+sidebar_label: "Calculate a weight from a file"
+hide_title: true
+hide_table_of_contents: true
+api: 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
+sidebar_class_name: "post api-method"
+info_path: platform-api/easydmarc-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Calculate a weight from a file"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v2/inbox-placement/weights/calculate"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Counts the email addresses of each provider in a CSV or Excel file of at most 10 MiB and returns the shares. Nothing is saved: create the weight with `POST /inbox-placement/weights`.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"X-EasySender-OrganisationId","in":"header","description":"ID of the organisation the request acts in. An API key of a partner must send it: without it the request is refused with 403. A key that belongs to one organisation may leave it out, and is refused with 403 when it names another organisation.","required":false,"schema":{"type":"string"}},{"name":"X-EasySender-WorkspaceId","in":"header","description":"Scopes the request to the specified workspace within the organisation.","required":false,"schema":{"type":"string"},"x-internal":true},{"name":"x-request-source","in":"header","description":"Product the request is made from: `easysender` or `platform` (case-insensitive). Operations that keep the data of each product apart require it and answer 400 without it. An API key needs none: its requests are always `platform`, whatever it sends.","required":false,"schema":{"type":"string","enum":["easysender","platform"]},"x-internal":true},{"name":"workspaceIds","required":false,"in":"query","description":"Scopes the request to workspaces within the organisation.","schema":{"type":"array","items":{"type":"string"}}},{"name":"workspaceId","required":false,"in":"query","description":"Scopes the request to a workspace within the organisation.","schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"required":true,"content":{"multipart/form-data":{"schema":{"type":"object","properties":{"file":{"type":"string","format":"binary","description":"CSV or Excel file with the email addresses of your audience."}},"required":["file"]}}}}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"The number of addresses of each provider in the file.","content":{"application/json":{"schema":{"type":"object","properties":{"totalEmails":{"type":"number","description":"Number of unique addresses in the file."},"providers":{"description":"Mailbox providers the addresses matched, largest share first.","type":"array","items":{"type":"object","properties":{"providerId":{"type":"string","format":"uuid","description":"ID of the mailbox provider."},"providerName":{"type":"string","description":"Name of the mailbox provider."},"providerRegion":{"type":"string","description":"Region the mailbox provider serves."},"providerSegment":{"type":"string","description":"Audience of the mailbox provider: `B2C` or `B2B`."},"matchedCount":{"type":"number","description":"Number of addresses in the file at this provider."},"rate":{"type":"number","description":"Share of this provider among the matched addresses, in percent with two decimals. The shares add up to 100."},"attributes":{"type":"object","additionalProperties":{"type":"number"},"description":"Number of addresses per email domain matched to this provider."}},"required":["providerId","providerName","providerRegion","providerSegment","matchedCount","rate","attributes"],"title":"InboxPlacementWeightCalculationProvider_3"}}},"required":["totalEmails","providers"],"title":"InboxPlacementWeightCalculationResult_3"}}}},"401":{"description":"Request authentication is required."},"403":{"description":"Request is not authorized."},"413":{"description":"The file is larger than 10 MiB."},"422":{"description":"The `file` field is missing, or the file is not a CSV or Excel file."}}}
+>
+  
+</StatusCodes>
+
+
+      

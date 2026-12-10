@@ -1,0 +1,72 @@
+---
+id: es-email-verification-verify-list-v-2
+title: "Verify an email list"
+description: "Starts verifying every address of an imported email list in the `toBeVerified` status. Verification runs in the background: poll `GET /email-verifications/{id}` until `status` is `ready`."
+sidebar_label: "Verify an email list"
+hide_title: true
+hide_table_of_contents: true
+api: eJzlV1Fv20YM/iuE9tICtuymeZnf0jYtMmBLkGTLgCKIzhJtHyLdqXcnO6rh/z7yJNlS7Hj2mpehfWksHcnvyI8fqWWQoI2NzJ3UKhgFN04YZ2GORk5KqaaA9GcJIkkMWgt6AkKBzHJtHCaAmZAppNI6kArcDCFy+gP+xdYSkwisE66wIVRPYsFRwBTKNufHIn6cGl2oZAS5TlOIvpzfwsA77s9bVnawlMkqgkI5ChlVjiOQFiKDIimjMOgFOkfjT18kdBe0D97PQ9tP9aN8YNAP8xMyyoURGTo0Nhh9XQaKfpCxTOiVwW+FNEjOnCmwF0hOUS7cjN5183bxiXPDN9rkhBHZeEYPgtEycGXOfq0zlNZgteqtQy20ebS5iPGiG3MiUtsE/VZQGbai3sR0Y+vDshlSHZwGAWuPsJBuVqdam6lQ0vosHArt7/65sOUNqgRN/7LlwEP1yGaUfTR7EtKO24EqYsc8COFMwdnVBTxi6QkGVBGn0EBW0ClLwUG6kb+KLohpruOFGGBwUliiI5+A0+F78uiduZlwMMZUq6nlxGj1DE0mSkhRzJGdku8esTvZ5REWM1R8iPNi6ZQmCGYrpVu1OzrHdx0u7Evw7trzT5tj7PvvMB4cDroXPPWlok5RIq1aonWNp34No291YWL8F/hXRidFvFXKjA7DxOhsBBFSWqxPS0SgIcpT4SbaZBG8iYVFgkJvrXRyjm9DuGx631Z1f0TMvfdEOMG8QhHPIK/DCuYY1FfnwnLhhbILqurpcNgiW4eeCjGxoIhII3plG+TECPIi0oUobQtnj2gjHCsoR+Cr2KMS3gtQFRmpUrBJBQtW7T+431+Rlq7YVxGWtUN7lK4IYwSHkA4zu6sXVveMzuZUO/QHToZD/q+LqTNDLM8pTEK49RArW5gJLg6MdVKGTNfTXX7YohpZfHj/5Oox8Zpub4xE6icOKQsPyHltUgd8tx3wutG7gtzQ+KqvIG3Dv8b2/cu2NVZ2oY38vjY53Tb5Q7fnslcwqpUFUmR8oke2Mj35dUdqtKYOVOWa1yFco+P5PyGO+TQRIcesfBPic6yJ0ev8+ZP9Mz4ZQdX1IQtdQAcLI13px+sYqVUM/XnPVXdiylM3OPeA2xUO6C1N5ZnmSZ5r6/ykpsk7Cgbzkx0Lgt8PBtV0ZxaimTcjvTApC5FzuR0NBo4uJnIZck8lmTBxKLKAwTQ4b5jAFRE/eLRnBcdd85YdbXXMF1SsPwglqR+NtpjXJacfaWwUlnmyqX7TI+yrTkev/uMztbVw9Py3u1uu0nhP/ON8sP1BFr1OGK6fVBPtw0uX8gseV59+P7v+CFe1ErE+kiEnvMrGu3AYDrdyxCpKkxUNKhpJZFhrx/dat+v9QOECNjEatSMdpvWQKWCr7q+oTWSotJsEOBZp2gxtsRFtPw5YGlix9YIWUJ2iV2IisKMthC9Xa+Y6Lr3t0mZDl1hn1SxM9dQnZs/BgcymAz4X5l7QN/vuR51qqkrwy2f/j96J1N3ik+ug4Pwz+6krWyh9o5R8x02nP8/20t+OGPe/3+prPjrKzYDYQGNrVRdnWUvC18Bv8tv+6eHIb/K1LlCXz1hLyGK5HNMS8adJVyt+XM1BVouEZtk4bc3Jl9P6I+v3zlsRXbc+COYiLfhkwKP9R8EdNsIPw2Y74O75h5GM7sg0vrmux+BbeOkzaiegZr1QZRtIA5TKvuIFqd4/j4P0U3697Kn6/u/AV2Xof/iCORT43Wv01U/84bInzzu+/jrSsF7lri5veMcQ3ZXm2ULiu3Vne5Nq+xO3vFmRcjfx/abFDb9a/QMF05OZ
+sidebar_class_name: "post api-method"
+info_path: platform-api/easydmarc-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Verify an email list"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v2/email-verification/{id}/verify"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Starts verifying every address of an imported email list in the `toBeVerified` status. Verification runs in the background: poll `GET /email-verifications/{id}` until `status` is `ready`.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"id","required":true,"in":"path","description":"ID of the email list.","schema":{"type":"string"}},{"name":"workspaceId","required":false,"in":"query","description":"Scopes the request to a workspace within the organisation.","schema":{"type":"string"}},{"name":"X-EasySender-OrganisationId","in":"header","description":"ID of the organisation the request acts in. An API key of a partner must send it: without it the request is refused with 403. A key that belongs to one organisation may leave it out, and is refused with 403 when it names another organisation.","required":false,"schema":{"type":"string"}},{"name":"X-EasySender-WorkspaceId","in":"header","description":"Scopes the request to the specified workspace within the organisation.","required":false,"schema":{"type":"string"},"x-internal":true},{"name":"x-request-source","in":"header","description":"Product the request is made from: `easysender` or `platform` (case-insensitive). Operations that keep the data of each product apart require it and answer 400 without it. An API key needs none: its requests are always `platform`, whatever it sends.","required":false,"schema":{"type":"string","enum":["easysender","platform"]},"x-internal":true},{"name":"workspaceIds","required":false,"in":"query","description":"Scopes the request to workspaces within the organisation.","schema":{"type":"array","items":{"type":"string"}}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"Verification started. The response has no body."},"400":{"description":"The list is not in the `toBeVerified` status, or another list is already being verified."},"401":{"description":"Request authentication is required."},"403":{"description":"Request is not authorized."},"404":{"description":"No email list with this ID exists."},"429":{"description":"Too many requests. Retry after the number of seconds in the `Retry-After` header."}}}
+>
+  
+</StatusCodes>
+
+
+      

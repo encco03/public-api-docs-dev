@@ -1,0 +1,72 @@
+---
+id: es-inbox-placement-weight-delete-v-2
+title: "Delete a weight"
+description: "Deletes a weight."
+sidebar_label: "Delete a weight"
+hide_title: true
+hide_table_of_contents: true
+api: eJzlV9tu40YM/ZWB+rIL+LZJnvzm5tKmaLtB4iIFgiChJdqajTSjzozseA3/e8nRxVLsOPHuvm1eYltD8gx5SB6tgghtaGTmpFbBMDjDBB1aAWKBcha7XtAJdIYG+PllRCfQPkg10c8PWQIhpqjcQ3H0IfK2D/MjssnAQErfjA2Gd6tA0ReylRE9MvhfLg2SL2dy7ASS42bgYnrWBnN5JvRUuBgbYGwYYwrBcBW4ZcY+rTNSzYL1ulOH+bd7DnZ5gypC0/1sZqCkrS5QxosR6OGeiLph5n9g2GidgNBZIVVPjJQYXV2KJ1yyDQi6slNoRJrTKUvBhXRDsZAu1rmjzy0v0tLHaW4x8ifEyeCYPHpnLgYnJphoNbPCaaHVCzQpLEWCMEd2Sr47AjjYtkexiFHxIc4L1VRpgmBaznqtgkwhsfgNOb7V5slmRIc3E3wTEptsKxV0Rf5qMwzlVDL8ypu/iFRb9TgMdCd47kpFVFSQFJxrXOO5W8LoWp2bEN+Af2V0lIdbpUzpsJganQ7FI1JarE/LI4EWj9QmbqpN+ig+hGCRoNBTK52c48ee+Fz1li3q/oSYee8ROGBeIYSxyMqwwBwT5dW5sFx4UHZBVT0ZDBpka9FTIUZWKCLSkB7ZCjkxgrxAsoClbeDsEG3A4Zx8yoLI9qCEdwJUeUptH2xSwROh9B/c76/IYsMluyusLw/hN8t3kqt2aPfxaes2YAxwCOkwtbt6YTfmHwIZ3tcDr/fpPaOwGdEKPfajwYD/tWOP68EqFmBFMb6jnhh7MIW1iIGZIyY6Wva4l04Gn7Y9XVezMSeYysmwGFTSVlyNStvj120lxylcaCO/1iYn2yZ/6xo3TzrKjxU0ufFZEqk5MaEmdinHlpBlSYmn/8Wy+Wo7b3ryBUPHJDW87JwssmYduNye6ggbZ4nbkx2T4ffx+EoUBiJkCwJPQ9fCDHe1yAvjPAVFkwgimCQo0BiaHJW1d+R2woUokuwCkqsG8GKttiNcGMQut59gX364gLU6lNTpUZXGMjLP+QaJ75p52FyKKOakSxjPKJPnbHhdkubhmNuDvVgMcyPd0ouACdK8MfTxnvnpYMbaILhkMSGuKjHBfglirFlrFJT0coLkwTDoz4/6Xnx0a/HRL5hg+ysZrbkn0Mwr1ZGbhEe5c5kd9vskaxxkssdTKUrBhD1IA0ZSgbxhWhSV/9VDHeUctU47O9oq3W+oeIKjWNL+IHFAY4a39hMt3txSrRs9UXUs+ypz0Sk/XFBlgPga/HE75oJP9sQ/zEfN97csOq0wXDypptqHL8vMC//sr9H1KVfLz3LeMGTICS+y8ak36A22csR7iLQJGlQ00MiwnGRfy81XKiyFC7GJUe0L2mRJIpgAlvvLlE1PVCi2H62wEJKkYjFs1p5fqDy/eOfphRJGJ1jPB9JxfLlygtdx6WmbNhu6hDot1ESiZz4xew72ZTrr87le5vt9AuHTzOhcRac6oRYbBr9c+D/u4sSN8dm1UHD+M20dzYUGykKd1+L8ZaJXm8G3U8iXBXYUrE/ppbW0Lm+7KjvsLvDq/UWP0S9ll9GnIYl4apqYwPH51WpCquYfk6zX/HOx5bj5IlpUNMw2W/BVqN+ztndeiYq/LSTmkOR8NOC9/b3g3rmg34euBe6evxjJ6A5M44frcmR/FLtenHZiqbSOWjZBVBip0mtWa6UYPgzOT/kqtafg+19Kfyg7v+F16r3Ab1+h7UGof+K3qD153vEq2spvcWpECiNzjWdbAnfdVFBn53+ej895ybS1xAsl4Ht75zCg+e5PjFnSrNf1bPASh8fDev0/8ChadA==
+sidebar_class_name: "delete api-method"
+info_path: platform-api/easydmarc-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Delete a weight"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"delete"}
+  path={"/v2/inbox-placement/weights/{id}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Deletes a weight.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"id","required":true,"in":"path","description":"ID of the weight.","schema":{"type":"string"}},{"name":"X-EasySender-OrganisationId","in":"header","description":"ID of the organisation the request acts in. An API key of a partner must send it: without it the request is refused with 403. A key that belongs to one organisation may leave it out, and is refused with 403 when it names another organisation.","required":false,"schema":{"type":"string"}},{"name":"X-EasySender-WorkspaceId","in":"header","description":"Scopes the request to the specified workspace within the organisation.","required":false,"schema":{"type":"string"},"x-internal":true},{"name":"x-request-source","in":"header","description":"Product the request is made from: `easysender` or `platform` (case-insensitive). Operations that keep the data of each product apart require it and answer 400 without it. An API key needs none: its requests are always `platform`, whatever it sends.","required":false,"schema":{"type":"string","enum":["easysender","platform"]},"x-internal":true},{"name":"workspaceIds","required":false,"in":"query","description":"Scopes the request to workspaces within the organisation.","schema":{"type":"array","items":{"type":"string"}}},{"name":"workspaceId","required":false,"in":"query","description":"Scopes the request to a workspace within the organisation.","schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"The weight was deleted. The response has no body."},"401":{"description":"Request authentication is required."},"403":{"description":"Request is not authorized."},"404":{"description":"No weight with this ID exists.","content":{"application/json":{"schema":{"type":"object","properties":{"statusCode":{"type":"number","description":"HTTP status code"},"message":{"type":"string","description":"Human-readable error message"},"meta":{"type":"object","additionalProperties":true,"description":"Free-form metadata associated with the error"}},"required":["statusCode","message"],"title":"ApiErrorResponse_3"}}}}}}
+>
+  
+</StatusCodes>
+
+
+      

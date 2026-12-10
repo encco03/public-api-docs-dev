@@ -1,0 +1,72 @@
+---
+id: es-alerting-unified-get-access
+title: "Get alerting access."
+description: "Whether the caller can read every domain of the organization (needed to see alerts) and may manage alerts (needs update access to every domain)."
+sidebar_label: "Get alerting access."
+hide_title: true
+hide_table_of_contents: true
+api: eJzlV9tu2zgQ/RVC+5IAsuTs9slv3qQNukCRIskiC6RBQJNji41EaknKiWr43ztDSbZcO05zeSjQAElEijNzOHPmokUkwQmrSq+MjkbRVQY+A8vwDxM8z/FRcM0scMlgDrZm0hRcaWam4YyxM67VN07i7EADSJDMG+YAGEdp7w4Z15IVvMZfzWfddnPYsaqU3OOmEOAcSfatHCZRHJkSbND/USJAcLdBgdKz20qrqQJ5OwN/2yjA4yW3vAAP1kWj60WkcYFi/w3ec1dfgJZgB2cBtOuUxpGiq2d4R7C42vTIhUAALlzWwv8VOE8oaelKEAFA64VGIUGmg8oC4p3y3EEcOZFBwaPRIvJ1SXict3iDaLmMd0O8MvbOlVzAm+C777Sxe+UzjN46dK8E/TBojQ6cqayAJ8AeB0oNSmtkJTxzhD1h561lhhw6h0YRPswUGlwRjkuZSsiByKLD0YaUWpZGaU8e4KgxCA+UMznRCqnDOmMHDrgVWcyEqbSnf0VpnPKQNi8OEzZGEpUegcx5jpcasS8RYExciMmXCF2GOyVqnhpb4PpAcIfGNB5ARWoOh89yZByBrgqkac8KMbg1EN30PX2/ZoTbZSS4HUNh65+kyEqh28eKLezcWk4m0HGF20WO3ZjfFvKzEK+Q3RAGVxqMV0D+53BI/zYtj9vq0pUkCyiORUkyV4WdaZXnNRkSRnvQnlTwssyVCBDSr470LLZxmMlXEJ4CbKmmedWgIH0ngePjpoatJSbG5MD1lncubYUuyEC/qE4n7Aq9ZyrPlGer67rM3DumDbNVDi5muZk5InyTUS6Jlnhjrj+FIv5SjNQGBIL0EDOQCrOwl9IOgyqyrj/QTveSdgKgESmrw1XbxvF0Uzrrr8ayoHOWnd1rsJiuSNceMa+3o9G/NRLIK59DjybNqfOWVkR/VPhueLRNrPOWx7xCjNq3dGHKsc5+8PG74V+PyyqKUKPCWPUtiKCMA1FZ5evQ8SZYzbCOjK5viPCez6gRrvDSHbA9ZoaaKTbO0DF9hgusrvN0fpQ2dSjtumzz4NJVg3Vg5113rWxOxd770o3S1CNEXqqEqpkssKYmvIgIRIfvglKiYf3fAeW4ItMrLpGiLSKdgqYBAFiNTFwPCnfIrMqFRF05tMv+wMvGDXH78AELKsdcjf65uiQ3T/bYf56OVa4/JRFvmKG4KT01wXxLKhoATj6Nz4/Z+PNHdoABOUQp8nbjiqNkmAy3HLSW+lxNsAwF4RMjqgK9EkjWFisuQrFqi/NKDN9uxnEdP+yRdNGHASZfQLrnYKqKWUrnkjL0tgkXdzOLvVYem9ygm6I/PoQffMdzfwkPfgMFOQQbsscxsYfyFDzjmyU5+dEDi3Up/hUH2DbqHi+cYm/HrrdsPb5oc+8a7zOnSB+F/GrngO7a3SMlX5uFmFMZuookF4sJDiH/2ny5pO2mnVJuSuyJk7zXbh/12Wvmg52Xu4N6e2IJMxVuRzQgvBm412PbgHZDC6sIW6igcTfJvoVH93807EG7/+vlTR37gg+HnwV+9YjPn4X6t/iC2OPRHR9cG55sTjUweu+2BtRlfw44fU/diW82wx9aWciA7htA1z3dWIHCiUvqyViFOqihR6MhHIm+AxWbvuA=
+sidebar_class_name: "get api-method"
+info_path: dev-api/easydmarc-api-dev
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get alerting access."}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/dev/v1/sender/alerting/alerts/access"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Whether the caller can read every domain of the organization (needed to see alerts) and may manage alerts (needs update access to every domain).
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"X-EasySender-OrganisationId","in":"header","description":"Scopes the request to the specified organisation.","required":false,"schema":{"type":"string"}},{"name":"X-EasySender-WorkspaceId","in":"header","description":"Scopes the request to the specified workspace within the organisation.","required":false,"schema":{"type":"string"}},{"name":"x-request-source","in":"header","description":"Caller-product scope. Required on Resource Registry domain add/delete and on read endpoints that source-isolate per product (search, count, composite/search). Accepted values: \"easysender\" or \"platform\" (case-insensitive).","required":false,"schema":{"type":"string","enum":["easysender","platform"]}},{"name":"workspaceIds","required":false,"in":"query","description":"Scopes the request to workspaces within the organisation.","schema":{"type":"array","items":{"type":"string"}}},{"name":"workspaceId","required":false,"in":"query","description":"Scopes the request to workspace within the organisation.","schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"Alerting access retrieved successfully.","content":{"application/json":{"schema":{"type":"object","properties":{"fullDomainAccess":{"type":"boolean","description":"True when the caller can read every domain of the organization. Without it Alerting shows no rules, logs or sources."},"canManage":{"type":"boolean","description":"True when the caller may create, edit, delete and switch alerts and delete alert logs: they can update every domain of the organization (Organization Admin or Owner)."}},"required":["fullDomainAccess","canManage"],"title":"AlertingAccessResponse"}}}},"401":{"description":"Request authentication is required."},"403":{"description":"Request is not authorized."}}}
+>
+  
+</StatusCodes>
+
+
+      

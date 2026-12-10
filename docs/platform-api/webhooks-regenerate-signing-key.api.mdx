@@ -1,0 +1,78 @@
+---
+id: webhooks-regenerate-signing-key
+title: "Regenerate webhook signing key for the current organisation."
+description: "Rotates the HMAC signing key used for outbound webhook payloads, invalidating the previous key. Requires the Organisation header. Destructive: receivers using the previous key will reject signatures until updated."
+sidebar_label: "Regenerate webhook signing key for the current organisation."
+hide_title: true
+hide_table_of_contents: true
+api: eJztVttu20YQ/ZXB9iUFJMpx2xf3yXWa1i2CGHICBzCMYEWOyI3IXXZ3KVkR9O85Q1Ki5FvQ16J5cMS9zOXMmTO7URmH1Js6GmfVmZq6qCMHigXTn+/OLyiY3Bqb04LX1ATOaO48uSbOXGMzWvGscG5BtV6XTmdhRMYudWkyHeWSWKk9L41rglhIaMr/NMb3Dt77XFsTtPimgnXGPqE3HKJv0miWfEaeU8YPH+D7KYO0MmWJU184jW2oOjZivbHRlNTUiIOzRI2Uq9m3fi4zZHnThR0+e87Zyg5fd3n+zWucrrXXFUf4VWe3G2XxgVufxudpirTjhbPBlTzu4v+6sztSRiDsEsGX73KFw7kuA49USAuutDrbqLiuxSIyhU+1HT2owmXGSGBuGFDP26TdgSt6FdlqG39sd8QLICMTiO85bZAw6VwbG2JCNwVbcpWJWB21x3PkutJrQkhloJlOFxRduzM3HmaOHMmybvAX0aQCpVDAU6ED6TTlgDK6hM6vLqUWgSrYDQxafDqCZnyZkYQDXH6llUQEi/1JywYffvQ4SVmQCs+4dDYXT5KiUDBR2ztBN9SoAwfB8/TkRP47RvH6gLpDoTMKTRv7vCnLtXAjdRaARjGg67qUTGFg8iWIlc3jqrmZ0E1o4oVW0XQxhIFBjyu8PaTD7eFZpBJNLHkIGKvTPjlclKs/P5XedCh833SJas++fv7sQTEFY1zdRdXf/elFP9Z1Jpw3X/srvzwV2kfL9zUwErDZo3+JvXc+aXEIIKk3cd22lhNzp/h5JzWNOpeO2/engHM/1rUZp6VB3NiENqCT+B4VC3DWNehCMH9wcqSAScPdDTGOhi6cdH/tQls9HQt8TZank17GwqSvyxgGJwNllAQtaXTeGl9Km8dYh7PJBGoZ4TdhHdZZpX2a6Kol6C7Pa+FPR5HfWHv254043lNEDKmHCvBH75rWrvFDsy3QPJ0SDpVUvbCIrVnrACvdj7fOVxrEVn/dfJBizV7w/+9s7BvjezdGR26k/sbOXeu+Z/3vAO7Nu/PpBV2VOmK8VKIoUj8A3qHxOjlJTh5hJLrjec6ebcrdXDoQkEC9iFhe0eCj7n1AtjA5hAOBUEAfMUpiQWADaegS8qAUEgkGt+va7mQONnVsJdBE+FhZ8pgFYSckOm2FpB8Ze7/YPabNQJfUVYLr/bh0eQvMCwcnpsonci6poSoAHPqdexnFF650qIr64W37D3u6jB/QJ0dRCP5C/0rbgyine6bvB/rh2BdkBUjQGVDvRkQ3tpOHVdkMcvqffUz0jI5AdwI+Yepv+/JuelW5VctTHNzpirTXoCzt02CvLVCKQgQJdzabmQ780ZfbrSxDdr2o5J1ImTd6Ju0CoRztnhgiRhlSxsbwyHi2Gv8/Kl5+VDxT1262fP/t108bhTu7gYQrXMeDvUfPi6O5dPX+Ggq7/QZeABTQ
+sidebar_class_name: "post api-method"
+info_path: platform-api/easydmarc-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Regenerate webhook signing key for the current organisation."}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v2/webhooks/signing-key/regenerate"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+```
+x-api-clients: true
+```
+
+
+
+Rotates the HMAC signing key used for outbound webhook payloads, invalidating the previous key. Requires the Organisation header. Destructive: receivers using the previous key will reject signatures until updated.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"X-AccountConsole-OrganizationId","in":"header","required":false,"schema":{"type":"string"},"description":"Identifier of the organization (tenant) the request is executed against. When omitted, the gateway falls back to the first organization the authenticated user has access to. API keys may send X-Organization-Id instead; when they send neither, the organization the key belongs to is used."}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"Signing key regenerated successfully.","content":{"application/json":{"schema":{"type":"object","properties":{"signingKey":{"type":"string"}},"required":["signingKey"],"title":"SigningKeyResponse"}}}},"400":{"description":"Request is invalid."},"401":{"description":"Request authentication is required."},"403":{"description":"Request is not authorized."},"500":{"description":"Unexpected server error."}}}
+>
+  
+</StatusCodes>
+
+
+      

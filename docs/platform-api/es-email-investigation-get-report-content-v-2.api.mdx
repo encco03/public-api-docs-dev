@@ -1,0 +1,72 @@
+---
+id: es-email-investigation-get-report-content-v-2
+title: "Get the HTML body of a report"
+description: "Returns the HTML body of the investigated email, sanitized: scripts and other active content are removed. The response is empty when the email has no stored body."
+sidebar_label: "Get the HTML body of a report"
+hide_title: true
+hide_table_of_contents: true
+api: eJzlV9tu2zgQ/RWC+9ICvjXNk9+ybZrNYrstkiyyQBE4Y2lsE5FIlaTsuIb/fWcoyrbiS+K2L4vmJZZIzhzO5ZzRQqboEqsKr4yWfXmFvrTaCT9B8cfNx7/E0KRzYUbhhdJTdF6NwWMqMAeVtYQDrbz6hmlfVHacAJ0KQ/utgMSrKYrEaI/aC7AoLOZmimlH3Ez4wRVGO7LsyF7h52I2QR18BfNiAk5oI5w3llwylo5sSVOgBQZ8mRJkdIOwebCGR0uDMfqBxcJYP4j+B9MTOlyAhRw9Wif7XxZS0wMZUSktWfxaKnIk+96W2JKKI1KAn9BaM0yX7+uYVC4YlUsmhEP2F9LPC7bpvFV6LJfL1srNv+1zcPNr1Cna9ic7puC5+ibR3wSBFg94NBvHIoSvJV2co+0oRx1xpsXZ50vxgCFzIOjKXlM68pJ2OXIulO+LmfITU3r63bBCqbA4Kh3Fm3eI095bshiM+Ql4McTM6DFViBFGP0GTw1xkCJRyMkq2W6EWdlis8kybOC5cMVW9bBrrNBIygszhd8T41tgHV0CCzwb4OqGyco1Q0BX50RWYqJFi+LW1cBGlt/JxHOiWfGwrKk2rIatqbuMaj+0Io+1MaRN8Bv5na9Iy2UplTpvFyJq8L+6RwuJCWO4JtLgvMvAjY/N78SoBhwSFVp3iln3dEZ/qJnNV3h8Qi2A9BQ9cVwjJRBTRLXCNiXh1TiwnHrSbUVZPe72NYmuUp0ZMucM19mnJ1chdoArIZjB3GzhbVDbEPVOyqapCdkcFvCVRlzm1vVyHghkh2pd3hzMyW9eS2+U2pIfw2/kLi2tl0B2qp63bgLXALpTH3O3qhd2YfwpkeFkP7O/TO0ZRsX7AftLr8b+mb9aGlbBs61Cge3YTiZ0NQFFkKgkAuibxSG3jLULOa/vrgdMOdF4OlQYKwpKDJ093YbpaNxUJDWQq7ciw983+vVASXO0jrooIqwzEs28P+iFWDCaM5TjEI6fbR/42UYYqfqWsOEF6gY+KWqnD5CgdJqVVfh40b4jUXpZ+3nE6PIxZCuV5UNzLTRGVtExaOTGssySoQT5JDvuyOz3phjS0G6rbXah02U3R04rrVqDadZYYhZ3WwlvajNnM+8L1u11PNqBQHW7MNAebdCh1jK4Gfs05rErm9wD/rGQgq5Syoa0avkDNJIZiThRK+kidxsL1QNpTOqqAjQTVRcu2Ynxa8ceHukj+vL3hHAwP+D/Oxqo4nzvRarjhhCo9MsG98hkvsOa9/3h29U58jnTGJEsHOeBVNN50ep3eVoyYikme0aKmnqaDsZm/RfKPQ4bGmVj7qCmTyDzLBNeEoyEN6gqk6qgEgFg8gSyrlR/WzB80hcc7pn0z08KaDF3d1DTK8OUiia380mqzbNblkpi8EtTMjENgDmzsqnzc5X2dIrDAEJKHsTWlTt+ZzFBW5G8fwh+tQeZv8NE3UHD8C+N8DnoD5QX67bEZYmc+DftizV3/j5k71p+nWHQp+yQcy5iMReSELzLM1ztYgd72w4AdiSEoUYMaqNEnFFA2slgMaRj5x2bLJb+uxIkJIyV9GWYb4rU3oD+itjvvSQW7rf+kASVvlSy3Pwruhbr6MnQNcHf8YBWjOzKMr66iWL0Wu753dmKpRxQ93wRRY6QiWPKQFWfY4+D8kl9ABxJ++Fvyp1bnd3wFvRT47Z6yPQr1L/zxcyDOO74gG/Gtdp3RVFT4jbW9k/Rycxq8OOepBJpD0JMRJjT4TkYgkg87bngWI6KvIYfZjDliufwPmaB8xw==
+sidebar_class_name: "get api-method"
+info_path: platform-api/easydmarc-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get the HTML body of a report"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/v2/email-investigation/{id}/details/report-content"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the HTML body of the investigated email, sanitized: scripts and other active content are removed. The response is empty when the email has no stored body.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"id","required":true,"in":"path","description":"ID of the report.","schema":{"type":"string"}},{"name":"X-EasySender-OrganisationId","in":"header","description":"ID of the organisation the request acts in. An API key of a partner must send it: without it the request is refused with 403. A key that belongs to one organisation may leave it out, and is refused with 403 when it names another organisation.","required":false,"schema":{"type":"string"}},{"name":"X-EasySender-WorkspaceId","in":"header","description":"Scopes the request to the specified workspace within the organisation.","required":false,"schema":{"type":"string"},"x-internal":true},{"name":"x-request-source","in":"header","description":"Product the request is made from: `easysender` or `platform` (case-insensitive). Operations that keep the data of each product apart require it and answer 400 without it. An API key needs none: its requests are always `platform`, whatever it sends.","required":false,"schema":{"type":"string","enum":["easysender","platform"]},"x-internal":true},{"name":"workspaceIds","required":false,"in":"query","description":"Scopes the request to workspaces within the organisation.","schema":{"type":"array","items":{"type":"string"}}},{"name":"workspaceId","required":false,"in":"query","description":"Scopes the request to a workspace within the organisation.","schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"The sanitized HTML body of the email.","content":{"application/octet-stream":{"schema":{"type":"string","format":"binary"}}}},"400":{"description":"Request is invalid."},"401":{"description":"Request authentication is required."},"403":{"description":"Request is not authorized."},"404":{"description":"No report with this ID exists."}}}
+>
+  
+</StatusCodes>
+
+
+      

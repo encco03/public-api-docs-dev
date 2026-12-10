@@ -1,0 +1,72 @@
+---
+id: es-email-investigation-preview-find-preview-clients-v-2
+title: "List the Email Preview clients"
+description: "Returns the email clients and devices a preview profile can include: `client` is the client family, `displayname` the device name, and `os` the operating system, including dark mode."
+sidebar_label: "List the Email Preview clients"
+hide_title: true
+hide_table_of_contents: true
+api: eJzVVktv4zYQ/iuEemkBx/am7SU3b15N0UWNrRc9BAt7TI5tbihSS1JOVMP/vTOkHEtJmmx7qy/WY57ffPOJu0JhkF5XUTtbnBUfMdbeBhE3KLAEbYQ0Gm0MAqwSCrdaIl2LytMl3tO/W2mDQoIV2kpTKzwTi+yzEDoHyrdiBaU2zUAslA6VgcZCiYtkkOMKfjBIiRYu5DeuQg9R27UITYhYDtos/ESBvxOlUzgsBkVr6OyNojYwzFP1c223GKJep1fztur5Slv1eNM2ON+eUpgKPBUR0Yfi7PbzoPAYKmcD0u2uOB2P+a+P2OzYoIQIxq25HOlspEdsDlVltEwFjL4E9tkVQW6oPr6KTYUUBbyHhvw09Rg6z93yC8rIhXnuMOpciVYdmxA9wUE2/cJuLoRbdfAfFnsyOUL/doSL7lhWzgt8gLKiaS+uEzUmVSWm+gGN+GmRoudEbwc+7xPi5dA5pAtvh/v9GUl6ESdWeaeVeDcW318wZz4QZ35YDMV5S+24gSg8WoWe6HXklQjQiODEBj3m/iDi2vnmGzpsLV8YwdK7+4D+7Rjvs2F3hXxNu6ltbvAel4ftpMB7JuvXWnskbtwyQ4i+UUfDGS4Z1JvuLkwz+zME8x/Jf88hfh6ffgvFhXS1UcK6KJZI0FEDuEU1FKQf1LSh7v1/WYN/oLtHaD1eR+wTj9A0zAT0niAqMQRYY56whDqgomuSJXyQmL2o6RAh1uGcJt5JYetySVN6muKX2WwqsgOBQB7kT4LxYhOglGY3MNNOO9HX+DTqlUc8oZmWgmMpAllACE5qAlKJex03WZGPVT8Zd6eFztgnlb48uBxnHFDWXkdi8e2uWCJ4JuPt5z07wpqFL/NF9AjDcam4jWN9XWMaEsQN3Yy2p6Oktic9tR21AjtqOVpwZr/N0roram/IdxNjFc5Go0h+UOkhDbpRJXg5hLLgig7F/sFUyWx4n0qe1Jz8EXQO9GxY12hZGVA0rvYCJH27aNvdHVpRB2YJUBCqjXjJ1aUU5NZiMmgvrmguQBwufv1zlhb4lfz/LsbjDrzlMeil4SFqu3Ip/WHDCbiLD5OP52JK25eoNJnekCMDntF4NxwPx88wIita4BVJnCWtZ11xfg1W/5WGGISziXqWPvbHHFWbYygmxgjmQeCl8DFzlRiRPuPUB22dMQcO0yGB091hkzdyA6RmJMDu3grvDIaDZoBMmpE/U8fe6G2fNke6SFcyrg8npE4JmFcMR7pcj9huWCURWYK8W3tXW3XujKOpFN9dpR/vsIkzfIi9Khj/yoVYgu1U+ZsOMUGVl6cVWHFkfw/33VEb/7+HrpaUkQAaUXCd1DQBv2vF4bZIx6oX5CGJfOqnOBwcAmvMhoBlv91uCQE/ebPf8+OvNfJ3l89kW/Aalsx6Ei1yQFBJwXYFEYsZLVnymPpg6nS4evrp2Xe17PqS9wv66/xkGVP0w1HNNp3YVGaymLGqUKmDtoikMpSIFPdvQTz4fw==
+sidebar_class_name: "get api-method"
+info_path: platform-api/easydmarc-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"List the Email Preview clients"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/v2/email-investigation/preview/clients"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the email clients and devices a preview profile can include: `client` is the client family, `displayname` the device name, and `os` the operating system, including dark mode.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"The client catalog.","content":{"application/json":{"schema":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","description":"ID of the client."},"displayname":{"type":"string","description":"Device name, for example `Gmail App Pixel 4`."},"client":{"type":"string","description":"Client family, for example `Gmail App`."},"os":{"type":"string","description":"Operating system, for example `Android 10 (Dark Mode)`. Clients that render in dark mode say so here."},"category":{"type":"string","description":"Category of the client."},"browser":{"type":"string","description":"Browser the client runs in, for web clients."}},"required":["id"],"title":"EmailInvestigationPreviewClient_3"}}}}},"502":{"description":"The client catalog could not be retrieved. Retry later.","content":{"application/json":{"schema":{"type":"object","properties":{"reason":{"type":"string","description":"Underlying error message that caused this exception"},"statusCode":{"type":"number","description":"HTTP status code"},"meta":{"type":"object","additionalProperties":true,"description":"Free-form metadata associated with the exception"}},"required":["statusCode"],"title":"ApiException_3"}}}}}}
+>
+  
+</StatusCodes>
+
+
+      

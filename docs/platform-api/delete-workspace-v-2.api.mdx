@@ -1,0 +1,72 @@
+---
+id: delete-workspace-v-2
+title: "Delete a workspace"
+description: "Delete a workspace and everything under it. Requires action__workspace__delete on the organization. The organization's last workspace cannot be deleted (409 `min_children`)."
+sidebar_label: "Delete a workspace"
+hide_title: true
+hide_table_of_contents: true
+api: eJztWc1uGzcQfhWCPdQBZEl2fIl6qZvYjYumNRwFOQSGMtodaWlzyQ3Jla0KC/Qh+oR9ks5wV/+C3QS9FFhdtEsOZz5+nPm4IBcywNTLwSf50bp7X0CCXt52ZIo+caoIyho5kG9QY0AB4mFpJMCkAmfo5iFTZipKk6ITKnTFDX4plUMvIOHRo9FqzGiU1n6sESGjPzcFo/4ANuuK4U7L915o8GEjZALG2CDGKGo/qTg6678Sn3NlRkmmdOrQfH7RlR1pC3TRyVVK6Gvr1fxGs1MyKcBBTs2OJ7+Qhl7IVKXUpXjKBYRM7vKw8iGioaunSjGCK7EjfZJhDnKwkGFesDsfHJEjq+qWjX1hjSd6qf+0f8Z/h1hOfxDGirFN57LqyLP+yb7hO+U9+e0pMwOtUmIEHLEf7D0agpVYE9AEHgdFoVUSqejdeR682EC57fWDURPrcoHOWRcBCIehdIaIpg4BWhMyc3z6+ChWk2G2m8na8R0mgal1zH9Q9VR9gFDGJ/YOgVk24eXpHrlvh8NrUVuLxKa44ZoG4BQdNeAj5IWmtrP+GdETsR4gCCgfDB47hBTGGps57XhtVmfDqaT8Gk0sJTNzn6P3MMV992/LHMyu88b6af836G3pKH84kWOgASf98cnpS47omm5O292gv8cH0IO6diLZV6mgHLB6xrXwmw2X7LH32poJrXroXVNamLBsf/E0tC0YdV6/T2xxYPrbSDwb0RNQqYIXy7FiXAaR14kqji6tG6s0RfMMiKVmOKtJLhKiOCAjSjGA0v5ZLAUmaqISEiLMSYFoxWsqBNe37wjsTrvREjQv3/yY6FOsJFQR5J+VCQSLysTZXNTxr9gkltBmtoNzMGex4EgHSn5jVp/kHRj8EZIcu4nNadCdzcz6/ZaMtcpV+BdFspxvh6DqOeNltFCoUaIVLfYoOqrZyC3Jp1YzFEecbo1ovmDr49ra17n0YHiRSDPA0JrBXGRWp0+X30mfQCelc43Q/EewM/tAAMz862EzZE9l9fAsbgIeVIjpdl6oi6ggVVVFsX25n2FXxpcTyikOXCd7K7GtxLYS20psK7HfIrEHPnzXn9Wrmm01ttXYVmNbjW019ls09tV+hm2fkoi///xr7wxG5CUxfY9YCKoCjXz6Yg2uT2BaUW5FuRXlVpRbUf5aUaZ2jzQlFebxuLk+sT0vQ0avt3w8nGPI7Pq0Op5Qc6/szU57KwX2vYVKK8ne3Gx5dl06TXZZCIUf9HoBSecK1SX5nqc5uKQLueQISwDvWaNr/fxpA8Yqy9jRHsk/o+EjdRRzEhEBCUHx9YGzKGMZAjkh+mhDkM1BOPuq50kt9cPlciV/+TjkNB4/Ef/rfKw2n+dGdLbC8MIoM7ExfLNwF0Tcm3fnN6/FtYYQt63z6ysayITXbJx0+93+HkdkRRI1QcpbUmHe1jZ3V7+89jD4INYxiiZGV5zTHshr7nmjcqR4KmSCVj9etdA8REK7JMlJbAfDoGizntfymJE8KkpeSlzBAhflhDdrUj2eXHO/sYpLvdtps04Xlg2i5fFY22kk5gnDnsqnPbbrFlFtx5DcTx3vCK+t5t1TfncZf9QHOgzxMWyhYP4LkhKqyw2U+9dNu1wv1h8i/7vLqSb/AnHRo9VXhtmOHC+amv8k4xXVuurpZaBSvpfLiCw2WCzG4PGD01XFzV9KmixLCWUpOMWfDlEaUuX5mXRlAtrjEyweNdSQGO7cch3Eu9ypDO9TM9Alv9EjJaSM12gV7zwZ7YNcm4Sk7jgn4SjCxpC9j8gtLXxz8evF8IJzZ1sidgo8BjiIiGiKFkNWqqpaAayvyghjVf0DNx0QKQ==
+sidebar_class_name: "delete api-method"
+info_path: platform-api/easydmarc-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Delete a workspace"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"delete"}
+  path={"/v2/workspaces/{id}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Delete a workspace and everything under it. Requires action__workspace__delete on the organization. The organization's last workspace cannot be deleted (409 `min_children`).
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"id","in":"path","description":"Workspace id","required":true,"schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"204":{"description":"Deleted; no body"},"401":{"description":"Missing/invalid bearer token","content":{"application/json":{"schema":{"description":"Uniform error body returned for all non-2xx responses.","type":"object","properties":{"status":{"format":"int32","description":"HTTP status code.","type":"integer","example":404},"error":{"description":"Machine-readable error code.","type":"string","example":"not_found"},"message":{"description":"Human-readable error message.","type":"string","example":"Resource not found: org-123"},"resourceId":{"description":"Optional: the objectId involved (NotFound/Conflict/ParentNotFound).","type":"string","example":"org-123"},"requiredScope":{"description":"Optional: the scope that was required but missing (Forbidden).","type":"string","example":"action__role__create"},"details":{"description":"Optional: the specific items a conflict names, e.g. the already-invited emails on a 409 from createInvitations.","type":"array","items":{"type":"string"},"example":["jane@acme.com","john@acme.com"]},"limit":{"format":"int32","description":"Optional, only on 409 api_client_limit: the most live (not deleted) api-clients the owning tenant may hold.","type":"integer","example":10},"current":{"format":"int32","description":"Optional, only on 409 api_client_limit: how many live (not deleted) api-clients the owning tenant holds now.","type":"integer","example":10}},"title":"ApiError"}}}},"403":{"description":"Insufficient scope","content":{"application/json":{"schema":{"description":"Uniform error body returned for all non-2xx responses.","type":"object","properties":{"status":{"format":"int32","description":"HTTP status code.","type":"integer","example":404},"error":{"description":"Machine-readable error code.","type":"string","example":"not_found"},"message":{"description":"Human-readable error message.","type":"string","example":"Resource not found: org-123"},"resourceId":{"description":"Optional: the objectId involved (NotFound/Conflict/ParentNotFound).","type":"string","example":"org-123"},"requiredScope":{"description":"Optional: the scope that was required but missing (Forbidden).","type":"string","example":"action__role__create"},"details":{"description":"Optional: the specific items a conflict names, e.g. the already-invited emails on a 409 from createInvitations.","type":"array","items":{"type":"string"},"example":["jane@acme.com","john@acme.com"]},"limit":{"format":"int32","description":"Optional, only on 409 api_client_limit: the most live (not deleted) api-clients the owning tenant may hold.","type":"integer","example":10},"current":{"format":"int32","description":"Optional, only on 409 api_client_limit: how many live (not deleted) api-clients the owning tenant holds now.","type":"integer","example":10}},"title":"ApiError"}}}},"404":{"description":"Workspace not found","content":{"application/json":{"schema":{"description":"Uniform error body returned for all non-2xx responses.","type":"object","properties":{"status":{"format":"int32","description":"HTTP status code.","type":"integer","example":404},"error":{"description":"Machine-readable error code.","type":"string","example":"not_found"},"message":{"description":"Human-readable error message.","type":"string","example":"Resource not found: org-123"},"resourceId":{"description":"Optional: the objectId involved (NotFound/Conflict/ParentNotFound).","type":"string","example":"org-123"},"requiredScope":{"description":"Optional: the scope that was required but missing (Forbidden).","type":"string","example":"action__role__create"},"details":{"description":"Optional: the specific items a conflict names, e.g. the already-invited emails on a 409 from createInvitations.","type":"array","items":{"type":"string"},"example":["jane@acme.com","john@acme.com"]},"limit":{"format":"int32","description":"Optional, only on 409 api_client_limit: the most live (not deleted) api-clients the owning tenant may hold.","type":"integer","example":10},"current":{"format":"int32","description":"Optional, only on 409 api_client_limit: how many live (not deleted) api-clients the owning tenant holds now.","type":"integer","example":10}},"title":"ApiError"}}}},"409":{"description":"`min_children` — the organization must keep at least one workspace","content":{"application/json":{"schema":{"description":"Uniform error body returned for all non-2xx responses.","type":"object","properties":{"status":{"format":"int32","description":"HTTP status code.","type":"integer","example":404},"error":{"description":"Machine-readable error code.","type":"string","example":"not_found"},"message":{"description":"Human-readable error message.","type":"string","example":"Resource not found: org-123"},"resourceId":{"description":"Optional: the objectId involved (NotFound/Conflict/ParentNotFound).","type":"string","example":"org-123"},"requiredScope":{"description":"Optional: the scope that was required but missing (Forbidden).","type":"string","example":"action__role__create"},"details":{"description":"Optional: the specific items a conflict names, e.g. the already-invited emails on a 409 from createInvitations.","type":"array","items":{"type":"string"},"example":["jane@acme.com","john@acme.com"]},"limit":{"format":"int32","description":"Optional, only on 409 api_client_limit: the most live (not deleted) api-clients the owning tenant may hold.","type":"integer","example":10},"current":{"format":"int32","description":"Optional, only on 409 api_client_limit: how many live (not deleted) api-clients the owning tenant holds now.","type":"integer","example":10}},"title":"ApiError"}}}}}}
+>
+  
+</StatusCodes>
+
+
+      

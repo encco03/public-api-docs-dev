@@ -1,0 +1,72 @@
+---
+id: es-email-investigation-get-report-links-v-2
+title: "Get the links of a report"
+description: "Returns the links found in the investigated email. Their destinations are resolved in the background: `linksDestinationsScrapStatus` tells whether that is done."
+sidebar_label: "Get the links of a report"
+hide_title: true
+hide_table_of_contents: true
+api: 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
+sidebar_class_name: "get api-method"
+info_path: platform-api/easydmarc-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get the links of a report"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/v2/email-investigation/{id}/links"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the links found in the investigated email. Their destinations are resolved in the background: `linksDestinationsScrapStatus` tells whether that is done.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"id","required":true,"in":"path","description":"ID of the report.","schema":{"type":"string"}},{"name":"X-EasySender-OrganisationId","in":"header","description":"ID of the organisation the request acts in. An API key of a partner must send it: without it the request is refused with 403. A key that belongs to one organisation may leave it out, and is refused with 403 when it names another organisation.","required":false,"schema":{"type":"string"}},{"name":"X-EasySender-WorkspaceId","in":"header","description":"Scopes the request to the specified workspace within the organisation.","required":false,"schema":{"type":"string"},"x-internal":true},{"name":"x-request-source","in":"header","description":"Product the request is made from: `easysender` or `platform` (case-insensitive). Operations that keep the data of each product apart require it and answer 400 without it. An API key needs none: its requests are always `platform`, whatever it sends.","required":false,"schema":{"type":"string","enum":["easysender","platform"]},"x-internal":true},{"name":"workspaceIds","required":false,"in":"query","description":"Scopes the request to workspaces within the organisation.","schema":{"type":"array","items":{"type":"string"}}},{"name":"workspaceId","required":false,"in":"query","description":"Scopes the request to a workspace within the organisation.","schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"The links of the report.","content":{"application/json":{"schema":{"type":"object","properties":{"linksDestinationsScrapStatus":{"description":"`PROCESSING` while the destinations of `links` are still being resolved, otherwise `DONE`.","allOf":[{"type":"string","enum":["PROCESSING","DONE"],"description":"`PROCESSING` while the destinations of `report_links` are still being resolved, otherwise `DONE`.","title":"LinksDestinationScrapProcessStatus_3"}]},"reportId":{"type":"string","description":"`report_id` of the report, even when the request used its internal `id`."},"links":{"description":"Links in the HTML body of the email, as in the report's `report_links`. Empty for Basic reports.","type":"array","items":{"type":"object","properties":{"url":{"type":"string","description":"The URL found in the email"},"type":{"description":"`image_link` when the link wraps an image, otherwise `anchor_link` (URLs found in the text included).","allOf":[{"type":"string","enum":["anchor_link","image_link"],"description":"`image_link` when the link wraps an image, otherwise `anchor_link` (URLs found in the text included).","title":"ReportContentLinkType_3"}]},"status":{"description":"`PROCESSING` while the destination is being resolved, `DONE` once it is (see `redirectChain`), `UNKNOWN` when it could not be.","allOf":[{"type":"string","enum":["PROCESSING","DONE","UNKNOWN"],"description":"`PROCESSING` while the destination is being resolved, `DONE` once it is (see `redirectChain`), `UNKNOWN` when it could not be.","title":"ReportUrlDestinationStatus_3"}]},"redirectChain":{"description":"Responses received when `url` was opened: each redirect, then the final page. Only when `status` is `DONE`.","type":"array","items":{"type":"object","properties":{"url":{"type":"string","description":"Link target as written in the HTML: an anchor's `href`, or a URL found in the text. Each URL appears once per report."},"statusCode":{"type":"number","description":"HTTP status code of the redirect"},"schema":{"description":"URL schema (http/https)","allOf":[{"type":"string","enum":["http","https"],"description":"URL schema (http/https)","title":"UrlSchema_3"}]}},"required":["url","statusCode","schema"],"title":"RedirectEntry_3"}},"link":{"type":"string","description":"Visible text of the link, trimmed. For an image link, the image's `alt` text; for a URL found in the text, the URL itself."}},"required":["url","type","status"],"title":"EmailInvestigationReportLinks_3"}}},"required":["linksDestinationsScrapStatus","reportId","links"],"title":"EmailInvestigationReportLinksResponseGateway_3"}}}},"400":{"description":"Request is invalid."},"401":{"description":"Request authentication is required."},"403":{"description":"Request is not authorized."},"404":{"description":"No report with this ID exists."}}}
+>
+  
+</StatusCodes>
+
+
+      

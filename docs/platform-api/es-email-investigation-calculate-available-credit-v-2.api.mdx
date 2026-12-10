@@ -1,0 +1,72 @@
+---
+id: es-email-investigation-calculate-available-credit-v-2
+title: "Get email investigation credits"
+description: "Returns the number of Advanced report credits the organisation has left, or `null` when its plan does not include Advanced reports."
+sidebar_label: "Get email investigation credits"
+hide_title: true
+hide_table_of_contents: true
+api: eJzlV99v2zgM/lcE3csd4PxY16e85bau6AGHFW0PPWAoUsZmEl1lySfJSbMg//tI2W7iJk2b2x4OWF8aRzT56SP5kVnJDH3qVBGUNXIgrzCUzngRZihMmY/RCTsRw2wOJsVMOCysCyJ1mKlQWVk3BaM8sAMxAy80TkJCX4t7U2p9LxYzNIKtCw1GZBa9MDYIZVJdZvjct+/KRNoCXXR4kREm9CPMQemRMnP0QU3j0SgFnZYaAo5gTqcw1jiqgI3mJ+SkAAc5BnReDr6spKEHcvZ35wz88hpNhq7zeQs7hUqkYg5mCHRIT21qLj4yFTtX5i8c/lsSMgEpXVOZrhgaMby8EA+45HdAEJZgiMu8JCtPwYmQgVioMLMlURFaXpSnj5PSEydsIU7778ljdBZmEMQYtTVTYt8Ka56hyWFJCYA5slPynQjgYLsem7QI5sWTlSUIruWMM8GYFJEqBxPQHhPp0xklQw5WMiwLJtQHp8xUrtfJfo5vrXvwBaT4KsHXKeXdt6igK/KjLzBVE8XwG2/xIsrs5OM40Il87ChDNWJAy0FwJW5d47FTw+h4W7oUX4F/6WxWpjupzMlYTJzNB+IeiRYfabmPDUIdESbW5ffi1xQ8EhQ69SqoOf7WFZ+bLvBV3h8Qi+g9gwBcVwjpTBR1WOAaE/XVObGceDB+QVk97fe3iq1VngYx44Y0OIhNWiOniiAvoBew9Fs4Eyob6rg5+VRVIfujCE8kkqpQP8oNFdyqtX95dzgji00t+X1hY3oIv1u+sbieHPpD9bRzG3AOOIQKmPt9vbAf8w+BDG/rgZf79I5R+ILKCiP2k36f/7Vj37T0v9H7Z9LOcVJLyTKBPUBRaJVGBL1/PLtZ7cKonDJFlOrTfaGvNr1Dgg9aZV0Zbd+9bAslcWBCHb3Su4ro+t33B+PwPGIX1qmv8RV6x2NaOhWWcXiMkdrB0cc7pi/AlGeKPOOpJC62p5KkYxo6M8uDa4ohzqEwo4fe/KQXx1inNcZ6FbecMXTzZliVTrPQhFD4Qa8XyBwK1eWeyXJwaRdyyUAajNfMcpXN3yPSYckxn0hnRzvldY6G9QXFktSNRhc1Ac+UBxoLpadS2SK1qSf2VVOR1B8+UdsCpV/+cXvDVI8PxD/Ox1P5vPZG0grDuVNmYmN4FTQf8Dj6+Ofw6oO4rJWG9Y9eZMIrNt51+93+DkeskjQ50SGtKIJerPvsa63L9fw3uBCbGI2akc5qLTj9XlACSZ3j8KVCqLSZBJZ2GN0MZdiIcpR73qW46ezCCGc1+qbdaMvgy9X68hSXTttlsymX1ObVrNN2Gok5YNhT+bTHdt0iCvYY0oeps6XJPlhtKSvyl0/xj85Ahxt8DC0UzH9hfcjBbKE8xyBi9YtW9TfK8pz41UZX/icraV1iga7bo7dIttc136u6w7/IuHbu6XHOW9Xl1LMz4oaNV6sxjfy/nF6v+etqBHDvZ4ScdtnNiHiRme+ZaXvvQ7W3O2VJgks2lTzUvhfcG6fX29C1wN3xg1OMLup00uxpx3H6U275B+g+/Hvph9bGf9j03wr89oWiOQr1T7zgH+B5z6+kFr+V1ZDWiyJsne0si+vtzen8jMc6tLeIZztAbOxmITfLLd8krdHihpcZktcGalxuKBDtnt8ACFjxCg==
+sidebar_class_name: "get api-method"
+info_path: platform-api/easydmarc-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get email investigation credits"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/v2/email-investigation/credit"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the number of Advanced report credits the organisation has left, or `null` when its plan does not include Advanced reports.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"X-EasySender-OrganisationId","in":"header","description":"ID of the organisation the request acts in. An API key of a partner must send it: without it the request is refused with 403. A key that belongs to one organisation may leave it out, and is refused with 403 when it names another organisation.","required":false,"schema":{"type":"string"}},{"name":"X-EasySender-WorkspaceId","in":"header","description":"Scopes the request to the specified workspace within the organisation.","required":false,"schema":{"type":"string"},"x-internal":true},{"name":"x-request-source","in":"header","description":"Product the request is made from: `easysender` or `platform` (case-insensitive). Operations that keep the data of each product apart require it and answer 400 without it. An API key needs none: its requests are always `platform`, whatever it sends.","required":false,"schema":{"type":"string","enum":["easysender","platform"]},"x-internal":true},{"name":"workspaceIds","required":false,"in":"query","description":"Scopes the request to workspaces within the organisation.","schema":{"type":"array","items":{"type":"string"}}},{"name":"workspaceId","required":false,"in":"query","description":"Scopes the request to a workspace within the organisation.","schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"The number of credits left, or `null`.","content":{"application/json":{"schema":{"type":"number"}}}},"400":{"description":"Request is invalid."},"401":{"description":"Request authentication is required."},"403":{"description":"Request is not authorized."}}}
+>
+  
+</StatusCodes>
+
+
+      

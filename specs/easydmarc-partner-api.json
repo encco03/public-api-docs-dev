@@ -119,7 +119,7 @@
             "required": false,
             "in": "query",
             "schema": {
-              "$ref": "#/components/schemas/OrderEnum_3"
+              "$ref": "#/components/schemas/OrderEnum_4"
             }
           },
           {
@@ -1301,7 +1301,7 @@
                 "schema": {
                   "allOf": [
                     {
-                      "$ref": "#/components/schemas/Page_3"
+                      "$ref": "#/components/schemas/Page_4"
                     },
                     {
                       "properties": {
@@ -1757,7 +1757,7 @@
           "hasNextPage"
         ]
       },
-      "Page_3": {
+      "Page_4": {
         "type": "object",
         "properties": {
           "data": {
@@ -1775,7 +1775,7 @@
           "meta"
         ]
       },
-      "OrderEnum_3": {
+      "OrderEnum_4": {
         "type": "string",
         "enum": [
           "ASC",
@@ -1866,7 +1866,7 @@
         "type": "object",
         "properties": {}
       },
-      "PlanFeatures_3": {
+      "PlanFeatures_4": {
         "type": "object",
         "properties": {
           "domain_count": {
@@ -2374,7 +2374,7 @@
             },
             "allOf": [
               {
-                "$ref": "#/components/schemas/PlanFeatures_3"
+                "$ref": "#/components/schemas/PlanFeatures_4"
               }
             ]
           },
@@ -2565,6 +2565,14 @@
           "priceId"
         ]
       },
+      "PartnerOrganizationUserStatus_3": {
+        "type": "string",
+        "enum": [
+          "active",
+          "invite_pending",
+          "deactivated"
+        ]
+      },
       "PartnerOrganizationUser_3": {
         "type": "object",
         "properties": {
@@ -2583,15 +2591,22 @@
             "description": "Display name of the user. May be empty if not set.",
             "example": "Jane Doe",
             "nullable": true
+          },
+          "status": {
+            "description": "Account status of the user in this organization. `invite_pending` means the user was invited and has not accepted the invitation or signed in yet; otherwise the account status (`active` once they have signed in). `null` when account-service holds no account record for the user.",
+            "example": "active",
+            "nullable": true,
+            "$ref": "#/components/schemas/PartnerOrganizationUserStatus_3"
           }
         },
         "required": [
           "id",
           "email",
-          "name"
+          "name",
+          "status"
         ]
       },
-      "UserAvatar_6": {
+      "UserAvatar_7": {
         "type": "object",
         "properties": {
           "url": {
@@ -2601,7 +2616,7 @@
           }
         }
       },
-      "UserAvatarColorRgb_6": {
+      "UserAvatarColorRgb_7": {
         "type": "string",
         "enum": [
           "#DA6969",
@@ -2617,19 +2632,19 @@
           "#ABB0CB"
         ]
       },
-      "UserAvatarColor_6": {
+      "UserAvatarColor_7": {
         "type": "object",
         "properties": {
           "color": {
             "allOf": [
               {
-                "$ref": "#/components/schemas/UserAvatarColorRgb_6"
+                "$ref": "#/components/schemas/UserAvatarColorRgb_7"
               }
             ]
           }
         }
       },
-      "UserPersonalInfoChange_3": {
+      "UserPersonalInfoChange_4": {
         "type": "object",
         "properties": {
           "firstName": {
@@ -2652,7 +2667,7 @@
           "lastName"
         ]
       },
-      "Permission_3": {
+      "Permission_4": {
         "type": "string",
         "enum": [
           "owner",
@@ -2662,7 +2677,7 @@
           "viewer"
         ]
       },
-      "UserPermissionUser_3": {
+      "UserPermissionUser_4": {
         "type": "object",
         "properties": {
           "email": {
@@ -2674,21 +2689,21 @@
           }
         }
       },
-      "OrganizationInvitedPermission_3": {
+      "OrganizationInvitedPermission_4": {
         "type": "string",
         "enum": [
           "admin",
           "no_access"
         ]
       },
-      "UserPermissionOrganization_3": {
+      "UserPermissionOrganization_4": {
         "type": "object",
         "properties": {
           "role": {
             "example": "admin",
             "allOf": [
               {
-                "$ref": "#/components/schemas/OrganizationInvitedPermission_3"
+                "$ref": "#/components/schemas/OrganizationInvitedPermission_4"
               }
             ]
           },
@@ -2701,7 +2716,7 @@
           "role"
         ]
       },
-      "ProductInvitedPermissionRole_3": {
+      "ProductInvitedPermissionRole_4": {
         "type": "string",
         "enum": [
           "admin",
@@ -2709,7 +2724,7 @@
           "no_access"
         ]
       },
-      "ProductType_9": {
+      "ProductType_11": {
         "type": "string",
         "enum": [
           "dmarc",
@@ -2717,14 +2732,14 @@
           "inguard"
         ]
       },
-      "UserPermissionProduct_3": {
+      "UserPermissionProduct_4": {
         "type": "object",
         "properties": {
           "role": {
             "example": "admin",
             "allOf": [
               {
-                "$ref": "#/components/schemas/ProductInvitedPermissionRole_3"
+                "$ref": "#/components/schemas/ProductInvitedPermissionRole_4"
               }
             ]
           },
@@ -2736,7 +2751,7 @@
             "example": "dmarc",
             "allOf": [
               {
-                "$ref": "#/components/schemas/ProductType_9"
+                "$ref": "#/components/schemas/ProductType_11"
               }
             ]
           },
@@ -2751,7 +2766,7 @@
           "type"
         ]
       },
-      "UserPermissionResourceGroup_3": {
+      "UserPermissionResourceGroup_4": {
         "type": "object",
         "properties": {
           "resourceGroupId": {
@@ -2762,7 +2777,7 @@
             "example": "admin",
             "allOf": [
               {
-                "$ref": "#/components/schemas/Permission_3"
+                "$ref": "#/components/schemas/Permission_4"
               }
             ]
           },
@@ -2776,14 +2791,14 @@
           "role"
         ]
       },
-      "UserPermissionResource_3": {
+      "UserPermissionResource_4": {
         "type": "object",
         "properties": {
           "role": {
             "example": "admin",
             "allOf": [
               {
-                "$ref": "#/components/schemas/Permission_3"
+                "$ref": "#/components/schemas/Permission_4"
               }
             ]
           },
@@ -2806,34 +2821,34 @@
           "resourceId"
         ]
       },
-      "UserPermissionV1_3": {
+      "UserPermissionV1_4": {
         "type": "object",
         "properties": {
           "users": {
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/UserPermissionUser_3"
+              "$ref": "#/components/schemas/UserPermissionUser_4"
             }
           },
           "organization": {
-            "$ref": "#/components/schemas/UserPermissionOrganization_3"
+            "$ref": "#/components/schemas/UserPermissionOrganization_4"
           },
           "products": {
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/UserPermissionProduct_3"
+              "$ref": "#/components/schemas/UserPermissionProduct_4"
             }
           },
           "resourceGroups": {
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/UserPermissionResourceGroup_3"
+              "$ref": "#/components/schemas/UserPermissionResourceGroup_4"
             }
           },
           "resources": {
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/UserPermissionResource_3"
+              "$ref": "#/components/schemas/UserPermissionResource_4"
             }
           }
         },
@@ -2880,7 +2895,7 @@
             "description": "Avatar image information for the user. May contain URL or image data.",
             "allOf": [
               {
-                "$ref": "#/components/schemas/UserAvatar_6"
+                "$ref": "#/components/schemas/UserAvatar_7"
               }
             ]
           },
@@ -2888,7 +2903,7 @@
             "description": "Color scheme for the user's avatar when no image is set. Used for generating colored initials.",
             "allOf": [
               {
-                "$ref": "#/components/schemas/UserAvatarColor_6"
+                "$ref": "#/components/schemas/UserAvatarColor_7"
               }
             ]
           }
@@ -2915,7 +2930,7 @@
             "description": "Permission configuration including user list and role assignments",
             "allOf": [
               {
-                "$ref": "#/components/schemas/UserPermissionV1_3"
+                "$ref": "#/components/schemas/UserPermissionV1_4"
               }
             ]
           },
@@ -2944,7 +2959,7 @@
             "description": "Permission configuration including user details and role assignments",
             "allOf": [
               {
-                "$ref": "#/components/schemas/UserPermissionV1_3"
+                "$ref": "#/components/schemas/UserPermissionV1_4"
               }
             ]
           },
@@ -3019,7 +3034,7 @@
             },
             "allOf": [
               {
-                "$ref": "#/components/schemas/UserPersonalInfoChange_3"
+                "$ref": "#/components/schemas/UserPersonalInfoChange_4"
               }
             ]
           },

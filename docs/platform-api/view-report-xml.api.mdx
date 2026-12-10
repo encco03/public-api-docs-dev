@@ -1,0 +1,77 @@
+---
+id: view-report-xml
+title: "ViewReportXml"
+description: "Retrieves a previously uploaded DMARC aggregate report by its report ID."
+sidebar_label: "ViewReportXml"
+hide_title: true
+hide_table_of_contents: true
+api: eJztWN1v2zYQ/1cI7SUBFDvLuj7kzUvSIuuKBWnWFUgCg5bOMhuKVPlhxzP8v++OlG0plr01xYAOSF4i6Y73fb87epHoCgx3QqvLPDlNPgqYXUOljftUyiRNDNhKKws2OV0kJ8fH9C8HmxlR0Rk88fs7ZMu0cqAcUXlVSZEFif3PllgWic0mUHJ6qgzpcyIKzLnr+OrK6lyXXISjbl4BarHOCFWgJuWl5COJ35zxsEyTEhzvlmOCH0ORb8vBc9oUQ8VL6CSitUJ2UqzjKBMV7jio8j3ER2f4kGLFM7RLjXU3mzHadFCWlI4vXhhAj24b7jWcWZneMrRhVqcRK5X36UqlHn2GzCGB57mgVHJ51YjtmEsLyCwcJSLBUok1877OxfAn8qPSWAjzKz+Swk4g305QZBjmO5K9FjGs9hFtN5XbatxNyB9E2S0wc43vypcjMBiDsTYlR0qSa0+V9zQRbTcaRjdNrA1aqY/KvjngV+0Qx7g/lvJs04/7i2jTa8+1pYUY1zVckCFPNIUefa6SQSU++CwDa9cauvUGxaT61fGrbayK/Expx8baq/z5yIXd5bw90zn8q4rZ3dQpmuiwY+2WjuWu2BDlaRTbfmL6Ub7PHOOMONlMuAk+W3BMj9lGDXtH74HlJtmE+xoybfJhtLHn1YPSMzXsSGojDN8KIpjiCxKwTuXrVSZPTrYz+ZFLkYdUsaj2JZPffyZ/7tofLjFrBgWiS2YK5iWd/5N0Lp/6dg1oFUzRdo6OwFRob+Wc+UpqnkPOzt8Prs8YLwoDBa4iLO4vbDRnwtnV2+V5706hJG+UZW6CXHzGPr3/jdXlEKKCn7URhaCqqc+NhYR09bJaCe/UwVpsikcKrsRfETRoWUpZHuzgqsDneiNitBGlsQrtYXqn4ghn1WrG0iHODuK0T1kY5/gPh3vKIm/KrB8d1c8oAEyGlvMCDpFP5dEtsFpOUVotPooLZmEABopxj6lhUhcMzxqMkWWZAbQ3Z7MJIJ15bBg2xSlIAa/9xEj1qFx4YakKButgx8lnqQgsZN4IN0cGfKu4QZ3YgnRgkdAelnzxYOa0a4f1OGkG7jJPmoVGO3ja6MWtZaNbYrT2mbImgOVkNsIej4DbeV5ykx01TW0Jr2t6t/T7cJOYaLoEFUDNUXE3wZf+9KS/LtqjaLntU9zrl6PHcFOK8BWj6I0kQ52r7Gm/7wC7sRK9tZk9XibLRiY+kFURvn4BbsAMPKleG0mCtqDkLSi6uAGba28YD8sRc/oBa8Nb9AkrCAtNOQTOpHacZI2CAvwSH96sAPHXP28I80Z79H+djDVI/9OJtKWGcGV9M6oR6AIDF9HjSnJHGM4GV5d4kAIeo/Fj77h3vBUj5MLOGIMBlQGufKYFApYhEFAzKpixjY6q1tFjAykZVYFl4TIVwRrrIXQx+sEyLiU1ZABxRUaxB5ijTO7YhNsAbAjQzGgJtlcPNR5vGXX1rvUitV02m3LJdBn2+iOEgxCYPYx9URZ94utV4b484tlDYWjZPdOSBl3yw5vwR/Av3Q1eB1tWLMPFyrqSq4aVtGzXGMLiDwOtQC820/plDHxHYyD2lcMc97GqET2XdZEtanS7TaYnVAhP8Y166wnCIV5NsC7ozGIx4hb+MHK5pM8R3An3cmHpt5kN3u6skoPrGpoP2S5DsZO6hs+US0/MCQ2E/0BhYzZtVN3TixHxh6fbe2Sup9DXeb1f855B1nI6cg8Q8SvXoG1tya2Z9vYCsXn5N9sX+5o=
+sidebar_class_name: "get api-method"
+info_path: platform-api/easydmarc-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"ViewReportXml"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/v2/aggregate-reports/view-report-xml"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Retrieves a previously uploaded DMARC aggregate report by its report ID.
+Returns the raw XML content of the original report file, report metadata
+(report ID, organization name, date range, contact info, errors),
+policy published data (domain, adkim, aspf, policy, sub-policy,
+percentage), and the resolved policy domain name.
+An audit log entry is created when a user views a report XML.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"in":"query","name":"organizationId","required":true,"schema":{"type":"string"}},{"in":"query","name":"reportId","required":true,"schema":{"type":"string"}},{"in":"header","name":"x-easydmarc-organization","required":false,"schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"OK","content":{"application/json":{"schema":{"properties":{"data":{"properties":{"tmpDomain":{"type":"string","nullable":true},"metadata":{"properties":{"report_id":{"type":"string"},"org_name":{"type":"string"},"email":{"type":"string"},"start_date":{"type":"string"},"end_date":{"type":"string"},"extra_contact_info":{"type":"string"},"error":{"type":"string"}},"required":["report_id","org_name","email","start_date","end_date","extra_contact_info","error"],"type":"object","additionalProperties":false,"title":"XmlReportMetadata_3"},"policyPublished":{"properties":{"policy_domain":{"type":"string"},"policy_p":{"type":"string"},"policy_sp":{"type":"string"},"aspf":{"type":"string"},"adkim":{"type":"string"},"pct":{"type":"number","format":"double"}},"required":["policy_domain","policy_p","policy_sp","aspf","adkim","pct"],"type":"object","additionalProperties":false,"title":"XmlReportPolicyPublished_3"},"xmlContent":{"type":"string"}},"required":["tmpDomain"],"type":"object","additionalProperties":false,"title":"ViewReportXmlResponse_3"}},"required":["data"],"type":"object","additionalProperties":false,"title":"ApiSuccessResponse_ViewReportXmlResponse__3"}}}},"404":{"description":"Report not found","content":{"application/json":{"schema":{"properties":{"statusCode":{"type":"number","format":"double"},"error":{"type":"string"},"details":{"properties":{},"additionalProperties":{},"type":"object","description":"Construct a type with a set of properties K of type T","title":"Record_string.unknown__3"}},"required":["statusCode","error"],"type":"object","additionalProperties":false,"title":"ApiErrorResponse_6"}}}},"422":{"description":"Validation error","content":{"application/json":{"schema":{"properties":{"statusCode":{"type":"number","format":"double"},"error":{"type":"string"},"details":{"properties":{},"additionalProperties":{},"type":"object","description":"Construct a type with a set of properties K of type T","title":"Record_string.unknown__3"}},"required":["statusCode","error"],"type":"object","additionalProperties":false,"title":"ApiErrorResponse_6"}}}},"500":{"description":"Internal server error","content":{"application/json":{"schema":{"properties":{"statusCode":{"type":"number","format":"double"},"error":{"type":"string"},"details":{"properties":{},"additionalProperties":{},"type":"object","description":"Construct a type with a set of properties K of type T","title":"Record_string.unknown__3"}},"required":["statusCode","error"],"type":"object","additionalProperties":false,"title":"ApiErrorResponse_6"}}}}}}
+>
+  
+</StatusCodes>
+
+
+      

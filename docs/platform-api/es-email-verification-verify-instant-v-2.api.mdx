@@ -1,0 +1,72 @@
+---
+id: es-email-verification-verify-instant-v-2
+title: "Verify email addresses"
+description: "Starts verifying the given email addresses and returns one verification per address. Verification runs in the background: a verification is final once its `state` is `ready`. Read the results with `POST /email-verifications/batch-items/search`. An API key must name the workspace to verify in with the `workspaceId` query parameter: without it the request is refused with 400."
+sidebar_label: "Verify email addresses"
+hide_title: true
+hide_table_of_contents: true
+api: eJztWd1v2zgS/1cI3csu4I+03XtYP53bpkUOV6RIspsDgiCiJdrmRiJ1JBXHG+R/v5kh9WXJrn1bYB/29mFTy9TMj/P5m/FLlAqbGFk4qVU0i64dN86yJ2HkcivVirm1YCv5JBQTOZcZ42lqhLXCMq5SZoQrjbJMK+HfkQlHSawQpjo6Yb+2vzElnJeKBC948rgyulTpjPGuAGnZUiqegehEMAmYYuu4EzF+ExvB0208YVfwlySBojKDQxvp1iz+enl9w6YEeNyWaqcL7pL1WDqR26kV3CRrkDJXbP71gj2KLctL65jiuSCpG20ebcEBgNPBJgidlOD3cX3gIo3Zf0phtqzgBl53wszonC4doA8Y4QSIhwsYsSytSL2kn87OJtEo0mAzQnmRgiOEfSD8D238/sP2QSqwhXIPT2/hvVqhjWZ3LxGCh/dbyOAMqpZGgOAlz6wYRRKdTYDh250QSACJ7SCG2/OWMRB18KA2K66kJXR4CZusAXY0e4nctkAc1hkIo+j1dVRD+/f4nNvttVCpMOPLlgCCSsjW4FdhetAuPjK97OntQOWJw/DqOBXe4egXpyAqycMWlINbTnDRO5BIwtyaO7YQmVYri4bB0O+gyfmWZYI/YdQykD2iTBmQyDZrSCvp4w3zSQME0zNpz3cn2/i2EwuHDDzse/xoC5FAHCL8Y+LgeNCj6HksFYQvJHs0c6YUrWs8jwOMsdWlScQ34H81Oi2TnitzOMyWRuczFgswiyWzxACaxUXG3VKbPGY/JNwKgALfWumg5P04YZdVTlrv90chCpKecscxrgRP1qwIajnGGAtXR8ei47myG/AqJHkr2DrhqYRILVMQSDMqdAE5RARI4dmGb20L5wjCBuogVALUgFexJxl8FAlV5lAqosYUWEWC/Oj+sEdadcV+l8JSC7Qn1RVuDEcVVMqHcuH13qMDNe91usUjDVi81ChKNNxSOfyKF0UWiuz0N4twX/o69eI3kTg0lsFi7aQgzVSn51VfxCe5VBce15tdI5zvdNG6seAtj75b2/B3uwDg4k66DN/4wlXJswvfLkh1uxdfefM8vEORJNMWEOr+Dm/P3uCfLvpOJ7fIFUQ6YTfrbve3LIEGDV8xiKgWg6hvjXc91fj7jLLHKTIdCv197aSNfoI1iXjCxUky6pjGQlEZoCe8Q4YaQy22vsoi89hPX+JaiV1zKjEEtu3/byP2AEBnh9CRoDZpOOHmLZq0c91WoyQFROH6YQWs05V2yBlQsZ1+LyrMvmbX7DSGWigzKrVIK0cVMfSkMfakMK65JIYdz7LLJRGlfWWxrQ8e18qo2oF0zK8/DX43sf8lbT+rPRpM6nuf0yCkb/Irej4Y/+xTQ7wHSPeQEfckoSUofeWXoA9kBNY+nITHuCoVmURRiwyZAYwRnc9G2sctPX9UeqP6fjsORmXygfKJrz38vTI0D6Vr19D4vK6EXtdx1+NJIgqoDqQZnuOfhX4+fwa3U/PVmZgnCcxPaHp/ep7hyWWZQdWHsxS06JtGilRPPJPp9VY5/tx8/qjhe9V8/sUiAchF8+QLnk4l9AgbLAw1XIFsuOi5MdqQsXIBFIeszp9AIZ68zl1BT8Rz4aHQ6Z4/9prqkAt0VtJoFOJ9aURtk6aELTSYiqteDbtdC+LcqC4UQgx1KOCcoaRQIyGqnyTwpBGzJfA9btlnfO47BQzAIv0ArRi4W0sl+HAxQFHDQUaTgL+ptP3+U2kcKsMKnEsOCDSmq+CLD5IacxXW4XqtK2i9ysSIShKKjP08AlMIo3whHNJei9WgIQ+jqAzLgaEmpakMuYJiAnyW/XB9/vlHhOgEzmsdfAfw7PCeUF7q3Ot6v0WDrsFwmdiXwCFyQivGyyIR5hA/EdB8McaYbsjZnm54i1h77W/DazoPRKl3AYkNpqIaO328apZ1CW8QHk3wArMDrTB+DJWmekQKKY5cjj4lWZniTMrgcSlw6RF3WWbseY605CA6J3coRRNqMf/HIvZzr4JxUhfjDAaYjKVUc2YoYo3LpjoTIDcgDBIgOStPopSfotHAMCtbvhJhaqYBjPR4pKRE0g4gFc8Uwz8NMdnq7rxE6a61dqocFN59d9BudHkQoY38vXrl7c/9V260hjFUbevhDndXzmwZX7pQf3zBwHSFlNEw1lVbsphOjud4MmZ+9PWxRLkl3Za6yEIAJYSCcXePo4/jK9wHhXmjHRQYPjlkp8Y1E9RyatvcreHT9OntAO3EUBTmqVowlSbDCdy5ws6mUweX4YWc4DCZ5twkE55HCKDCdo1E3tOB94RwXqKuuqKgoF42fRYKB2/BtjD2M+xsFjnkI+RYaTFSGrdVwyFVJ2+CUfjHpyqN/3l7Q6X6gP7TZNQTyrfeGHXUoM9wwLlq5tLzZ54XmRiaI++qWoPVSaqlJtRVKwR7f/wyv/rAvobJHfcJnq9ab8Q3k7PJWc+0uHUwYimMQH6HHcjP2r+HiSTs05TYsEZHtR2YMOAXDKPF+vHP5xvEjd91QKFPgNdUSy7eLDmoWqyhFmBuQjVnSF7qQZAn1K3DjqHWi6ShE21NlCU697ujTK/IMAcOTmW+muK5SUGVu1k7f9AZEJFZ9LdP9B+xMncjnl0HBboNEwUSuIXyV78P3lmL79r7pRl0/79c//OW6yELHbh2CsEMRPc1xNZLKH53EW3TB8ofFLM1lkk48vKy4Fb8YrLXV3zs91xYFIEWIxlq9mD7g+CPrNcHrwGm7S38qRnC0whXd38U3HEruuOw2Q64e/xgpOeRd1jnwmb3NJv+JX8XOGDvw7+wfNfY+B9+GzgW+O33iOi/8E8CB+w88LtKx77+1AdvxfENCmpO9Na1zRtz2kEcPNtmn9hKsB+H/XyuU3zH8A1OPfB/QIO/i5K1aYGPz16ijKtVCSMAfO9lYoPmXVq3Q8raexag4S2EUNLpxA2ySyjrlYmIbeJk+Pr6XyvH+mA=
+sidebar_class_name: "post api-method"
+info_path: platform-api/easydmarc-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Verify email addresses"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v2/email-verification"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Starts verifying the given email addresses and returns one verification per address. Verification runs in the background: a verification is final once its `state` is `ready`. Read the results with `POST /email-verifications/batch-items/search`. An API key must name the workspace to verify in with the `workspaceId` query parameter: without it the request is refused with 400.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"workspaceId","required":false,"in":"query","description":"Scopes the request to a workspace within the organisation.","schema":{"type":"string"}},{"name":"X-EasySender-OrganisationId","in":"header","description":"ID of the organisation the request acts in. An API key of a partner must send it: without it the request is refused with 403. A key that belongs to one organisation may leave it out, and is refused with 403 when it names another organisation.","required":false,"schema":{"type":"string"}},{"name":"X-EasySender-WorkspaceId","in":"header","description":"Scopes the request to the specified workspace within the organisation.","required":false,"schema":{"type":"string"},"x-internal":true},{"name":"x-request-source","in":"header","description":"Product the request is made from: `easysender` or `platform` (case-insensitive). Operations that keep the data of each product apart require it and answer 400 without it. An API key needs none: its requests are always `platform`, whatever it sends.","required":false,"schema":{"type":"string","enum":["easysender","platform"]},"x-internal":true},{"name":"workspaceIds","required":false,"in":"query","description":"Scopes the request to workspaces within the organisation.","schema":{"type":"array","items":{"type":"string"}}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"required":true,"content":{"application/json":{"schema":{"type":"object","properties":{"emailAddresses":{"minItems":1,"description":"Email addresses to verify.","type":"array","items":{"type":"string"}}},"required":["emailAddresses"],"title":"ManualInstantEmailVerificationRequest_3"}}}}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"201":{"description":"Verification started. The verifications created for the given addresses.","content":{"application/json":{"schema":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","description":"ID of the verification."},"batchId":{"type":"string","description":"ID of the request that created the verification. Verifications created by the same `POST /email-verifications` request share it."},"emailAddress":{"type":"string","description":"Verified email address."},"workspaceId":{"type":"string","description":"ID of the workspace the verification belongs to."},"state":{"description":"Status of the verification: `toBeVerified` or `verifying` while it runs, `ready` once `result` is final.","allOf":[{"type":"string","enum":["toBeVerified","verifying","ready"],"description":"Status of the verification: `toBeVerified` or `verifying` while it runs, `ready` once `result` is final.","title":"ManualListEmailVerificationStatus_3"}]},"result":{"description":"Result of the verification. Final once `state` is `ready`.","allOf":[{"type":"object","properties":{"status":{"description":"Overall result of the verification.","allOf":[{"type":"string","enum":["deliverable","undeliverable","risky","unknown"],"description":"Overall result of the verification.","title":"EmailVerificationResult_5"}]},"reason":{"description":"Reason for the result.","allOf":[{"type":"string","enum":["acceptedEmail","mailboxExists","roleAccount","acceptAll","fullInbox","rejectedEmail","invalidSyntax","invalidDomain","invalidUsername","invalidMx","disposable","connectionError","timeout","unavailableSmtp","unexpectedError"],"description":"Reason for the result.","title":"EmailVerificationResolution_3"}]},"freeAccount":{"type":"boolean","description":"Whether the address is at a free email provider, such as Gmail."},"burnedCredits":{"type":"number","description":"Credits used for this verification."},"provider":{"type":"string","nullable":true,"description":"Mailbox provider of the address, such as Google, or `null` when not known."},"isSeg":{"type":"boolean","nullable":true,"description":"Whether a secure email gateway (SEG) protects the address, or `null` when not known."}},"required":["status","reason","freeAccount"],"title":"SingleEmailVerificationResult_3"}]},"created":{"format":"date-time","type":"string","description":"When the verification was requested."}},"required":["id","batchId","emailAddress","state","result","created"],"title":"ManualInstantEmailVerification_3"}}}}},"400":{"description":"Request is invalid. This includes a value in `emailAddresses` that is not a valid email address, such as `a@b` with no top-level domain: nothing is verified or charged then, and the message names each such value with its index."},"401":{"description":"Request authentication is required."},"403":{"description":"Request is not authorized."},"429":{"description":"Too many requests. Retry after the number of seconds in the `Retry-After` header."}}}
+>
+  
+</StatusCodes>
+
+
+      

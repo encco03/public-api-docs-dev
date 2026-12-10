@@ -1,0 +1,78 @@
+---
+id: webhooks-get-webhooks
+title: "List webhooks for the current organisation."
+description: "Returns all webhooks configured for the current organisation. Requires the Organisation header. Read-only."
+sidebar_label: "List webhooks for the current organisation."
+hide_title: true
+hide_table_of_contents: true
+api: eJztVktv20YQ/isL9tICejhue3FPqpukLlo0cBI4gGEUK3JEbUzusrtDPSLov/ebJSlRliy3KNBTfZBJzvv1zWySjELqTcXG2eQquSWuvQ1KF4Va0nTu3GNQqbMzk9eeMjVzXvGcVFp7T5aV87m2JmgRH6lb+rM2nkJk+b1HUnPSGXnh0NnQ2WI9SgaJq8hH8k0G03etuT9y4u4ZTJX2uiQmH5Kr+01i8QLmT8NJmrra8rWzwRU0bKx96dQNEiPhNGbx5hvPYGemi0CDJKRzKnVytUl4XYnGwN7YPNkOnmTkJkOcZmbIKzeLgbmeKfU1k9WWv4kUsUKBlQmKVpTWjIzpXBsbeKTu5mSVKw3j6yCy55ppqdcKLhVBTXX6qNhFysz4wIeG5LOu8QtvUi2a6wCf5hrFSlMKSLobqcm7G/VI66BK6A1kM/XpIDXDm0yJO8jLD2opHkFjy2nJ4MUPjoOUD9CqplQ4m4slCRH2s1GyfZDshgp1oCD5vLy4kH+HWewKihQhz7SA+6GObs/qoukGdBlyySKrq6qQICE7/hxEwea4YG76mVKWDvHSSGwa813X9ji193otLcFUhpc1mOxkWzSdd4KA3FXOWP7oi9P0BcL6O/50IpBpGvdfBIFynXRmoYv6VBjb/ozcR/GOGQVmwwXty/hz9O62rXoUNmGSsln0VU8dBlNbsZp6kpad8Emf6io7Q3WHk/2i60amPxbrsDS7QvSc7XvW9+PI6nEODqJnx7pffFuXU+DOU9eWe1hrJI7V/moC91SLhu9ODdTtHmqMRZ2MjKLwvnqetwcfMtUmqM65Vvbbs3asa1Q4b760It+fcu2jpVWFnpQZJ78ASJH3zo9iOgJg0RteRzB3ou4Sjw+CIqxzwfgdVkh2VkNdmWFamGaE2NfAbloBKAKMNSshtvoTzl2ji4QoxwqZO1kz2C5xq/AcL+PF5bhXlMbdRmst05zMmatwNR4zcgD9I9JhnZXapyNdRujr4nkv8NSM3o+kPflJLRZ2HSGKkqe75S1Z2YCk1q72exh/BCzXAb3dq1jSrqw4WNEAvjQPb5wvNWYn+eXugxRlesb+P9Oxw92XJAYHZiIe2JmL5tv2fo3E/fTb5PZavSs044woZVdJnZDwJhuvRheji6McyUbzNCOcGynF+6M/mkG168nSUu1tVK0NLEQcMlLsoFBAz2qJHadQdqWx8RCHSrF80anxu7bdAoVOzXG5GoaNpVUeYBa6PaXTiFXtMbKzKxhy0Db7dkldKXldDQuXx8ScYRybMh8L36gCviHhuAxyj2snu3aFQ1WSr97EP9B0wR8wDwdeSP4rF7jUtuelIMv+pjt7yD0twma/nP/bC7HtKkaEY9TUxGVSN3u2GeH7ZHEJxmUPM+YIXQibzVQHAvRvt/IZOOYFdh4EG7zRU+lLIE+3bOPUZ3AHhP2d+Gwe/r8Lz9+FzxSvAeuXz/cWvhPIdAgPEaq4Rzs6Ew+A/u1rINn2L64Tfq0=
+sidebar_class_name: "get api-method"
+info_path: platform-api/easydmarc-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"List webhooks for the current organisation."}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/v2/webhooks"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+```
+x-api-clients: true
+```
+
+
+
+Returns all webhooks configured for the current organisation. Requires the Organisation header. Read-only.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"X-AccountConsole-OrganizationId","in":"header","required":false,"schema":{"type":"string"},"description":"Identifier of the organization (tenant) the request is executed against. When omitted, the gateway falls back to the first organization the authenticated user has access to. API keys may send X-Organization-Id instead; when they send neither, the organization the key belongs to is used."}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"Webhooks retrieved successfully.","content":{"application/json":{"schema":{"type":"object","properties":{"webhooks":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string"},"name":{"type":"string"},"endpointUrl":{"type":"string"},"events":{"type":"array","items":{"type":"string"}},"headers":{"type":"array","items":{"type":"object","properties":{"key":{"type":"string"},"value":{"type":"string"}},"required":["key","value"],"title":"WebhookHeaderResponse"}},"isActive":{"type":"boolean"},"createdAt":{"type":"string"},"updatedAt":{"type":"string"},"organizationId":{"type":"string"}},"required":["id","name","endpointUrl","events","isActive","createdAt","updatedAt","organizationId"],"title":"WebhookResponse"}},"total":{"type":"number"}},"required":["webhooks","total"],"title":"WebhookListResponse"}}}},"400":{"description":"Request is invalid."},"401":{"description":"Request authentication is required."},"403":{"description":"Request is not authorized."},"500":{"description":"Unexpected server error."}}}
+>
+  
+</StatusCodes>
+
+
+      

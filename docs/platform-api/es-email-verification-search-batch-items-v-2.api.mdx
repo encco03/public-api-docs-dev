@@ -1,0 +1,72 @@
+---
+id: es-email-verification-search-batch-items-v-2
+title: "Search email address verifications"
+description: "Returns a page of the verifications started with `POST /email-verifications`. `filter.query` matches the email address; the only sort field is `created`."
+sidebar_label: "Search email address verifications"
+hide_title: true
+hide_table_of_contents: true
+api: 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
+sidebar_class_name: "post api-method"
+info_path: platform-api/easydmarc-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Search email address verifications"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v2/email-verification/batch-items/search"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns a page of the verifications started with `POST /email-verifications`. `filter.query` matches the email address; the only sort field is `created`.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"X-EasySender-OrganisationId","in":"header","description":"ID of the organisation the request acts in. An API key of a partner must send it: without it the request is refused with 403. A key that belongs to one organisation may leave it out, and is refused with 403 when it names another organisation.","required":false,"schema":{"type":"string"}},{"name":"X-EasySender-WorkspaceId","in":"header","description":"Scopes the request to the specified workspace within the organisation.","required":false,"schema":{"type":"string"},"x-internal":true},{"name":"x-request-source","in":"header","description":"Product the request is made from: `easysender` or `platform` (case-insensitive). Operations that keep the data of each product apart require it and answer 400 without it. An API key needs none: its requests are always `platform`, whatever it sends.","required":false,"schema":{"type":"string","enum":["easysender","platform"]},"x-internal":true},{"name":"workspaceIds","required":false,"in":"query","description":"Scopes the request to workspaces within the organisation.","schema":{"type":"array","items":{"type":"string"}}},{"name":"workspaceId","required":false,"in":"query","description":"Scopes the request to a workspace within the organisation.","schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"required":true,"content":{"application/json":{"schema":{"type":"object","properties":{"page":{"type":"object","properties":{"index":{"type":"number","default":1,"minimum":1,"description":"Page number, starting at 1."},"size":{"type":"number","default":10,"minimum":1,"description":"Number of items per page."}},"required":["index","size"],"title":"Page_7"},"filter":{"description":"Filters.","allOf":[{"type":"object","properties":{"workspaceIds":{"description":"IDs of the workspaces to limit the request to.","type":"array","items":{"type":"string"}},"query":{"type":"string","description":"Text to search for: part of the email address when searching verifications, part of the file name when searching email lists."},"status":{"type":"string","enum":["deliverable","undeliverable","risky","unknown","toBeVerified","verifying","ready"],"description":"Verification status: an `EmailVerificationResult` on `batch-items`, a `ManualListEmailVerificationStatus` on `batches`."},"reason":{"description":"Verification reason/resolution (`batch-items`).","allOf":[{"type":"string","enum":["acceptedEmail","mailboxExists","roleAccount","acceptAll","fullInbox","rejectedEmail","invalidSyntax","invalidDomain","invalidUsername","invalidMx","disposable","connectionError","timeout","unavailableSmtp","unexpectedError"],"description":"Reason for the result.","title":"EmailVerificationResolution_3"}]},"verified":{"description":"Verified date range (`batch-items`).","allOf":[{"type":"object","properties":{"from":{"type":"string","format":"date-time","description":"Range start value (inclusive by default)"},"inclusiveFrom":{"type":"boolean","description":"Whether the `from` bound is inclusive"},"to":{"type":"string","format":"date-time","description":"Range end value (inclusive by default)"},"inclusiveTo":{"type":"boolean","description":"Whether the `to` bound is inclusive"}},"title":"RangeFilterBase_3"}]},"uploaded":{"description":"Uploaded date range (`batches`).","allOf":[{"type":"object","properties":{"from":{"type":"string","format":"date-time","description":"Range start value (inclusive by default)"},"inclusiveFrom":{"type":"boolean","description":"Whether the `from` bound is inclusive"},"to":{"type":"string","format":"date-time","description":"Range end value (inclusive by default)"},"inclusiveTo":{"type":"boolean","description":"Whether the `to` bound is inclusive"}},"title":"RangeFilterBase_3"}]}},"title":"ManualEmailVerificationFilterRequestGateway_3"}]},"sort":{"description":"Sort order. Newest first when omitted.","type":"array","items":{"type":"object","properties":{"field":{"pattern":"^[A-Za-z_][A-Za-z0-9_.]*$","type":"string","description":"Field to sort by: `created` when searching verifications, `uploaded` or `emailsCount` when searching email lists.","enum":["created","emailsCount","uploaded"]},"direction":{"description":"Sort direction. `ASC` when omitted.","allOf":[{"type":"string","enum":["ASC","DESC"],"description":"Sort direction. `ASC` when omitted.","title":"SortDirection_7"}]}},"required":["field"],"title":"ManualEmailVerificationSortGateway_3"}}},"required":["page","filter"],"title":"ManualEmailVerificationSearchRequestGateway_3"}}}}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"A page of verifications.","content":{"application/json":{"schema":{"allOf":[{"type":"object","properties":{"items":{"type":"array","items":{},"description":"Items of this page."},"totalCount":{"type":"number","description":"Number of items that match the request, on all pages."}},"required":["items","totalCount"],"title":"PageResponse_3"},{"type":"object","properties":{"items":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","description":"ID of the verification."},"batchId":{"type":"string","description":"ID of the request that created the verification. Verifications created by the same `POST /email-verifications` request share it."},"emailAddress":{"type":"string","description":"Verified email address."},"workspaceId":{"type":"string","description":"ID of the workspace the verification belongs to."},"state":{"description":"Status of the verification: `toBeVerified` or `verifying` while it runs, `ready` once `result` is final.","allOf":[{"type":"string","enum":["toBeVerified","verifying","ready"],"description":"Status of the verification: `toBeVerified` or `verifying` while it runs, `ready` once `result` is final.","title":"ManualListEmailVerificationStatus_3"}]},"result":{"description":"Result of the verification. Final once `state` is `ready`.","allOf":[{"type":"object","properties":{"status":{"description":"Overall result of the verification.","allOf":[{"type":"string","enum":["deliverable","undeliverable","risky","unknown"],"description":"Overall result of the verification.","title":"EmailVerificationResult_5"}]},"reason":{"description":"Reason for the result.","allOf":[{"type":"string","enum":["acceptedEmail","mailboxExists","roleAccount","acceptAll","fullInbox","rejectedEmail","invalidSyntax","invalidDomain","invalidUsername","invalidMx","disposable","connectionError","timeout","unavailableSmtp","unexpectedError"],"description":"Reason for the result.","title":"EmailVerificationResolution_3"}]},"freeAccount":{"type":"boolean","description":"Whether the address is at a free email provider, such as Gmail."},"burnedCredits":{"type":"number","description":"Credits used for this verification."},"provider":{"type":"string","nullable":true,"description":"Mailbox provider of the address, such as Google, or `null` when not known."},"isSeg":{"type":"boolean","nullable":true,"description":"Whether a secure email gateway (SEG) protects the address, or `null` when not known."}},"required":["status","reason","freeAccount"],"title":"SingleEmailVerificationResult_3"}]},"created":{"format":"date-time","type":"string","description":"When the verification was requested."}},"required":["id","batchId","emailAddress","state","result","created"],"title":"ManualInstantEmailVerification_3"}}}}]}}}},"400":{"description":"Request is invalid."},"401":{"description":"Request authentication is required."},"403":{"description":"Request is not authorized."},"429":{"description":"Too many requests. Retry after the number of seconds in the `Retry-After` header."}}}
+>
+  
+</StatusCodes>
+
+
+      

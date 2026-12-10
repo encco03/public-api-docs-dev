@@ -200,6 +200,12 @@ const sidebar: SidebarsConfig = {
             },
             {
               type: "doc",
+              id: "dev-api/es-domains-find-domains-without-connection",
+              label: "Find domains without a connection.",
+              className: "api-method post",
+            },
+            {
+              type: "doc",
               id: "dev-api/es-domains-verify-domains",
               label: "es_domains_verify_domains",
               className: "api-method post",
@@ -305,6 +311,12 @@ const sidebar: SidebarsConfig = {
               id: "dev-api/es-alerting-unified-bulk-disable",
               label: "Bulk disable alerts.",
               className: "api-method post",
+            },
+            {
+              type: "doc",
+              id: "dev-api/es-alerting-unified-get-access",
+              label: "Get alerting access.",
+              className: "api-method get",
             },
             {
               type: "doc",

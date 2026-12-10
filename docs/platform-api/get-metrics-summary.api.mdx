@@ -1,0 +1,75 @@
+---
+id: get-metrics-summary
+title: "GetMetricsSummary"
+description: "Returns a high-level metrics summary for selected domains: total email volume,"
+sidebar_label: "GetMetricsSummary"
+hide_title: true
+hide_table_of_contents: true
+api: eJztV99v2zYQ/lcI7SUBYsvzsmLIm5ukRVZkDZy0w9AGwVk6y6wpUiMpJ57h/313lGzJP5qk2R42oH6wLfF4d7zvvrvjIjIFWvDS6Is0Ooneor9Eb2Xirss8BzuPjiKLrjDaoYtOFlG/1+OfFF1iZcH7aNf7dySWGO1Re16FolAyCVrjL45FFpFLJpgD/yss2/SyUpiC3/PWGw/qo1FljuFxXtBvpMt8hJZsjY3NgUxFqSlHCqMlm8/JKGj/ol0JDsE/d1OKSs7Qzp+9ZclB/LOUFinGnzYOt+v4jlNbBm+PVgbN6AsmntYhTSUHG9RVK4pjUA5JWHrF0mcmB6k30R3W0N79tONkwOWltgaFvC6TBJ1bW3jUfLDPHhz3jvekl81ASxfySWjjxdiUOn15yjkPvnSnJn0u4GitsS1ZR4fQWZUKHqRyOzaWXwsUr2yHdPO0pxQRb8vECxAsKe6ln9B/h16YsWjMiHf8HERuoib2Q0yMTe8qH7ulnmpzr+/2INwKw+qI/wDvc1awBvTVCs9+fxfPj6BkWqFZmf2O5H8fyZ/3Ff4LQs2SQjqSpQL1Hc7/CZzL7bMN0ZdWOzrNRGaTjsIZKpFXxVq4qlpT2bV0WEXmMRVpqOfuRIRuJghPqcQstLCjz/rscjA87axb22pBNK1N0NSB4oAcTyhTIEOOWdDiRAHOUYxE0HJI6kCTwboJPraRm4PFL8HDw+5n/cGh8BPpguspuMnIgE3XB7qXaYaeTk3qKfzJtD6VmCAowpbSNJm6LmMImWNoBllmMWMHhlgY6x0j4zAprfRzEqCnAixQ5NDyhkUkObykLw05rIFHk+ihg+DmKTmRdEzobn8FhkTtRKihbMiyleTL20oanX9t0jlLNJspUfHFPGy7xGPhtunt7HnfkhcHZJEgPxQyJdNyLOnglG9ja/KnNV17sJ6QogATDJeX8dlZ/Ad9REV+cYDdrCt6x3H/l7jf6x8fsmpvnlZ8zhn0bWrHUhGK+6tLSJPfCMwQL+kxd3sF6xdgLcx3fBootaKRwAeGh1g7F25iSpWKEQYeYHpE2V34+Vp0nWCUv6TBBurWMjSrl8rvVJQQ/BCof3d6DMm3Ht7IqYnhW0RhHCsuwE/oKZ71Y1jxpmMr3sR1cem49T2j6iEVa0qrmDbeF+4kjj1ZgUJ216TpQh4tW8y75kSusHiNYNEOSja9BoQV7YT/LWoMtWRuSisgjKtUzaaoRRnKD5ASTuEEopqGrGsUDNCb6s+bVVf69fcbRnz0iP1v07Fm6FM7jjbMMBJM8GFTGs4fgMou7qN2w5eKoM0zs6q1WpOhxa82Bz6t3t+SdanHFSPr3Dkn2EIpF1cKPFNODK4uSAXDXWHxY7fX7e0S5OqCMnqMFrlhcA1vu+8EVRtCSGi8F42NorbRFcwvzkHqYKGshH5N2RjqPUVRJKAUtbKqj2t2SkxxTjqpJEzACUm9gXq0sEZhaANcTyEJ9bSu5Gu7tLqZtE2yUtNjVB86ymQhMI8IxjLPYpbrFiHKI0immeX7zqlRPOtEP7wJHyau8jf44De8YPSZfjnolpd0rRc1d0Vzsd8I9qJpFt+ngaemgYpunoIfU7pRi1/W6C/qovcpmvUZoe2yF4UquVH4qIxNuF7SnsViBA4/WLVc8mvir62HihlYCTz00hPZqucJrpQpXYxpoZkXvorq1xynlH98JJmBKnkbCS9q6dNKa+eGFTYSO0NGs2NA9bXwj8retlrI1ftrLmyjerDJw50gsnDPIxJ9h+OYcMpQ9sO7RaRAZyVlAa1XOvnzN9wYn6I=
+sidebar_class_name: "post api-method"
+info_path: platform-api/easydmarc-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"GetMetricsSummary"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v2/aggregate-reports/metrics-summary"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns a high-level metrics summary for selected domains: total email volume,
+DMARC-compliant volume, compliance rate (percentage of emails passing DMARC),
+and delivery rate (percentage of emails not rejected).
+Use this for dashboard summary widgets and quick domain health checks.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"in":"header","name":"x-easydmarc-organization","required":false,"schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"required":true,"content":{"application/json":{"schema":{"properties":{"organizationId":{"type":"string","description":"Organization (tenant) identifier"},"from":{"type":"string","description":"Start date in MM/DD/YYYY format (e.g. 04/28/2024)"},"to":{"type":"string","description":"End date in MM/DD/YYYY format (e.g. 04/28/2024)"},"filter":{"type":"string"},"domainNames":{"items":{"type":"string"},"type":"array","description":"All domains explicitly should be passed, empty domains parameter will return empty result"}},"required":["from","to"],"type":"object","additionalProperties":false,"title":"DomainMetricsSummaryRequest_3"}}}}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"OK","content":{"application/json":{"schema":{"properties":{"data":{"properties":{"totalVolume":{"type":"number","format":"double"},"compliantVolume":{"type":"number","format":"double"},"complianceRate":{"type":"number","format":"double"},"deliveryRate":{"type":"number","format":"double"}},"required":["totalVolume","compliantVolume","complianceRate","deliveryRate"],"type":"object","additionalProperties":false,"title":"DomainMetricsSummaryResponse_3"}},"required":["data"],"type":"object","additionalProperties":false,"title":"ApiSuccessResponse_DomainMetricsSummaryResponse__3"}}}},"404":{"description":"Organisation not found","content":{"application/json":{"schema":{"properties":{"statusCode":{"type":"number","format":"double"},"error":{"type":"string"},"details":{"properties":{},"additionalProperties":{},"type":"object","description":"Construct a type with a set of properties K of type T","title":"Record_string.unknown__3"}},"required":["statusCode","error"],"type":"object","additionalProperties":false,"title":"ApiErrorResponse_6"}}}},"422":{"description":"Validation error","content":{"application/json":{"schema":{"properties":{"statusCode":{"type":"number","format":"double"},"error":{"type":"string"},"details":{"properties":{},"additionalProperties":{},"type":"object","description":"Construct a type with a set of properties K of type T","title":"Record_string.unknown__3"}},"required":["statusCode","error"],"type":"object","additionalProperties":false,"title":"ApiErrorResponse_6"}}}},"500":{"description":"Internal server error","content":{"application/json":{"schema":{"properties":{"statusCode":{"type":"number","format":"double"},"error":{"type":"string"},"details":{"properties":{},"additionalProperties":{},"type":"object","description":"Construct a type with a set of properties K of type T","title":"Record_string.unknown__3"}},"required":["statusCode","error"],"type":"object","additionalProperties":false,"title":"ApiErrorResponse_6"}}}}}}
+>
+  
+</StatusCodes>
+
+
+      

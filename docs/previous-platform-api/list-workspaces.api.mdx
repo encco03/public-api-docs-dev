@@ -1,0 +1,72 @@
+---
+id: list-workspaces
+title: "List an organization's workspaces"
+description: "The workspaces of one organization that the caller can reach, one page at a time. Pages are 1-based. Sorted by name (default) or creation time. Requires membership on the organization: a caller who reaches none of its workspaces gets an empty page, not an error. `memberCount` is omitted unless `includeMemberCount=true`: counting resolves every member of every workspace on the page, which is slow for large organizations. An organization that is not migrated to the workspace model (or does not exist) is 409 `workspaces_not_available`."
+sidebar_label: "List an organization's workspaces"
+hide_title: true
+hide_table_of_contents: true
+api: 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
+sidebar_class_name: "get api-method"
+info_path: previous-platform-api/easydmarc-previous-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"List an organization's workspaces"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/v1/workspaces"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+The workspaces of one organization that the caller can reach, one page at a time. Pages are 1-based. Sorted by name (default) or creation time. Requires membership on the organization: a caller who reaches none of its workspaces gets an empty page, not an error. `memberCount` is omitted unless `includeMemberCount=true`: counting resolves every member of every workspace on the page, which is slow for large organizations. An organization that is not migrated to the workspace model (or does not exist) is 409 `workspaces_not_available`.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"includeMemberCount","in":"query","description":"When true, each workspace carries memberCount. Default false: counting walks every member of every workspace on the page and costs about a second per workspace with a large membership.","schema":{"default":false,"type":"boolean"}},{"name":"order","in":"query","description":"Sort direction: ASC (default) or DESC.","schema":{"default":"ASC","type":"string"}},{"name":"organizationId","in":"query","description":"The owning organization's objectId.","required":true,"schema":{"type":"string"}},{"name":"page","in":"query","description":"1-based page number (default 1).","schema":{"format":"int32","default":1,"type":"integer"}},{"name":"pageSize","in":"query","description":"Page size (default 20, max 100).","schema":{"format":"int32","default":20,"type":"integer"}},{"name":"sortBy","in":"query","description":"Sort key: name (default) or createdAt.","schema":{"default":"name","type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"A page of workspaces","content":{"application/json":{"schema":{"description":"A page of workspaces.","type":"object","properties":{"items":{"description":"The workspaces on this page.","type":"array","items":{"description":"A workspace as the public API presents it.","type":"object","properties":{"id":{"description":"Workspace id (a UUID).","type":"string","example":"b2c1f9a4-1234-5678-90ab-cdef12345678"},"name":{"description":"Workspace name.","type":"string","example":"EU Marketing"},"organizationId":{"description":"The owning organization's objectId.","type":"string","example":"org_68231dcfeb8e9f092a052b88"},"createdAt":{"description":"Creation time, ISO-8601 UTC. Null for workspaces created before the timestamp was recorded (September 2026) unless backfilled.","type":"string","example":"2026-03-14T09:21:00Z","nullable":true},"memberCount":{"format":"int32","description":"Number of members whose role reaches this workspace, inherited organization and partner members included — so even a brand-new workspace counts the organization's admins. On the list it is present only when includeMemberCount=true; on single reads and write read-backs it is absent only when the read-back could not see the workspace.","type":"integer","example":12,"nullable":true}},"title":"WorkspaceResponse"}},"totalCount":{"format":"int32","description":"Total number of workspaces the caller can reach under the organization.","type":"integer","example":3},"page":{"format":"int32","description":"The 1-based page number returned.","type":"integer","example":1},"pageSize":{"format":"int32","description":"Page size used.","type":"integer","example":20}},"title":"WorkspacePage"}}}},"400":{"description":"Validation error (organizationId, paging or sorting)","content":{"application/json":{"schema":{"description":"Uniform error body returned for all non-2xx responses.","type":"object","properties":{"status":{"format":"int32","description":"HTTP status code.","type":"integer","example":404},"error":{"description":"Machine-readable error code.","type":"string","example":"not_found"},"message":{"description":"Human-readable error message.","type":"string","example":"Resource not found: org-123"},"resourceId":{"description":"Optional: the objectId involved (NotFound/Conflict/ParentNotFound).","type":"string","example":"org-123"},"requiredScope":{"description":"Optional: the scope that was required but missing (Forbidden).","type":"string","example":"action__role__create"},"details":{"description":"Optional: the specific items a conflict names, e.g. the already-invited emails on a 409 from createInvitations.","type":"array","items":{"type":"string"},"example":["jane@acme.com","john@acme.com"]},"limit":{"format":"int32","description":"Optional, only on 409 api_client_limit: the most live (not deleted) api-clients the owning tenant may hold.","type":"integer","example":10},"current":{"format":"int32","description":"Optional, only on 409 api_client_limit: how many live (not deleted) api-clients the owning tenant holds now.","type":"integer","example":10}},"title":"ApiError"}}}},"401":{"description":"Missing/invalid bearer token","content":{"application/json":{"schema":{"description":"Uniform error body returned for all non-2xx responses.","type":"object","properties":{"status":{"format":"int32","description":"HTTP status code.","type":"integer","example":404},"error":{"description":"Machine-readable error code.","type":"string","example":"not_found"},"message":{"description":"Human-readable error message.","type":"string","example":"Resource not found: org-123"},"resourceId":{"description":"Optional: the objectId involved (NotFound/Conflict/ParentNotFound).","type":"string","example":"org-123"},"requiredScope":{"description":"Optional: the scope that was required but missing (Forbidden).","type":"string","example":"action__role__create"},"details":{"description":"Optional: the specific items a conflict names, e.g. the already-invited emails on a 409 from createInvitations.","type":"array","items":{"type":"string"},"example":["jane@acme.com","john@acme.com"]},"limit":{"format":"int32","description":"Optional, only on 409 api_client_limit: the most live (not deleted) api-clients the owning tenant may hold.","type":"integer","example":10},"current":{"format":"int32","description":"Optional, only on 409 api_client_limit: how many live (not deleted) api-clients the owning tenant holds now.","type":"integer","example":10}},"title":"ApiError"}}}},"409":{"description":"`workspaces_not_available` — the organization is not migrated to the workspace model, or does not exist","content":{"application/json":{"schema":{"description":"Uniform error body returned for all non-2xx responses.","type":"object","properties":{"status":{"format":"int32","description":"HTTP status code.","type":"integer","example":404},"error":{"description":"Machine-readable error code.","type":"string","example":"not_found"},"message":{"description":"Human-readable error message.","type":"string","example":"Resource not found: org-123"},"resourceId":{"description":"Optional: the objectId involved (NotFound/Conflict/ParentNotFound).","type":"string","example":"org-123"},"requiredScope":{"description":"Optional: the scope that was required but missing (Forbidden).","type":"string","example":"action__role__create"},"details":{"description":"Optional: the specific items a conflict names, e.g. the already-invited emails on a 409 from createInvitations.","type":"array","items":{"type":"string"},"example":["jane@acme.com","john@acme.com"]},"limit":{"format":"int32","description":"Optional, only on 409 api_client_limit: the most live (not deleted) api-clients the owning tenant may hold.","type":"integer","example":10},"current":{"format":"int32","description":"Optional, only on 409 api_client_limit: how many live (not deleted) api-clients the owning tenant holds now.","type":"integer","example":10}},"title":"ApiError"}}}}}}
+>
+  
+</StatusCodes>
+
+
+      
