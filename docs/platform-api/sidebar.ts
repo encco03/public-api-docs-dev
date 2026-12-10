@@ -28,6 +28,48 @@ const sidebar: SidebarsConfig = {
         },
         {
           type: "category",
+          label: "Domains",
+          link: {
+            type: "doc",
+            id: "platform-api/easydmarc-platform-api",
+          },
+          collapsible: true,
+          collapsed: true,
+          items: [
+            {
+              type: "doc",
+              id: "platform-api/get-domain",
+              label: "Get Domain by Name.",
+              className: "api-method get",
+            },
+            {
+              type: "doc",
+              id: "platform-api/get-domain-verification-details",
+              label: "Get Domain Verification Details.",
+              className: "api-method get",
+            },
+            {
+              type: "doc",
+              id: "platform-api/get-domain-dmarc-records",
+              label: "Get Domain DMARC Records.",
+              className: "api-method get",
+            },
+            {
+              type: "doc",
+              id: "platform-api/search-domains",
+              label: "Search Domains.",
+              className: "api-method post",
+            },
+            {
+              type: "doc",
+              id: "platform-api/count-domains",
+              label: "Count Domains.",
+              className: "api-method post",
+            },
+          ],
+        },
+        {
+          type: "category",
           label: "Aggregate Reports",
           link: {
             type: "doc",
@@ -83,6 +125,30 @@ const sidebar: SidebarsConfig = {
               id: "platform-api/audit-log-search",
               label: "Search audit logs.",
               className: "api-method post",
+            },
+          ],
+        },
+        {
+          type: "category",
+          label: "Domain Actions",
+          link: {
+            type: "doc",
+            id: "platform-api/easydmarc-platform-api",
+          },
+          collapsible: true,
+          collapsed: true,
+          items: [
+            {
+              type: "doc",
+              id: "platform-api/get-pending-actions",
+              label: "Get grouped Pending Actions.",
+              className: "api-method get",
+            },
+            {
+              type: "doc",
+              id: "platform-api/count-pending-actions",
+              label: "Count Pending Actions.",
+              className: "api-method get",
             },
           ],
         },
@@ -344,12 +410,6 @@ const sidebar: SidebarsConfig = {
             },
             {
               type: "doc",
-              id: "platform-api/es-inbox-placement-download-seed-list-v-2",
-              label: "Downloads the seed list as CSV.",
-              className: "api-method post",
-            },
-            {
-              type: "doc",
               id: "platform-api/es-inbox-placement-create-new-test-v-2",
               label: "Create an inbox placement test",
               className: "api-method post",
@@ -392,30 +452,6 @@ const sidebar: SidebarsConfig = {
             },
             {
               type: "doc",
-              id: "platform-api/es-inbox-placement-check-processing-v-2",
-              label: "Checking Test Process.",
-              className: "api-method post",
-            },
-            {
-              type: "doc",
-              id: "platform-api/es-inbox-placement-get-sending-sources-v-2",
-              label: "Retrieve Sending Sources.",
-              className: "api-method get",
-            },
-            {
-              type: "doc",
-              id: "platform-api/es-inbox-placement-download-pdf-v-2",
-              label: "Download PDF Inbox Placement Test Result.",
-              className: "api-method get",
-            },
-            {
-              type: "doc",
-              id: "platform-api/es-inbox-placement-callback-auth-provider",
-              label: "Handle callback from OAuth services.",
-              className: "api-method get",
-            },
-            {
-              type: "doc",
               id: "platform-api/es-inbox-placement-weight-create-v-2",
               label: "Create a weight",
               className: "api-method post",
@@ -449,6 +485,30 @@ const sidebar: SidebarsConfig = {
               id: "platform-api/es-inbox-placement-weight-export-v-2",
               label: "Export a weight as CSV",
               className: "api-method get",
+            },
+          ],
+        },
+        {
+          type: "category",
+          label: "Labels",
+          link: {
+            type: "doc",
+            id: "platform-api/easydmarc-platform-api",
+          },
+          collapsible: true,
+          collapsed: true,
+          items: [
+            {
+              type: "doc",
+              id: "platform-api/search-domain-labels",
+              label: "Search Domain Labels.",
+              className: "api-method get",
+            },
+            {
+              type: "doc",
+              id: "platform-api/search-labels",
+              label: "Search Labels.",
+              className: "api-method post",
             },
           ],
         },

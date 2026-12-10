@@ -1,0 +1,78 @@
+---
+id: count-pending-actions
+title: "Count Pending Actions."
+description: "Returns a single count of open Pending Actions for a root domain and its subdomains — individual (non-groupable) actions plus one per grouped facade card. Only actionable severities (warning, critical) are counted; informative actions are excluded. Optionally narrowed further by the same query filters GET /all takes, so the badge can never count a different row set than the surface renders. The lightweight summary behind GET /all."
+sidebar_label: "Count Pending Actions."
+hide_title: true
+hide_table_of_contents: true
+api: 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
+sidebar_class_name: "get api-method"
+info_path: platform-api/easydmarc-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Count Pending Actions."}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/v2/domain-actions/count"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+```
+x-api-clients: true
+```
+
+
+
+Returns a single count of open Pending Actions for a root domain and its subdomains — individual (non-groupable) actions plus one per grouped facade card. Only actionable severities (warning, critical) are counted; informative actions are excluded. Optionally narrowed further by the same query filters GET /all takes, so the badge can never count a different row set than the surface renders. The lightweight summary behind GET /all.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"domainName","required":true,"in":"query","description":"The root domain to read Pending Actions for.","schema":{"type":"string"}},{"name":"type","required":false,"in":"query","description":"Restrict to a single action type. A type-scoped read covers the root domain only, never its subdomains.","schema":{"type":"string","enum":["verify_domain","fix_spf_record","fix_dmarc_record","fix_dkim_record","activate_easyspf","activate_managed_dmarc","activate_managed_dkim","activate_managed_mta_sts","connect_dns_integration","configure_source_spf_and_dkim","configure_source_dkim","configure_source_spf","invalid_address","dead_domain","disposable_recipient_domain","disabled_account","spam_complaint","sent_after_unsubscribe","message_rejected","mailbox_full","mail_loop","policy_block","relay_denied","connect_esp_integration","add_reputation_monitoring","reputation_analysis_action","enable_one_click_unsubscribe","add_list_unsubscribe_header","link_domain_blocklisted","meet_gmail_bulk_sender_requirements","fix_gmail_delivery_errors","reduce_gmail_spam_reports","improve_gmail_engagement"],"description":"The domain action type.","title":"DomainActionType"}},{"name":"category","required":false,"in":"query","description":"Restrict to one category (authentication, sender_insight).","schema":{"type":"string","enum":["authentication","sender_insight","reputation_analysis"],"description":"The action category.","title":"DomainActionCategory"}},{"name":"severities","required":false,"in":"query","description":"Comma-separated severities to filter by (critical, warning, informative).","schema":{"type":"string"}},{"name":"source","required":false,"in":"query","description":"Restrict to one sending source — a `DomainPresenceFeature` value, matched against `meta.source`. Only sender-insight rows carry a source, so a source-scoped read returns the facade cards of that source and drops the authentication actions, which have none. Independent of `type` here: unlike the dismiss/resolve writes, a read has no blast radius, so it needs no type to scope it. The not-verified gate ignores it — that surface collapses to the verification actions whatever source was asked for.","schema":{"type":"string"}},{"name":"fromEmail","required":false,"in":"query","description":"Restrict to one sending address, matched case-insensitively against `meta.fromEmail`. Only sender-insight rows carry an address, so an address-scoped read returns the facade cards of that sender and drops the authentication actions, which have none. Composes with `source` rather than replacing it: a card is grouped per (type, source), and this narrows the rows counted inside those cards without splitting them per address. The not-verified gate ignores it, exactly as it ignores `source`.","schema":{"type":"string"}},{"name":"subject","required":false,"in":"query","description":"Restrict to one message subject, matched case-insensitively against `meta.subject`.","schema":{"type":"string"}},{"name":"types","required":false,"in":"query","description":"Comma-separated action types, at least one (an empty value is a 400). Same scope rules as `type`, which it cannot be combined with (400): covers `domainName` alone — a root or a subdomain — never its subdomains.","schema":{"type":"string"}},{"name":"X-EasySender-OrganisationId","in":"header","description":"Scopes the request to the specified organisation.","required":false,"schema":{"type":"string"}},{"name":"X-EasySender-WorkspaceId","in":"header","description":"Scopes the request to the specified workspace within the organisation.","required":false,"schema":{"type":"string"}},{"name":"x-request-source","in":"header","description":"Caller-product scope. Required on Resource Registry domain add/delete and on read endpoints that source-isolate per product (search, count, composite/search). Accepted values: \"easysender\" or \"platform\" (case-insensitive).","required":false,"schema":{"type":"string","enum":["easysender","platform"]}},{"name":"workspaceIds","required":false,"in":"query","description":"Scopes the request to workspaces within the organisation.","schema":{"type":"array","items":{"type":"string"}}},{"name":"workspaceId","required":false,"in":"query","description":"Scopes the request to workspace within the organisation.","schema":{"type":"string"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"","content":{"application/json":{"schema":{"type":"object","properties":{"count":{"type":"number","description":"Number of open pending-action cards matching the filters — individual (non-groupable) actions plus one per groupable facade card, across the domain and its subdomains."}},"required":["count"],"title":"DomainActionsCountResponse"}}}},"400":{"description":"Request is invalid."},"401":{"description":"Request authentication is required."},"403":{"description":"Request is not authorized."}}}
+>
+  
+</StatusCodes>
+
+
+      
