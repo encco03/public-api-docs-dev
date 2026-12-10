@@ -130,6 +130,42 @@ const sidebar: SidebarsConfig = {
         },
         {
           type: "category",
+          label: "DNS Intelligence",
+          link: {
+            type: "doc",
+            id: "platform-api/easydmarc-platform-api",
+          },
+          collapsible: true,
+          collapsed: true,
+          items: [
+            {
+              type: "doc",
+              id: "platform-api/dns-management-findings-list",
+              label: "List intelligence findings for the org",
+              className: "api-method get",
+            },
+            {
+              type: "doc",
+              id: "platform-api/dns-management-findings-get",
+              label: "Get one finding",
+              className: "api-method get",
+            },
+            {
+              type: "doc",
+              id: "platform-api/dns-management-overview-domain-run-check",
+              label: "Run a live DNS Intelligence check against a domain",
+              className: "api-method post",
+            },
+            {
+              type: "doc",
+              id: "platform-api/dns-management-overview-list-checks",
+              label: "List all DNS Intelligence check names accepted by `runCheck` endpoints",
+              className: "api-method get",
+            },
+          ],
+        },
+        {
+          type: "category",
           label: "Domain Actions",
           link: {
             type: "doc",

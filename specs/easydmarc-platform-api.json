@@ -37,6 +37,10 @@
       "x-displayName": "Audit Log"
     },
     {
+      "name": "DNS Intelligence",
+      "x-displayName": "DNS Intelligence"
+    },
+    {
       "name": "Domain Actions",
       "x-displayName": "Domain Actions"
     },
@@ -127,6 +131,275 @@
         "summary": "Search audit logs.",
         "tags": [
           "Audit Log"
+        ],
+        "x-api-clients": true
+      }
+    },
+    "/v2/dns-intelligence/findings": {
+      "get": {
+        "operationId": "DnsManagementFindings_list",
+        "parameters": [
+          {
+            "name": "fqdn",
+            "required": false,
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "status",
+            "required": false,
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "severity",
+            "required": false,
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "checkName",
+            "required": false,
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "from",
+            "required": false,
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "to",
+            "required": false,
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "search",
+            "required": false,
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "sortBy",
+            "required": false,
+            "in": "query",
+            "schema": {
+              "$ref": "#/components/schemas/IntelligenceFindingSortField"
+            }
+          },
+          {
+            "name": "order",
+            "required": false,
+            "in": "query",
+            "schema": {
+              "$ref": "#/components/schemas/SortDirection"
+            }
+          },
+          {
+            "name": "pageIndex",
+            "required": false,
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "pageSize",
+            "required": false,
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-AccountConsole-OrganizationId",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Identifier of the organization (tenant) the request is executed against. When omitted, the gateway falls back to the first organization the authenticated user has access to. API keys may send X-Organization-Id instead; when they send neither, the organization the key belongs to is used."
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GatewayPaginatedFindings"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "oauth2": []
+          }
+        ],
+        "summary": "List intelligence findings for the org",
+        "tags": [
+          "DNS Intelligence"
+        ],
+        "x-api-clients": true
+      }
+    },
+    "/v2/dns-intelligence/findings/{findingId}": {
+      "get": {
+        "operationId": "DnsManagementFindings_get",
+        "parameters": [
+          {
+            "name": "findingId",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-AccountConsole-OrganizationId",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Identifier of the organization (tenant) the request is executed against. When omitted, the gateway falls back to the first organization the authenticated user has access to. API keys may send X-Organization-Id instead; when they send neither, the organization the key belongs to is used."
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GatewayFinding"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "oauth2": []
+          }
+        ],
+        "summary": "Get one finding",
+        "tags": [
+          "DNS Intelligence"
+        ],
+        "x-api-clients": true
+      }
+    },
+    "/v2/dns-intelligence/domains/{fqdn}/check": {
+      "post": {
+        "operationId": "DnsManagementOverview_domainRunCheck",
+        "parameters": [
+          {
+            "name": "fqdn",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-AccountConsole-OrganizationId",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Identifier of the organization (tenant) the request is executed against. When omitted, the gateway falls back to the first organization the authenticated user has access to. API keys may send X-Organization-Id instead; when they send neither, the organization the key belongs to is used."
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RunCheckBody"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CheckResult"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "oauth2": []
+          }
+        ],
+        "summary": "Run a live DNS Intelligence check against a domain",
+        "tags": [
+          "DNS Intelligence"
+        ],
+        "x-api-clients": true
+      }
+    },
+    "/v2/dns-intelligence/checks": {
+      "get": {
+        "operationId": "DnsManagementOverview_listChecks",
+        "parameters": [
+          {
+            "name": "X-AccountConsole-OrganizationId",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Identifier of the organization (tenant) the request is executed against. When omitted, the gateway falls back to the first organization the authenticated user has access to. API keys may send X-Organization-Id instead; when they send neither, the organization the key belongs to is used."
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "oauth2": []
+          }
+        ],
+        "summary": "List all DNS Intelligence check names accepted by `runCheck` endpoints",
+        "tags": [
+          "DNS Intelligence"
         ],
         "x-api-clients": true
       }
@@ -7595,6 +7868,247 @@
           "totalCount",
           "currentPage",
           "totalPages"
+        ]
+      },
+      "RunCheckBody": {
+        "type": "object",
+        "properties": {
+          "check": {
+            "type": "string",
+            "default": "caaMissing",
+            "enum": [
+              "dnssecNotEnabled",
+              "dnskeySyntax",
+              "dnssecChain",
+              "nsecVsNsec3",
+              "algorithmStrength",
+              "edns0Support",
+              "mxMissing",
+              "mxPointsToIp",
+              "mxFcrdnsMismatch",
+              "mxNoRedundancy",
+              "mxAsnDiversity",
+              "mxBlocklists",
+              "mtaSts",
+              "spfLookupOverflow",
+              "spfMultipleRecords",
+              "dmarcPolicyWeak",
+              "dkimKeyStrength",
+              "dkimDuplicateSelectors",
+              "staleVerificationTxt",
+              "cnameAtApex",
+              "wildcardMxTxt",
+              "ttlOutOfRange",
+              "ttlCrossType",
+              "soaTimingValues",
+              "caaMissing",
+              "caaIssuewild",
+              "caaIodef",
+              "caaCertificateMismatch",
+              "nsCountInsufficient",
+              "nsGeoAsnDiversity",
+              "soaSerialConsistency",
+              "lameDelegation",
+              "nsQueryLatency",
+              "parkedConfiguration",
+              "abuseMailbox",
+              "securityTxt",
+              "dnssecRrsigFreshness",
+              "dnssecRsaKeyLength",
+              "infoLeakRecords",
+              "zoneTransferOpen"
+            ],
+            "description": "Camel-case DNS Intelligence check name. See GET /checks for the runtime-derived list."
+          },
+          "timeoutMs": {
+            "type": "number",
+            "description": "Override default per-call timeout (ms). Must be a positive integer."
+          }
+        }
+      },
+      "IntelligenceFindingSortField": {
+        "type": "string",
+        "enum": [
+          "severity",
+          "domain",
+          "detectedAt"
+        ]
+      },
+      "GatewayFinding": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "organizationId": {
+            "type": "string"
+          },
+          "fqdn": {
+            "type": "string"
+          },
+          "checkName": {
+            "type": "string",
+            "description": "CheckCamelCase from @easydmarc/dns-intelligence-client-sdk"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "open",
+              "resolved",
+              "dismissed"
+            ]
+          },
+          "severity": {
+            "type": "string",
+            "enum": [
+              "critical",
+              "warning",
+              "info"
+            ]
+          },
+          "verdict": {
+            "type": "string",
+            "enum": [
+              "fail",
+              "warn",
+              "inconclusive"
+            ]
+          },
+          "reasonCodes": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "evidence": {
+            "type": "object",
+            "description": "Raw SDK evidence payload — shape depends on checkName."
+          },
+          "affectedRecordIds": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "firstSeenAt": {
+            "format": "date-time",
+            "type": "string"
+          },
+          "lastSeenAt": {
+            "format": "date-time",
+            "type": "string"
+          },
+          "resolvedAt": {
+            "format": "date-time",
+            "type": "string",
+            "nullable": true
+          },
+          "dismissedAt": {
+            "format": "date-time",
+            "type": "string",
+            "nullable": true
+          },
+          "dismissedByUserId": {
+            "type": "string",
+            "nullable": true
+          },
+          "dismissNote": {
+            "type": "string",
+            "nullable": true
+          },
+          "lastScanId": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "required": [
+          "id",
+          "organizationId",
+          "fqdn",
+          "checkName",
+          "status",
+          "severity",
+          "verdict",
+          "reasonCodes",
+          "affectedRecordIds",
+          "firstSeenAt",
+          "lastSeenAt",
+          "resolvedAt",
+          "dismissedAt",
+          "dismissedByUserId",
+          "dismissNote",
+          "lastScanId"
+        ]
+      },
+      "GatewayPaginatedFindings": {
+        "type": "object",
+        "properties": {
+          "totalCount": {
+            "type": "number"
+          },
+          "pageIndex": {
+            "type": "number"
+          },
+          "pageSize": {
+            "type": "number"
+          },
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/GatewayFinding"
+            }
+          }
+        },
+        "required": [
+          "totalCount",
+          "pageIndex",
+          "pageSize",
+          "items"
+        ]
+      },
+      "CheckResult": {
+        "type": "object",
+        "properties": {
+          "recordId": {
+            "type": "string",
+            "description": "Present only when the check was scoped to a specific record."
+          },
+          "fqdn": {
+            "type": "string"
+          },
+          "checkName": {
+            "type": "string"
+          },
+          "verdict": {
+            "type": "string",
+            "enum": [
+              "PASS",
+              "WARN",
+              "FAIL",
+              "INCONCLUSIVE",
+              "UNSPECIFIED"
+            ]
+          },
+          "reasonCodes": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "elapsedMs": {
+            "type": "number"
+          },
+          "evidence": {
+            "type": "object",
+            "description": "Check-specific evidence payload, shape depends on `checkName`."
+          }
+        },
+        "required": [
+          "fqdn",
+          "checkName",
+          "verdict",
+          "reasonCodes",
+          "elapsedMs"
         ]
       },
       "WebhookHeaderResponse": {
@@ -16029,6 +16543,7 @@
         "Domains",
         "Aggregate Reports",
         "Audit Log",
+        "DNS Intelligence",
         "Domain Actions",
         "Email Investigation",
         "Email Verification",

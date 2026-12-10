@@ -1,0 +1,78 @@
+---
+id: dns-management-findings-get
+title: "Get one finding"
+description: "Get one finding"
+sidebar_label: "Get one finding"
+hide_title: true
+hide_table_of_contents: true
+api: eJztV19v2zYQ/yqE9tICtpXlMXtZ6jSBNzQtkhQtEATDWTzZbChSJSk7riFgH2KfcJ9kd5RkW7HrLsAe14dUIe8f7+5398s6sSU6CMqaiUzOkgvj34GBGRZowqUyUpmZ/2OGIRkkJTgoMKDzydn9OjH0C2nkjRBpDxKHXyvlkAwFV+EgUYYESghzuvPZHAtIztZJWJWs6IMjvaSuBxtbn4fnWWYrE8bWeKtx+N7NwKhvXXytxTmCRNfzl4P2eMTJIJHoM6dKtkTnE0nvU7lCJ2wuwhyF3XElXgU0YMLreMNe0AehvMAnzKqAUsAMlPFhJD7N0QhbqECngyg+g4BLWAkKSXsxhexRBBtvcuXITM8RH0NFPymaDNhy5SmmOXgBWYbek+5InH+YiEdceVGQXY9Gis+91AwnUnA4lJdfxJIjIoutpEFFv7jB/iP5gKyKKWpLVeYo6YnkX46S+oGz60uqA3rO5+nJCf/XzyKVILOGchX4DspS8yPoLv3iWWC9XxA7/YJZ7CbHnRdUY17Jg0Wz/fofEsm/SnPwgjxnj9exsZ7fPu+GMYuOSVSPwVOdnC3Erwh+JQtwWSqNHyp6ptZqhibDYaYVvXno5SM78gFC5Q95QVMVhBXGmIntSk29QO5jqXyhPKU6eWALuECnwuqYDQqXW0TT0RKcaS6VyW20QPpSZeGYgRxUpxw1qXKZrrxaYLTg6L3WjK3E3aeAc7Bi8YDFgScSeBNcKMlZOVTkfppvYCluL34XnYYoYaUtSPH3n38JP4cShURKlfSC2nNTvxEnGfKcTKK8wcw6OZEvDDJC7xbRnMcc5dYVQF+JJMwNg6ImGex3kIaX63Q1/tc6g8RUWsNUYzM1653m+E+MvFl9pJFyCD3f17q24SBs9uRjijI4CM498Xp3Yt8z5vcQ3uJ5F70bgO3gZNvw/cY91Cf94veq2itXP++HEthPT+/xNC6DCvzS5KqZ/+3ypO6r6wjxrGogTqvT8sg/pc8HnrMBZrxRk4vrWzHZGTNs9GkIpWrnje/Wah9VV0g7xfB2aRwSIp9oJHu6bRY1zXgS61uiBIKuusKQI1rsc8sMoNv1tLTPknRxujf90taRT9eb3V/H4rhFxw0qp3lPh1D6szQNtD3J+WgzUUdQxA3TJeWWt0Qzd94gOHTnFbvfNBQb2psmV2iYuaBY2cptt+UjbT+aama2s1c7+sG2ptEBnTQflx24fvt0x/idHvH/Mhub9fcjjUHPDTdLHOvsvm2pt5S4i3fnN2PxQUPgecCUoEGBb7Lx8+hkdLKXIyYODnN0cdySYo8BxDHLLMDgUmx9lK0P4h1aC+4EL6iALoglUQlBPSGAiAW9Q9A+0sRZ4jmYjqeQTQiRw6hAPpZGOCJzftDVpa1SXLMf3t/eiZRLlcbTUcspoFlmLTHcBEe3/d7a9lRmC07+01DbWczeEcFUFbOU5UZlRAyztJkj5inHVlsqXfLTZfzHE0WHO0JULwouUml9KMDsRLmPxF41Nu0UyFxKWSYyW7fvWbeIu08Wp6z3DHNxiDWoo8+zLecmEM0pDlZcr6dEXj46Xdd8TJzV8bR5YKg71YxhgiaNMP7ecuZnMW4IXfLqph3Wr8W2R/uxdwvYrLYThVlhM3K2YdbMMFra/rIg/ifqx4n6dwrTFODHf09tasZ/hTVKpIJl2Lnb4/W9fXH1lmZe/Q/TMPPb
+sidebar_class_name: "get api-method"
+info_path: platform-api/easydmarc-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get one finding"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/v2/dns-intelligence/findings/{findingId}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+```
+x-api-clients: true
+```
+
+
+
+Get one finding
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"findingId","required":true,"in":"path","schema":{"type":"string"}},{"name":"X-AccountConsole-OrganizationId","in":"header","required":false,"schema":{"type":"string"},"description":"Identifier of the organization (tenant) the request is executed against. When omitted, the gateway falls back to the first organization the authenticated user has access to. API keys may send X-Organization-Id instead; when they send neither, the organization the key belongs to is used."}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"","content":{"application/json":{"schema":{"type":"object","properties":{"id":{"type":"string"},"organizationId":{"type":"string"},"fqdn":{"type":"string"},"checkName":{"type":"string","description":"CheckCamelCase from @easydmarc/dns-intelligence-client-sdk"},"status":{"type":"string","enum":["open","resolved","dismissed"]},"severity":{"type":"string","enum":["critical","warning","info"]},"verdict":{"type":"string","enum":["fail","warn","inconclusive"]},"reasonCodes":{"type":"array","items":{"type":"string"}},"evidence":{"type":"object","description":"Raw SDK evidence payload — shape depends on checkName."},"affectedRecordIds":{"type":"array","items":{"type":"string"}},"firstSeenAt":{"format":"date-time","type":"string"},"lastSeenAt":{"format":"date-time","type":"string"},"resolvedAt":{"format":"date-time","type":"string","nullable":true},"dismissedAt":{"format":"date-time","type":"string","nullable":true},"dismissedByUserId":{"type":"string","nullable":true},"dismissNote":{"type":"string","nullable":true},"lastScanId":{"type":"string","nullable":true}},"required":["id","organizationId","fqdn","checkName","status","severity","verdict","reasonCodes","affectedRecordIds","firstSeenAt","lastSeenAt","resolvedAt","dismissedAt","dismissedByUserId","dismissNote","lastScanId"],"title":"GatewayFinding"}}}}}}
+>
+  
+</StatusCodes>
+
+
+      

@@ -1,0 +1,78 @@
+---
+id: dns-management-overview-list-checks
+title: "List all DNS Intelligence check names accepted by `runCheck` endpoints"
+description: "List all DNS Intelligence check names accepted by `runCheck` endpoints"
+sidebar_label: "List all DNS Intelligence check names accepted by `runCheck` endpoints"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVt9v2zYQ/lcO3MsGyFaWx+wpS9rCw7oES4YWKIL1LJ1lLhKpkZQd1/D/vu9k2bGdosGAPc4PicUj707fj6PXxrcSOFnvJqW5MNcuvmfHlTTi0s1CwsLK8s/axnQ1l+Ixmsy0HLiRJCGai09r4/CAgx9Hl0XhO5euvIu+ltFNqNjZL7vUmbEO2+bCpQQ8Bfm7s0FQc8Z1lMzEYi4Nm4u1SatWM8YUrKvMJjOlxCLYVjNhfVKiNTuzEsjPKM2F/EEp+j6JY5d+6CNaRWIiG0mepOiSlMQVWxfTmD7MxZFvbMJq1m+vOMmSV4SW6khTLh4p+T4yswFpjgrpMnf4i24K1sxdRE9zjsRFITHi7Jgubyf0KKtIDfJGcSV9PIJmNClJ2wEuP9FSO0LGYacTi4eQvXxJXUBWmkrtXaWV9BVRvxybzYOiG1vwIFHxPD8703/HKIKCwjtglTTGbVvrSyCW/xV1w/olIRwCr5TIJE38ClH9B0QC52DTqleHV4TO8fVB20pcqWjM9W93NEHxuraVuEIMYk8jbu2oqC1awqYUOjll/lfIkEANnZ6nQsVJKsUt+K3SMV3R59C5XrifCYC23mruzMgTXjwi6VbCQBLZjxvIzILrTraNaO+Q/NyrRSpJvQvSHA/54jwvXRzZg27yYmcV6GGx80kXatV/Sm28yPMEVaLcWDiuyoZDMeamZ26H3p2iv+XvZ+Eg4bLTgnvQNZE5BeidODWz0Mp34VmFj1BVF8HRgV7N4DjNNe0LYGX75a0PDUMW5pcP92q/6Tfq/7sce1m9diI7KqOqsm7m+/I21Rp4A+Cu31/+fkW3NacZDqvVlDYAvkXjx/HZ+OwFRmrIIDMJvXBw8MhZkQZ3OVnSc412qAE/Q37KfSQQGBItYVGCCohhWLwHFRAoxNevs9v5Hzk59bPBJtRYOgoYkjHb8TKwNAu+odubu3vKlaq8Xx0PXuWi9+owcPfNIXqsrWdNFb5R8J9Gta969L6xMbdNleu+cQszgxVMvypgopdXvvagznz3tv8gxnW6h4eOulCSWh9Tw+6gy//Mskck7lWY0EUOcnC3bAYY1oM1P5nFuZ47MadiubUnzDZHv7pzvZ5ylD9CvdnoMu6MoOPrQYdAsDxVxWGCZbvrS/1c2qiB5wvspMP9dP3/wnrlwsq+zuZ2Kr/+u2KY0wZndqP8stfTQezF/XY00d+9wYza/AMVHia+
+sidebar_class_name: "get api-method"
+info_path: platform-api/easydmarc-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"List all DNS Intelligence check names accepted by `runCheck` endpoints"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/v2/dns-intelligence/checks"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+```
+x-api-clients: true
+```
+
+
+
+List all DNS Intelligence check names accepted by `runCheck` endpoints
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"X-AccountConsole-OrganizationId","in":"header","required":false,"schema":{"type":"string"},"description":"Identifier of the organization (tenant) the request is executed against. When omitted, the gateway falls back to the first organization the authenticated user has access to. API keys may send X-Organization-Id instead; when they send neither, the organization the key belongs to is used."}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"","content":{"application/json":{"schema":{"type":"array","items":{"type":"string"}}}}}}}
+>
+  
+</StatusCodes>
+
+
+      
