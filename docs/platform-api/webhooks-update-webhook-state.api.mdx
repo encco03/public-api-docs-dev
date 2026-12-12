@@ -1,11 +1,11 @@
 ---
 id: webhooks-update-webhook-state
-title: "Update webhook active state."
-description: "Enables or disables an existing webhook in the current organisation. Requires the Organisation header. Has side effects: events are/are not dispatched while in the new state."
-sidebar_label: "Update webhook active state."
+title: "Enable or disable a webhook"
+description: "Turns a webhook on or off. A disabled webhook keeps its settings and receives nothing until it is enabled again."
+sidebar_label: "Enable or disable a webhook"
 hide_title: true
 hide_table_of_contents: true
-api: eJztV21v2zYQ/iuE9qUF/JKk6bZ6n9w0XTOgaJCmSIEgGGjpZLORSI2k4riG//ueI2VLjp1kBfZlwAzEkcnj3fG5l+e0TDJyqVWVV0Yno+RUy0lBThgrMuXis9SC7pXzSk/FnCYzY26F0sLPSKS1taQ9xKdSQ561DMQF/VUri5Ms8qmzJWYkM7ID8UE64VRGgvKcUu9Ggu6gB7YsDfEntPHsQCV9OqNMzGeqoLVRTXPhvPQ0SHqJqcgG3WcZ3L+K7rk/6yqDQPPzMwtDtpJWluTJumR0vUw0fuCMyrBlo8vQ4W1NvUQxGLA+w942Qo1OcfaOzTu4V8pktEzoXpZVwQonR+lh/kYe9w+PXh33X//8y6/9Nwdy0k8zynmJV3DULyqWdt4C2GS16m08+tofp6mptT8x2pmC+hHD7+t7Nu5FMLecz2XhqOvVAyMPL3OWAXWVK7LC5AFc0zElXnjSUvuXYYetkPNCOaQDpbVHXORUKu38QFzNSAtTKo/VXhCfAvO5XAi4VDgxkemt8Cbs5Mo6v22Il2WNb3iTStZcO/g0Q5rINCWHVDIDMT4/E7e0cKKEXkc6E1+3oOmfZYLdAS6/IWUo6G0kNSn8sL3dS/ICtIoJFUZP2RJfEfazQbK6ieji3m9NtmBEH2ZKajRQ8rwlq6pg96F1+M0xwMvdUJjJN2Q8Z6Pl3PWKHO8qN069uqOO5MQg9lJzanSsXreicM4rH3Luy06+X0S3cTqedxWSKdo6Ojjgf/vzOlSWiPWTCVcH+PO6KBac7//WbbO9yRnzf88GIlgZpf0XW+zfD92jsyWtlQsuFE+l23MEZ2L5/JNDj1wCSbPXmTtZ1Puu8SCMfHwt3IlkE4cPwbuLJmzh8FMpgshY4oiN/V6fmng+smu2+8uzroeWGYK1HZpNIDrOdj3r+rFjdReDzu3Zg+N9aXvRdiWlAabiqmXZw8dlO52GGwCOri/XnH31pB3mJlZhrPq+OXL8eEWxfI52HkVf77vFF033FXKMK47sHVofWWvsICDv0Gyt8otAWoYtH+HxhnuTl1Pmsg3vMYj3fVmpflqoWBKxS9E9ytbBWKS+kLoPJDeJyydYOahyZrLIg+ks8Cf4cJQM746GzRzghkuVrZgHg9dRec1Fmsy8r9xoOPRADWYGJN0iK6VNB7IMfXV9rc/cM2JFvSVwvx3XbGaTg6xoh4V/J828T2JhattyxC16fu14UGljvGbpUC/BAFbiw3tjS4mSSP64uuTYTJ6w/2M6Ns3wuRO9LTMcbu6lFy3nnK7nii5HhBDxGJCb4GlTN6fA+N3H8cWJOC+kz2GHOZMji9hE4A4HB4ODHTiZWS3lhGEuBUFj+usWJ8bBdvJqbVSNDRBzUQhODsfsYb2Yg2sF0gSjY8YjnUgxBPAYx+sYJxsih07pA8krjH5mroVFO3O9dQibgObWlOL80+dLMeSoDsPqmoxkGlpaMzltnONWs5WGbfqlpuQ43fcLMw3oPSE4VOV0yHKDCm0QAcQYM7VcyyemMIhy8tP78MGeLPwlymzLC45nZZwvpe54Gcl6M0vLENR2pN0KzbKl3P/ecN6ktgcsQ2SLCkRVRw6PzeQ6uTuC4Lqd4HGkAhXMgBpvL5cT6QjkslrxMsrCciO84W5lFWMQek6DRzsCPwriiwaA7KXYHuX3OrueDHTL1aMEj7GBwtXVzWaU+EFH/p+9n569H4lIRP75V6RNsPjFKh46idj3L1lvK7EzyLYnYIQq/6RslyjPx5cnH7hNNO8Kpcn4kJVzfkvDd8gdE5IhEF5YWyaF1NNaTlk2KuXP355valg=
+api: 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
 sidebar_class_name: "patch api-method"
 info_path: platform-api/easydmarc-platform-api
 custom_edit_url: null
@@ -23,7 +23,7 @@ import Heading from "@theme/Heading";
 <Heading
   as={"h1"}
   className={"openapi__heading"}
-  children={"Update webhook active state."}
+  children={"Enable or disable a webhook"}
 >
 </Heading>
 
@@ -43,7 +43,9 @@ x-api-clients: true
 
 
 
-Enables or disables an existing webhook in the current organisation. Requires the Organisation header. Has side effects: events are/are not dispatched while in the new state.
+Turns a webhook on or off. A disabled webhook keeps its settings and receives nothing until it is enabled again.
+
+**Access:** the key needs a role with the webhook update permission on the organization. Only organization keys are accepted: a workspace key or a domain key is answered 403.
 
 <Heading
   id={"request"}
@@ -54,14 +56,14 @@ Enables or disables an existing webhook in the current organisation. Requires th
 </Heading>
 
 <ParamsDetails
-  parameters={[{"name":"id","required":true,"in":"path","description":"Webhook ID.","schema":{"example":"b2c1f9a4-1234-5678-90ab-cdef12345678","type":"string"}},{"name":"X-AccountConsole-OrganizationId","in":"header","required":false,"schema":{"type":"string"},"description":"Identifier of the organization (tenant) the request is executed against. When omitted, the gateway falls back to the first organization the authenticated user has access to. API keys may send X-Organization-Id instead; when they send neither, the organization the key belongs to is used."}]}
+  parameters={[{"name":"id","required":true,"in":"path","description":"ID of the webhook, as returned when it was created or listed.","schema":{"example":"b2c1f9a4-1234-5678-90ab-cdef12345678","type":"string"}},{"name":"X-AccountConsole-OrganizationId","in":"header","required":false,"schema":{"type":"string"},"description":"Identifier of the organization (tenant) the request is executed against. When omitted, the gateway falls back to the first organization the authenticated user has access to. API keys may send X-Organization-Id instead; when they send neither, the organization the key belongs to is used."}]}
 >
   
 </ParamsDetails>
 
 <RequestSchema
   title={"Body"}
-  body={{"required":true,"content":{"application/json":{"schema":{"type":"object","properties":{"isActive":{"type":"boolean"}},"required":["isActive"],"title":"UpdateWebhookStateRequest"}}}}}
+  body={{"required":true,"content":{"application/json":{"schema":{"type":"object","properties":{"isActive":{"type":"boolean","description":"`true` enables the webhook, `false` disables it.","example":false}},"required":["isActive"],"title":"UpdateWebhookStateRequest"}}}}}
 >
   
 </RequestSchema>
@@ -69,7 +71,7 @@ Enables or disables an existing webhook in the current organisation. Requires th
 <StatusCodes
   id={undefined}
   label={undefined}
-  responses={{"200":{"description":"Webhook state updated successfully.","content":{"application/json":{"schema":{"type":"object","properties":{"id":{"type":"string"},"name":{"type":"string"},"endpointUrl":{"type":"string"},"events":{"type":"array","items":{"type":"string"}},"headers":{"type":"array","items":{"type":"object","properties":{"key":{"type":"string"},"value":{"type":"string"}},"required":["key","value"],"title":"WebhookHeaderResponse"}},"isActive":{"type":"boolean"},"createdAt":{"type":"string"},"updatedAt":{"type":"string"},"organizationId":{"type":"string"}},"required":["id","name","endpointUrl","events","isActive","createdAt","updatedAt","organizationId"],"title":"WebhookResponse"}}}},"400":{"description":"Request is invalid."},"401":{"description":"Request authentication is required."},"403":{"description":"Request is not authorized."},"404":{"description":"Webhook not found."},"500":{"description":"Unexpected server error."}}}
+  responses={{"200":{"description":"The webhook with its new state.","content":{"application/json":{"schema":{"type":"object","properties":{"id":{"type":"string","description":"ID of the webhook.","example":"b2c1f9a4-1234-5678-90ab-cdef12345678"},"name":{"type":"string","description":"Name of the webhook.","example":"SIEM receiver"},"endpointUrl":{"type":"string","description":"URL the events are sent to.","example":"https://example.com/hooks/easydmarc"},"events":{"description":"Events this webhook receives besides alerts. Alerts reach a webhook through the alert rules that select it.","example":["domain.verified"],"type":"array","items":{"type":"string"}},"headers":{"description":"Extra HTTP headers sent with every request to this webhook.","type":"array","items":{"type":"object","properties":{"key":{"type":"string","description":"Name of the HTTP header.","example":"X-Api-Token"},"value":{"type":"string","description":"Value sent in the header.","example":"my-receiver-token"}},"required":["key","value"],"title":"WebhookHeaderResponse"}},"isActive":{"type":"boolean","description":"Whether the webhook is enabled. A disabled webhook receives nothing.","example":true},"createdAt":{"type":"string","description":"When the webhook was created, as an ISO 8601 date and time.","example":"2026-12-10T14:05:13.000Z"},"updatedAt":{"type":"string","description":"When the webhook was last changed, as an ISO 8601 date and time.","example":"2026-12-10T14:05:13.000Z"},"organizationId":{"type":"string","description":"ID of the organization the webhook belongs to.","example":"org_6b1aadf7f6b59419f020c8f0"}},"required":["id","name","endpointUrl","events","isActive","createdAt","updatedAt","organizationId"],"title":"WebhookResponse"}}}},"400":{"description":"The request is not valid: a field is missing or has the wrong type or format."},"401":{"description":"The token is missing, expired, or belongs to a v1 key."},"403":{"description":"The key's roles do not include the permission this operation needs, or it is a workspace or domain key."},"404":{"description":"The organization has no webhook with this ID."},"500":{"description":"Unexpected server error."}}}
 >
   
 </StatusCodes>

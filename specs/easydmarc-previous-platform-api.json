@@ -25,6 +25,10 @@
       "x-displayName": "Authentication"
     },
     {
+      "name": "Workspaces",
+      "x-displayName": "Workspaces"
+    },
+    {
       "name": "Domains",
       "x-displayName": "Domains"
     },
@@ -41,20 +45,16 @@
       "x-displayName": "Aggregate Reports"
     },
     {
-      "name": "Audit Log",
-      "x-displayName": "Audit Log"
+      "name": "Failure Reports",
+      "x-displayName": "Failure Reports"
     },
     {
       "name": "DNS Intelligence",
       "x-displayName": "DNS Intelligence"
     },
     {
-      "name": "Failure Reports",
-      "x-displayName": "Failure Reports"
-    },
-    {
-      "name": "Workspaces",
-      "x-displayName": "Workspaces"
+      "name": "Audit Log",
+      "x-displayName": "Audit Log"
     }
   ],
   "paths": {
@@ -22212,14 +22212,14 @@
       "name": "API",
       "tags": [
         "Authentication",
+        "Workspaces",
         "Domains",
         "Alerting",
         "DNS Lookup",
         "Aggregate Reports",
-        "Audit Log",
-        "DNS Intelligence",
         "Failure Reports",
-        "Workspaces"
+        "DNS Intelligence",
+        "Audit Log"
       ]
     }
   ]

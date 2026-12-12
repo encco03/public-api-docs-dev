@@ -1,11 +1,11 @@
 ---
 id: webhooks-get-webhooks
-title: "List webhooks for the current organisation."
-description: "Returns all webhooks configured for the current organisation. Requires the Organisation header. Read-only."
-sidebar_label: "List webhooks for the current organisation."
+title: "List webhooks"
+description: "Returns every webhook of the organization, with the total. There is no paging: an organization has at most 5 webhooks."
+sidebar_label: "List webhooks"
 hide_title: true
 hide_table_of_contents: true
-api: eJztVk1v20YQ/SsL9tICEuW47cU9qW6SumiRwHHgAIZRrMiRtDG5y+4OJSuC/nveLEmJsmS5RYGemoMj7s7Xzpt5M+skp5B5U7FxNrlIrolrb4PSRaGWNJk79xBU5uzUzGpPuZo6r3hOKqu9J8vK+Zm2JmhRT9U1/VUbTyGKvOtdqTnpnLxI6HzobLFKk0HiKvLx+iqH69vW3Z8z4u43hCrtdUlMPiQXd+vE4gPCn4bjLHO15Utngyto2Hj70pkbJEae07jFl28ig5+pLgINkpDNqdTJxTrhVSUWA3tjZ8lm8CQjVzneaaaGvHLT+DDXc6W+ZbLa8nfxRrxQYGWCokfKakbG9EwbGzhVt3OyypWGcTqI4jPNtNQrhZCKoCY6e1Ds4s3U+MD7juRY1/iLaDItluuAmOYaYGUZBSTdpWr8/ko90CqoEnYD2Vx92kvN8CpXEg7y8pNaSkSw2EpaMvjwg8NHygGsqgkVzs7EkzwR/vM02dxLdkMFHChIPs/PzuS//Sx2gCJFyDMtEH6oY9jTumiqAVWGXLLo6qoq5JHQHX0OYmB9CJibfKaMpUK8FBKbxn1XtT1J7b1eSUkwleFlCyY/WhZN5R25QO4qZyx/9MXx+wWe9Xfi6VSg0xTuv3gE4DoazEIX9bFnbPo9chfVO2EAzIYL2sH4a4zuukU9Kpswztgs+qYnDo2prXjNPEnJjvloTHWVn7h1+539YuhGuj+CtQ/NFohesP3I+nEceD3Mwd7r2bHug2/rcgLeeRrackdrjcah2d9N4J5psfDDsYa63lGNscDJSCuK7KvnZXv0IV1tguqCa3W/P+nHusaE8+ZLq/LjsdA+WnqsUJPS4+QXICny3vk0piOAFr3hVSRzJ+bO8fNeWIT1TDh+yxWSncehrswwK0zTQuxrcDc9gigCnDUjIZb6E8ltoYuGGMcImTsZM5gucarwHB+jxfmoB0oTbmO1lm5O5sxVuBiNGDmA/ZR0WOWl9lmqy0h93Xs+CD01rfczaU9+XIuHbUWIoeTpbHlLViYgqZWr/Y7GH0DLdUBt9xBL2pEVGys6wEnz443zpUbvJL/d3ggokxP+/5mNLe++pDHYcxP5wE5ddN+W92sk7pc/xteX6n2hGWtEKbNKcELCm2y8Ss/Ss4McyUTzNCWsGxnF/aPfmkG148nSUu18VK0PDEQsMgJ2UADQs1pixinArjQmHt6hMgxfVGo817YboLCpOQ5Xw/CxtMqDzMKgw6VFaepdqd6/+3CjRgLVKJ52w0xnkdDajWUbnBDNXm3taipzpST/cVi4WczeCcGRKWcjkUsrkCBQwfow81iJ8ktXOECXfPMm/sOdLvgGTbMXhYBUucCltr0ohX52i9/Jbe8pUuvdBP9v18i29BgvHAF4EydO3Qzjps/vksU5BJc9Ypnj6XKxXk90IMyHzUaOQXZeuOleCMQbPZHiBT11EzlSQ45wcLFbJp/Nw//L4+nl8RnwGkZ/ecdvOT6BTjcGoEIV9+4Odsm9afD2Nehu8xUtrots
+api: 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
 sidebar_class_name: "get api-method"
 info_path: platform-api/easydmarc-platform-api
 custom_edit_url: null
@@ -23,7 +23,7 @@ import Heading from "@theme/Heading";
 <Heading
   as={"h1"}
   className={"openapi__heading"}
-  children={"List webhooks for the current organisation."}
+  children={"List webhooks"}
 >
 </Heading>
 
@@ -43,7 +43,9 @@ x-api-clients: true
 
 
 
-Returns all webhooks configured for the current organisation. Requires the Organisation header. Read-only.
+Returns every webhook of the organization, with the total. There is no paging: an organization has at most 5 webhooks.
+
+**Access:** the key needs a role with the webhook read permission on the organization. Only organization keys are accepted: a workspace key or a domain key is answered 403.
 
 <Heading
   id={"request"}
@@ -69,7 +71,7 @@ Returns all webhooks configured for the current organisation. Requires the Organ
 <StatusCodes
   id={undefined}
   label={undefined}
-  responses={{"200":{"description":"Webhooks retrieved successfully.","content":{"application/json":{"schema":{"type":"object","properties":{"webhooks":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string"},"name":{"type":"string"},"endpointUrl":{"type":"string"},"events":{"type":"array","items":{"type":"string"}},"headers":{"type":"array","items":{"type":"object","properties":{"key":{"type":"string"},"value":{"type":"string"}},"required":["key","value"],"title":"WebhookHeaderResponse"}},"isActive":{"type":"boolean"},"createdAt":{"type":"string"},"updatedAt":{"type":"string"},"organizationId":{"type":"string"}},"required":["id","name","endpointUrl","events","isActive","createdAt","updatedAt","organizationId"],"title":"WebhookResponse"}},"total":{"type":"number"}},"required":["webhooks","total"],"title":"WebhookListResponse"}}}},"400":{"description":"Request is invalid."},"401":{"description":"Request authentication is required."},"403":{"description":"Request is not authorized."},"500":{"description":"Unexpected server error."}}}
+  responses={{"200":{"description":"The organization's webhooks.","content":{"application/json":{"schema":{"type":"object","properties":{"webhooks":{"description":"The webhooks of the organization.","type":"array","items":{"type":"object","properties":{"id":{"type":"string","description":"ID of the webhook.","example":"b2c1f9a4-1234-5678-90ab-cdef12345678"},"name":{"type":"string","description":"Name of the webhook.","example":"SIEM receiver"},"endpointUrl":{"type":"string","description":"URL the events are sent to.","example":"https://example.com/hooks/easydmarc"},"events":{"description":"Events this webhook receives besides alerts. Alerts reach a webhook through the alert rules that select it.","example":["domain.verified"],"type":"array","items":{"type":"string"}},"headers":{"description":"Extra HTTP headers sent with every request to this webhook.","type":"array","items":{"type":"object","properties":{"key":{"type":"string","description":"Name of the HTTP header.","example":"X-Api-Token"},"value":{"type":"string","description":"Value sent in the header.","example":"my-receiver-token"}},"required":["key","value"],"title":"WebhookHeaderResponse"}},"isActive":{"type":"boolean","description":"Whether the webhook is enabled. A disabled webhook receives nothing.","example":true},"createdAt":{"type":"string","description":"When the webhook was created, as an ISO 8601 date and time.","example":"2026-12-10T14:05:13.000Z"},"updatedAt":{"type":"string","description":"When the webhook was last changed, as an ISO 8601 date and time.","example":"2026-12-10T14:05:13.000Z"},"organizationId":{"type":"string","description":"ID of the organization the webhook belongs to.","example":"org_6b1aadf7f6b59419f020c8f0"}},"required":["id","name","endpointUrl","events","isActive","createdAt","updatedAt","organizationId"],"title":"WebhookResponse"}},"total":{"type":"number","description":"Number of webhooks the organization has.","example":2}},"required":["webhooks","total"],"title":"WebhookListResponse"}}}},"400":{"description":"The request is not valid: a field is missing or has the wrong type or format."},"401":{"description":"The token is missing, expired, or belongs to a v1 key."},"403":{"description":"The key's roles do not include the permission this operation needs, or it is a workspace or domain key."},"500":{"description":"Unexpected server error."}}}
 >
   
 </StatusCodes>

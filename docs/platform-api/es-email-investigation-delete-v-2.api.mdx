@@ -1,11 +1,11 @@
 ---
 id: es-email-investigation-delete-v-2
 title: "Delete email investigation reports"
-description: "Deletes the reports with the given IDs. IDs of reports that do not exist are ignored."
+description: "Deletes the reports with the given IDs. IDs of reports that do not exist are ignored. The key needs a role with the Email Investigation delete permission. A key with roles on some workspaces only is refused with 403 for any other workspace."
 sidebar_label: "Delete email investigation reports"
 hide_title: true
 hide_table_of_contents: true
-api: eJzlWN9PGzkQ/lcs30srbRJK+5Q3CrTipBMIOHESQjDZnSQuu/ae7U1Io/zvnbF3yS4JAa69p/IQ7Q97/M03P75ZljJDl1pVemW0HMojzNGjE36KwmJprHdirvw0PJioGWpxcuT6/CPM+HGJn4IXmRHaeIEPynkBFoWaaGMx68tEmhIt8BknGZ2C7hYLUPmt0jN0Xk3Cq9ssHH4726cNJVgo6M46ObxeSk03tPGf3jG4xQXqDG3v1E5AK9eYTaRiD6YI9JLuuo6dHDFe9sK0ttV+/lshQ07JE6X74kCLg7MTcY8L3gOCsHiNVhQVrXJ0uFB+GGgxlafrjhXl6HJcOcwicZ/2PpLFYCywNMLc6AlRZoTRT9AUsBA5wgzZKNlOBPBhmxbFfEqRoEXMi6NVhiDYjjFmnTEpioAcjiF3mEiXTol4OVxKvyiZUOet0hO5WiXbOb4y9t6VkOKLBF+kFGPXoYJc5FtXYqrGiuE31oIjSm/E422gE/nQU5pyREMuh95W2HLjoVfD6DlT2RRfgH9mTValG6EsaLEYW1MMxR0SLS7QckegxV2Zgx8bW9yJdyk4JCj01ilPVfK+L06bjK+r4x6xDNYz8MB5hZBORVkfC5xjonadA8uBB+3mFNVPe3utZOukp0bMHFWdxiG9cg1yF8oP8jksXAtnQmkDHmdkU8VEdm8iPJGoq4LqUa6p4FKt7cub3RGZr3PJbTs2hIfw28Urk+vRoNuVTxvegLXARyiPhdtWC9sx/xLI8LoaeL5ObyIKMvfZZAtesQbFfCcyNRQA7fkVlGWu0mB18M0xrOWmaTP6hqnnOFru0l6hi2a5tXOo6OZpL3Xi3V1ccKuyu/dNa32UAyNiL2dfXs96y5Xr1vnkslc+58XHrBonbdGIgnUeKflK2U05f/uRzQV7rqQCjA7t733YdOWyrXNIRRNxZ30R38T9YgpcZWJElPe571BJbto6X7cN0jXIVVav3XJusxYq4k37Okix1UcO6r0fd57DessmjFXfwxba4zCtrPKLoJsjpE5g6fKGM8fDhOU00ig6PDLLpLdTw/pcGhcSAvyU7gaz/UGQ615HrgeRKs5WtLNGqCubc5P1vnTDwYBGCQ+l6nO/yAqwaR8KyUgakBecjTE+nwPUg4rPfMwONrRRWl9Rc29FsaDOTrJNDYBz7p4ksXKUTC1Wm1piWzUXSX3xhVoWUJnIP68umevRjvPfZuOxzF7akXSO4eBxlZ6v6/v4AYqSM79Tj9dN0XDDVXpsAuCmRIjqo78Ozg/FWd2XWS3oKA5R5O9Df6+/t8EqawrNGVQEmpoTbay70vdaxeppSeNcrM9oej+pUp4LThgnKOSkZWFUodSJSkaVlUKeNyMMrCUsiCPXF+uXmWthTY4uaSJZx5UlWJydXlyKAQd3EJ5yd+FuR4MbM1C37Edw9LabjessTE0Rx4fcTAJ7OxYOVDEZ8Lp+GTRwBOn9xJpKZ4cmNxRs+ceX8EfvIPeX+OA7KDisXFAF6BbK2LdEqCvRqaumHz0N0HLd2f+3Mb1OR08+DCi0JG+rmsRl3Q2uZRjPt/SDgDd0BKrvKXcQWrxcjmg0+tvmqxU/jlLJfSIjtRvlLSl91tef0f6t/lDWbU4j1K8rXipZ/H8W3CtV/nXoOuBu+MYqRheaetLMs2/j9Lf8GtpB9+7vyl+aG//hi+i1wK+eSZo3of6NP4R28Lzla7LDb1x1GFnsXbKh9YqNMXzVHrZY1VhW6nG+MBnvsTDnDw76pRP4/yeBwTAI8LOlzEFPKpjw2miTdQa608uT2SM0iWYc14sWQmrTYcUlyyq16sbtILMEl4z/APiPWTg=
+api: eJzlV8Fu4zYQ/RVCPbQFHNlJ9uRbNskuXKDYIHHRAkHgpSVa5kYiVZKyoxr+974hJVuKnTTB9rY5BJY8nHl8M/NmvIlSYRMjSye1isbRlciFE5a5pWBGlNo4y9bSLf2LTK6EYpMrG9M/phc7E7fkjqWaKe2YeJLWMW4Ek5nSRqQxm+Lwo6iZEiK1jDOjc7F3e11wmbOJWgnrZMYJCUs9DlYKU0hr8SZmF96FP0XnEV8xqws40ubRljzxr/KaSQtci8qKNFh/GJ2zhTaMq5ppBDT7E3E0iDSC+KCTFAQIOxOEZya7eGYBz2x1hgMlN7zAk7HR+H4TKTzg4F8n19zWd0Klwpx8MRlX0rZuB5EkcpeC40s89TmfXBGVxITuHGtS8HcliM0EJEsiQbGLm4lnAmc4AxancKOigpVFcCbd2F9bVw6fe16OENPS6hM4F7lWGbKpQeQzNAWvWS74SpBT+B6AzvQo1esligRGxAuSrQLlXWfEOmGSKI5ovOC5FYPIJksQH403katLItQ6I1UWbbeDHce7vE1Se8yHZxl3NfUByXcJ8mx7dOCandIh/FIdpIGwHkDjxnAKIZ0o7DHIxzH/L5D5HvS7MO+wPQQUcPdRpzVZ7EE5UwFTopUTytFXvCxzmXivw2+WYG0OXev5N5E46gxDzeSksMEtiQOlCg/PS96yX74Gg5lMv/7adsBOUHQjAXSXt7Peucp9Jz6u7KTLydiLTU9rguTdBko+cyfWvJ6dkzvvz5Za2XChs9Hp4VWmXaUUUL2Au1G99jxbcgt1ZHNQHkdw/GE0esnXrllJTVc8l+k4dHpQHUZS5h2xhRR5yha4kQ2GTfq9/xewOv1I/WmZF1aVDSDYJVE2IMcdCeBsdUra0Lg7P+4OBj/bRpCbAcDzXK+RTWm9S0rrvmQRGOphZYqXpDmuGQ0JV7g6T5YxdXxkRVIZ6WqvsHOBaWLw8YGK1/GMhDc6MjYo0eBoqUnJS219TXK3xNNwdTb0wn7SE/ZhyBY1jDCrVtIrk5NcO1fa8XCIeeh4KWMBfU8LbpKYFxEhaUHeUUOEEvnooV5UFHNXoOTooLs/C0VzR7BaV0hoAg2yTXIqygvjcIIuRPe17Uy+Gi4GzYdP2hQcnRr99ueU8jR/Jf77fOw6/b9ODHphKHkkFLd7ibl+4kVJzdeThPu2bx+2pIIL7QG3XQqqr36/uL1kNzl3GN4FjT2EohQF/k7jUTw6YJWGIyYS+lCh2GjqB2H8x2fb7wxUcUqs2T5G2cTAMMxzRgVjGVJuXBhqKB0/7GilSVDc7bDj+1nsxye1uIQK6LUKDTFoM9nkdWF0wW6+3E3ZkJI79G9J4EhwMeKJgWZq7MDh23417qsw0QWl6+kk15ln7xXDoSyyIdnFJShHHnnymBldqfRS5xrJjn765P/wHc/dVDy5HgpKKzVUwVUHZZBO5vuK9fqqlcTnCdrsh8uPuGs2neJA7xBVh+G/bfK7aYTqPvI75hGp8lR6sYL0LEncYLzZzLkVf5h8u6XXYZEgCUuxC8zzzqLxYhq+ZzM6eh9Qd7irYTxVZBrRavS94N64A70NXQ/cAz0YSej8vBm0S/v7OP0hV/pX6H79x1GvNsKBy0DlyZR87i0O1tFtd+KTtJK2NWttoVM6Y/iaFm/8RwT6uecngZ9G9G4T5VxlFc/INvgkseP9EfpsAPpyaNdSVXcQoiG9xZS0HU3ZMuC1HnDh/F+lV2NX
 sidebar_class_name: "post api-method"
 info_path: platform-api/easydmarc-platform-api
 custom_edit_url: null
@@ -37,7 +37,7 @@ import Heading from "@theme/Heading";
 
 
 
-Deletes the reports with the given IDs. IDs of reports that do not exist are ignored.
+Deletes the reports with the given IDs. IDs of reports that do not exist are ignored. The key needs a role with the Email Investigation delete permission. A key with roles on some workspaces only is refused with 403 for any other workspace.
 
 <Heading
   id={"request"}
@@ -48,7 +48,7 @@ Deletes the reports with the given IDs. IDs of reports that do not exist are ign
 </Heading>
 
 <ParamsDetails
-  parameters={[{"name":"X-EasySender-OrganisationId","in":"header","description":"ID of the organisation the request acts in. An API key of a partner must send it: without it the request is refused with 403. A key that belongs to one organisation may leave it out, and is refused with 403 when it names another organisation.","required":false,"schema":{"type":"string"}},{"name":"X-EasySender-WorkspaceId","in":"header","description":"Scopes the request to the specified workspace within the organisation.","required":false,"schema":{"type":"string"},"x-internal":true},{"name":"x-request-source","in":"header","description":"Product the request is made from: `easysender` or `platform` (case-insensitive). Operations that keep the data of each product apart require it and answer 400 without it. An API key needs none: its requests are always `platform`, whatever it sends.","required":false,"schema":{"type":"string","enum":["easysender","platform"]},"x-internal":true},{"name":"workspaceIds","required":false,"in":"query","description":"Scopes the request to workspaces within the organisation.","schema":{"type":"array","items":{"type":"string"}}},{"name":"workspaceId","required":false,"in":"query","description":"Scopes the request to a workspace within the organisation.","schema":{"type":"string"}}]}
+  parameters={[{"name":"X-EasySender-OrganisationId","in":"header","description":"ID of the organisation the request acts in. An API key of a partner must send it: without it the request is refused with 403. A key that belongs to one organisation may leave it out, and is refused with 403 when it names another organisation.","required":false,"schema":{"type":"string"}},{"name":"workspaceIds","required":false,"in":"query","description":"Scopes the request to workspaces within the organisation.","schema":{"type":"array","items":{"type":"string"}}},{"name":"workspaceId","required":false,"in":"query","description":"Scopes the request to a workspace within the organisation.","schema":{"type":"string"}}]}
 >
   
 </ParamsDetails>
@@ -63,7 +63,7 @@ Deletes the reports with the given IDs. IDs of reports that do not exist are ign
 <StatusCodes
   id={undefined}
   label={undefined}
-  responses={{"201":{"description":"The reports were deleted. The response has no body."},"400":{"description":"Request is invalid."},"401":{"description":"Request authentication is required."},"403":{"description":"Request is not authorized."}}}
+  responses={{"201":{"description":"The reports were deleted. The response has no body."},"400":{"description":"The request is not valid: a parameter or a body field fails validation."},"401":{"description":"The token is missing, expired, or belongs to a v1 key."},"403":{"description":"The key's roles do not allow this, or the workspace is outside what the key can reach."}}}
 >
   
 </StatusCodes>

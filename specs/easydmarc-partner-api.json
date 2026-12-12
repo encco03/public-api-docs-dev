@@ -2724,7 +2724,7 @@
           "no_access"
         ]
       },
-      "ProductType_11": {
+      "ProductType_12": {
         "type": "string",
         "enum": [
           "dmarc",
@@ -2751,7 +2751,7 @@
             "example": "dmarc",
             "allOf": [
               {
-                "$ref": "#/components/schemas/ProductType_11"
+                "$ref": "#/components/schemas/ProductType_12"
               }
             ]
           },

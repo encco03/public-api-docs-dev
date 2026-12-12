@@ -1,11 +1,11 @@
 ---
 id: webhooks-regenerate-signing-key
-title: "Regenerate webhook signing key for the current organisation."
-description: "Rotates the HMAC signing key used for outbound webhook payloads, invalidating the previous key. Requires the Organisation header. Destructive: receivers using the previous key will reject signatures until updated."
-sidebar_label: "Regenerate webhook signing key for the current organisation."
+title: "Regenerate the webhook signing key"
+description: "Replaces the organization's signing key and returns the new one. The old key stops signing at once: receivers that still check with it reject every request until they are given the new key."
+sidebar_label: "Regenerate the webhook signing key"
 hide_title: true
 hide_table_of_contents: true
-api: eJztVttu20YQ/ZXB9qUFJNJx2xf3yXWa1i2CGLIDBzCMYkWOqI3IXXZ3KVkR9O85Q1Ki5FvQ16J5cMS9zO2cObMblXPIvKmjcVadqYmLOnKgOGf64/35BQVTWGMLWvCamsA5zZwn18Spa2xOK57OnVtQrdel03kYkbFLXZpcR7kkVmrPS+OaIBYSmvA/jfG9gw++0NYELb5pzjpnn9BbDtE3WTRLPiPPGeOHD/D9nEFambLEqc+cxTZUHRux3thoSmpqxMF5okbK1exbP5c5srztwg5/ey7Yyg5fd3n+xWucrrXXFUf4VWd3G2XxgVufxudZhrTjhbPBlTzu4v+ysztSRkrYJYIv3+UKhzNdBh6pkM250upso+K6FovIFD7VdvQIhcuckcDMMEo9a5N2B67o+8hW2/hDuyNeUDIygfiBswYJky60sSEmdDtnS64yEauj9niBXFd6TQipDDTV2YKia3dmxsPMkSNZ1g3+IppMSikU8DTXgXSWcQCMLqHzq0vBIlAFu4FBi09HpRlf5iThoC6/0EoigsX+pGWDDz96mqQsCMJTLp0txJOkKBRM1PZeqhtq4MBB6nl6ciL/HVfx+oC6A9A5haaNfdaU5Vq4kTmLgkYxoOu6lExhIP0cxMrmKWpuKnQTmnihVTRdDGFg0FOEt4d0uDs8i1SiiSUPAWN10ieHi3L1p+fSmwzA902XqPbsm5fPHoApNcbVXVT93R9f9WNdZ8J586W/8vNzoX20/FCjRlJs9uhfYu+dT9o6BJDUm7huW8uJuVP8vBdMoy6k4/b9KcV5GOvajLPSIG5sQhvQSfwAxAKcdQ26kJo/OjlSqEnD3Q0xjoaeO+n+2oUWPR3n+EqXp2kvYyHtcRnDYDpQRknQkkbnrfGltHmMdThLU6hlhN+EdVjnlfZZoquWoLs8r4U/HUV+Ze3ZnzfieE8RMaQeK8DvvWtau8YPzbZA83RKOCCpemERW9PWAVa6H++crzSIrf68vRGwpq/4/3c29o3xrRujIzeCv7Ez17rvWf8bCvf2/fnkgq5KHTFeKlEUwQ8F76rxJjlJTp7USHTH84w924y7uXQgIIF6EbG8osFH3fuAbGFyCAcCAUAfMUrinMAG0tAl5EEZJBIMbte13ckcbOrYSqCJ8LGy5DELMPl6XHqUZt5VdPXh+oZSgSptV3dqo7NWbfq5sg8Ou8fcGjiVuUqK/zAuXdFW75WDqamKVM4lNaQHqEDkCy/z+sKVDtCp7961/7Cny3iDZjqKQkCSHqm0PYhysm+H/dQ/fBtI+aXa4Dzw2M2RbrYnj6HbDJr7n31x9LSPqG4K0uFpsO3h3fTSc6eWpzi4Ex/pwUF+2vfDXoAgJ3NRLdzZbKY68EdfbreyDG32IqX3onfe6Kn0FNR0tHuHiGLlSBkbw0vkRTT+f3m8/vJ4AdduAH37gdiPJIU7u6mFK1zHg70nb5Cj4SWSgg79CgQTIY8=
+api: eJztVl1v2zYU/SuE9tAtkKUk7V68pyxbh6wYEiQuUiANClq6llhLpEZScTzD/33nUrJlx0mKveypeUgi8vJ+nXMPuYpycplVjVdGR+PomppKZuSEL0kYW0it/pG898YJpwqtdCHmtBRS58KSb63uTDUthNGUiAmfq/Jg5LxphmPSwyKjMc5lpB7I8kksOq+qSmQlZXOxUL4UysPkK2VeEKyW+Pi7JedFq2HJ0RDekijgQ2+DI17yWX/WR0dnGfJ346OjsMd5aKLcCSmsqagLwTsLmpbGzEVmSXoSDdlaOYdSkeZB+Ym41NVyb4ldu5CJRMTGUz5GjIWxc9eghSGysVjKTS1VMBcKB7RbkKVcvDt+m0RxZBA4+LvI0f/bLin3xVJBmnfopuvfB1rCupFW1uTRvGh8t4o0PnDq0whFG/Tn3GiHIkeXO3nCbxwpBrckmZPFF3dUIYdoPJOVozhyaH8to/Eq8suGPTpvETNax0/4cZETUJgpssLMDrokfvSkpfY/hZ0NbiiaHilr0SEhC7TC+UTclgDP1MpjNQ7mBWpdyKVASpUTUwk6eBN2ZsrCzV4gXpYtfiObTLLn1iGnUrqAhgO3TCLOri46lGr4dQTOftprzegiF5wO+vKLWJQdnXpLTSAK2fiwyA2tplQZXXAkLhHx8yRa33N3XQMcyHE/T4+P+c9+Fyc9aXcmiqmQGY3+ebaXTVNxYbBPvzo+tDoEyUx5SpgVllnkVRfSDYQ5APQpnpO+ls0w9Jh1vGZH6CxPTCI+EDU8mo4wMB6Vrnd5dLcbFT3wylccdiDvdd8VHOSj717qyw5rtPHiQVYqDBY4B1nBaphSNM10cIdRtgBCcKW8OjO2lpwhRzl5Poo3c6A9eItB0YZLidnDDrJSPJx0+AR3b593BwMIJOuLw7iHxJXOqjankN+OtvgSQbcz30lTiKlCybsCgsVBOkL8n59r2keN1MEDIIURgGIKstbYDiGg1Vrll0EtDE/MKf69Z5p6WbCIbCWHYXscyUaNskqBhtj0toU40CNYycl3mjNnXj2xjCPg1FJ3gp1Do0rDgtYYFxgqfYmv9OE07anm0p4xIzhMB7mLOGkuo4vW2oqVy/vGjdPUgxmIm5B0y7yWNktkHWZuU+cNz0g3Br8SOGzPWg68HQN2dDAEf/ShxdK0dtAPZkgbqDYoTdRrJfuahgBY6f55H2iH9T9vJwzW9JX4/83Hdvi/dSLeC8P4Kz0zIXw/j7+jcb/9dXZ9Lq4q6XlSWCQZPzS868ZJcpwcH/SIpdTSDDcX7nAesT1NdJs7k1VtiNH0MaDEuOKZA3gOeGl9dwuDDeEhwVqTQfV7rcHaRrm7FwKPuYImmYXuZize4NKjNLOmFleXNxORMlRpWN0oqsyCovZX5TY57O5za+BUZmpu/uOoMkXo3iuGqaqLlO2SJsgr31uFxV2cn5vKALroh/fhB3uy8hMM014WDBLPSC31TpbX23HYe6rs3BdPAVoNt8f3R9z//ojrx84D3RS9x2tr3dNr1UvfXfRwCsON+LEGDPIXnmRbAYSclayaOLNaTaWjj7Zar3kZLbQs5fest1bJKc801DzePO1YMXPleGN43L3Ik++Pudcfcy/g2l2A335z91dihDObW/MskGxn7+Cdt3d5sqRBIf4FK23KcQ==
 sidebar_class_name: "post api-method"
 info_path: platform-api/easydmarc-platform-api
 custom_edit_url: null
@@ -23,7 +23,7 @@ import Heading from "@theme/Heading";
 <Heading
   as={"h1"}
   className={"openapi__heading"}
-  children={"Regenerate webhook signing key for the current organisation."}
+  children={"Regenerate the webhook signing key"}
 >
 </Heading>
 
@@ -43,7 +43,9 @@ x-api-clients: true
 
 
 
-Rotates the HMAC signing key used for outbound webhook payloads, invalidating the previous key. Requires the Organisation header. Destructive: receivers using the previous key will reject signatures until updated.
+Replaces the organization's signing key and returns the new one. The old key stops signing at once: receivers that still check with it reject every request until they are given the new key.
+
+**Access:** the key needs a role with the webhook create permission on the organization. Only organization keys are accepted: a workspace key or a domain key is answered 403.
 
 <Heading
   id={"request"}
@@ -69,7 +71,7 @@ Rotates the HMAC signing key used for outbound webhook payloads, invalidating th
 <StatusCodes
   id={undefined}
   label={undefined}
-  responses={{"200":{"description":"Signing key regenerated successfully.","content":{"application/json":{"schema":{"type":"object","properties":{"signingKey":{"type":"string"}},"required":["signingKey"],"title":"SigningKeyResponse"}}}},"400":{"description":"Request is invalid."},"401":{"description":"Request authentication is required."},"403":{"description":"Request is not authorized."},"500":{"description":"Unexpected server error."}}}
+  responses={{"200":{"description":"The new signing key.","content":{"application/json":{"schema":{"type":"object","properties":{"signingKey":{"type":"string","description":"The key webhook requests are signed with. Keep it secret."}},"required":["signingKey"],"title":"SigningKeyResponse"}}}},"400":{"description":"The request is not valid: a field is missing or has the wrong type or format."},"401":{"description":"The token is missing, expired, or belongs to a v1 key."},"403":{"description":"The key's roles do not include the permission this operation needs, or it is a workspace or domain key."},"500":{"description":"Unexpected server error."}}}
 >
   
 </StatusCodes>

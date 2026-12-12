@@ -1,11 +1,11 @@
 ---
 id: es-inbox-placement-delete-v-2
 title: "Delete inbox placement tests"
-description: "Deletes the tests with the given IDs. IDs of tests that do not exist are ignored."
+description: "Deletes the tests with the given IDs. IDs of tests that do not exist are ignored. The key needs a role with the Inbox Placement delete permission. A key with roles on some workspaces only is refused with 403 for any other workspace."
 sidebar_label: "Delete inbox placement tests"
 hide_title: true
 hide_table_of_contents: true
-api: eJzlWNtu4zYQ/RWCfWkB+bLJPvktm+wWKVAkSFykQBAkY2lscyORKkn5sob/vTMU5UvsOE53+7R5sCVrODw8czmjLGSGLrWq9Mpo2ZMXmKNHJ/wYBX17J6bKj8PtSE1Qi8sL1+YPYYbRwI/Bi8wIbbzAmXJegEWhRtpYzNoykaZEC+z/MqMd0D0qPTCzxzKHFAvU/jELmz5OTsi4BAsF3Vkne/cLqemGFv3d+gxufos6Q9u6siPQyjUuE6kY+RiBHtLd9oEuLwJSwm82loUfLP5TIcNN6RRKt8WZFmfXl+IZ57wGBGHxGq0oKrJytLlQvhcIMZWn6y0vytHlsHKY1ZR97J6Sx+AsMDTA3OgR0WWE0S/QFDAXOcIE2Sn5TgTwZrsexXRMMSAj5sWRlSEIdssZM86YFLEve0PIHSbSpWMsQPYW0s9LJtR5q/RILpfJfo7vjH12JQXoTYJvU4qv26KCjsi3rsRUDRXDb7yFgyi9E4/3gU7krKU05YiGXPa8rXDjGLNWhNFyprIpvgH/2pqsSndCWZCxGFpT9MQTEi0u0PJEoMUTJa4fGls8iV9TcEhQ6KlTnurjt7a4arI9VsYzYhm8Z+CB8wohHYsybgucYyIenQPLgQftphTVj93uRrJtpadGzBxVnMYePXINchdKD/IpzN0GzoTSBjxOyKeqE9m9i/BEoq4Kqke5poJLNfqXD4cjMl3nktu3bQgP4bfzI5Nr5dAdyqed04C1wFsoj4XbVwv7Mf8QyHBcDbxepw81CnL3yWRztliDYr4TmRoKgPb8CMoyV2nw2vnqGNZi17UZfMXUcxwtd2ivMJCisvD1sou6po3Gpm9E3bUZ9fH8boC+DzvRsbzyOZtdsipcN6LQp21qMbqpj/14yh6CC1dSddVoT7ofdtH21+KFVA810Kwt+iEm9WoxBi4gMSA229xSqNp2Pd2sO4LSE8hVFm337NrYQkU0aR/5r7t4fei49vTgPiyj7MJY9S0soTUO08oqPw+SOEAqckuXD5wUHkaslDV7YkUfE0syOjYsuaVxIc7gx3TXmZx0ggK3VgrcqSniBEQ7abS3sjn3Te9L1+t0mFAoVZtbQFaATdtQSEbQgLvlBKuj8ilAPKt4v1UasKOdavkdNbdLFHNq1qTEVNOcXM+kcpWjrNlgsykP9hU5SOLFF+pCQJkv/7jrM8eDA/u/z8eqct5akWxtw0HjwrtZl+znGRQlJ3ossfumLrh7Kj00AWqsBVbiiz/Pbs45oqHJcuunTTg4NXMf2t12d4dPFggaGijtNXUaWhhbzLcoSXH00TgV6z2aRk4Sk+eC08QJCjYJU5g7KGFqWaJaSiHPm3kE1noUlI4risXITLWwJkeXNDGMEWU9FddXt33R4bB2wq/cQLh10RTGDMT+uwJHT7fzcJ1/qSnqWSA3o8DeAcOOKkYdtmuXQdAGkD6PrKl0dm5yQ2GWv3wJf/QMcuo+M7+FggPKZVSA3kBZNygRqkmsqqnuPS9Ds1g36P9lyo7p5wl5h6CQQi0jdYtY+fcyTNgvaj/gDNVPtTzmTkGGi8WAJpu/bL5c8s+10nFPyEisBvmGEr56xu+R7r1noTzbHSaoJ1dsKlm7vxfckSJ9HLotcA98YxWjC407acbR93H6U77MHKD78GvhD82N//BCcyzwu1eS5l2of+L3mAM873kZ3OK3tjqvWWz12dHaYmeKXm4OVaxjLCRxGi9MxmssTPl9gT5pB/7XR2AwjOv820LmoEcVjNi29snKAtuTyos5IzSJZsbW8w2E1KaDRZ+FlFp1c+wgrASXnP8LCjk7Yw==
+api: eJzlV01v4zYQ/SuEeuhFsZ1kT75lk93CBYoNEhctEAQBLdEyNxSpkpQd1fB/3zekZPlr0wTb2+aQWPJw5vHNzJvJOsmFy6ysvDQ6GSc3QgkvHPMLwfDXO7aSfhEeC7kUmk1u3IB+MTNvDfyCe5Ybpo1n4kU6z7gVTBbaWJEP2BRHn0XDtBC5Y5xZo0TvdKJn5oXdKp6JUmj4CfFZJWwpnQOmAbsKx8MJOovImjlTwomxz67CSXqlGiYds2JeO5FH6w+jSzY3lnHdMINgtj8xSNLEIAina09yXFy4J0lYnqoOy1PE8rS8gHHFLS/xZF0yflgnGg849PfZJ+6ae6FzYc++2IJr6TqXaSKJ0IXg+BJP+zxPbgKBYMDsHAsvrPinFsRiBnIlEaDZ1e0ksIAznAGL17hNWcPKITiTfhyubGqPz3teTpDSURoSNxPK6AJZNCDxAE3JG6YEXwpyCt8pqMxP0rxaoDRgRLwgyTrSveuMGCdMEkWRjOdcOZEmLluIkifjdeKbigh13kpdJJtNuuV4m7NJ7k75CCzjrrY5Ivk+Q47dHh245k7ZEH6pj9JAWI+gcWs5hZBelO4U5NOY/xfIvAf9LsxbbI8RBdx9NHlDFj0ob2tgyoz2KHr6ileVklnwOvzqCNb62LWZfRWZp86w1EheikCKzMOfw2J3XbW3kmHaRifUb+d3B/RDiIRreekVmQUh2erIFGGilN3Faz9dkofgwlVGu4j2YnR+jHbaS5+AkEWgrZB1p9mCOwgem4HNQQK3H0aj0552+pAEcsmVzMexiaOgMFKo4IjNpVA5m3OpXDRsMxv8fw+peabWcyzopS5SaHBFHKXkeKe7OVueU9u37i5Pu4PBr67V2VbTuVJmheRJF1xSFvtqRGAIg5M5XpKc+FbtM65xdZ4tBtTMiRNZbaVvgnjOBAaExcdHqkvPC9LU5GASUG7Bz8KQOFfGhVLjfoGn4fJiGLT6bKvVw5gl6gFhl51K11aRAntfufFwSDnllRwISHZecpsNeJkQgg7cPdV4LIyPAeJVTfG2lUiOjhr2N6FpjAjWmBqJzCArrk1KTflgHE6AEA3VdSj5ajlI2w+fjS05mi/5/a8p5Wf2Svz3+dg273+dSPfCUNKo9+961fj0wsuKeq3t8oeuNR83JGlzE6C27Uhz8eaPq7tryqjHFC5phiEIJScydz4YDUZHfNKkw3hB52mUF43vqHL/hl4Iw59qTIsV62NUbQxMNqUYlYljSLb1cUKhYMLkor0kQzl3k4v3gzXMQmpqib43Kx1bIO1y2GZ0bk3Jbr/cT9mQ0joMb0nDSD0xr4mBdgRsweHb/Trs6y8zJSXq5UyZIrD3iuFQlsWQ7AYVKEcGefZcWFPr/NoogzQnv3wOP/iOKwjgi99DQQmlNiq53kEZNZKFbmLbboryd5iadT8jfqY1se0KD0KHYAize9NmdN0K0kMSVsQDSQr0BVGCxCxIwGC4Xs+4E39atdnQ67gDkFTlGOMztbMjfJf6H1lqTt4FtB2vWRg/NZkmtNX8KLg3ri9vQ7cH7pEerCR0YZ6k3b79Pk5/ym38Fbpf/79mrzbigetI5dmUfPYWR5vkZneqk5CSkrUbaWlyOmP5inZm/EYE+i8t6H5YWendOlFcFzUvyDb6JGnj+6PyYNCFcuj2TN3sIERDBospKTmasmMgKDvgwvk357xCHA==
 sidebar_class_name: "post api-method"
 info_path: platform-api/easydmarc-platform-api
 custom_edit_url: null
@@ -37,7 +37,7 @@ import Heading from "@theme/Heading";
 
 
 
-Deletes the tests with the given IDs. IDs of tests that do not exist are ignored.
+Deletes the tests with the given IDs. IDs of tests that do not exist are ignored. The key needs a role with the Inbox Placement delete permission. A key with roles on some workspaces only is refused with 403 for any other workspace.
 
 <Heading
   id={"request"}
@@ -48,7 +48,7 @@ Deletes the tests with the given IDs. IDs of tests that do not exist are ignored
 </Heading>
 
 <ParamsDetails
-  parameters={[{"name":"X-EasySender-OrganisationId","in":"header","description":"ID of the organisation the request acts in. An API key of a partner must send it: without it the request is refused with 403. A key that belongs to one organisation may leave it out, and is refused with 403 when it names another organisation.","required":false,"schema":{"type":"string"}},{"name":"X-EasySender-WorkspaceId","in":"header","description":"Scopes the request to the specified workspace within the organisation.","required":false,"schema":{"type":"string"},"x-internal":true},{"name":"x-request-source","in":"header","description":"Product the request is made from: `easysender` or `platform` (case-insensitive). Operations that keep the data of each product apart require it and answer 400 without it. An API key needs none: its requests are always `platform`, whatever it sends.","required":false,"schema":{"type":"string","enum":["easysender","platform"]},"x-internal":true},{"name":"workspaceIds","required":false,"in":"query","description":"Scopes the request to workspaces within the organisation.","schema":{"type":"array","items":{"type":"string"}}},{"name":"workspaceId","required":false,"in":"query","description":"Scopes the request to a workspace within the organisation.","schema":{"type":"string"}}]}
+  parameters={[{"name":"X-EasySender-OrganisationId","in":"header","description":"ID of the organisation the request acts in. An API key of a partner must send it: without it the request is refused with 403. A key that belongs to one organisation may leave it out, and is refused with 403 when it names another organisation.","required":false,"schema":{"type":"string"}},{"name":"workspaceIds","required":false,"in":"query","description":"Scopes the request to workspaces within the organisation.","schema":{"type":"array","items":{"type":"string"}}},{"name":"workspaceId","required":false,"in":"query","description":"Scopes the request to a workspace within the organisation.","schema":{"type":"string"}}]}
 >
   
 </ParamsDetails>
@@ -63,7 +63,7 @@ Deletes the tests with the given IDs. IDs of tests that do not exist are ignored
 <StatusCodes
   id={undefined}
   label={undefined}
-  responses={{"201":{"description":"The tests were deleted. The response has no body."},"400":{"description":"Request is invalid."},"401":{"description":"Request authentication is required."},"403":{"description":"Request is not authorized."}}}
+  responses={{"201":{"description":"The tests were deleted. The response has no body."},"400":{"description":"The request is not valid: a parameter or a body field fails validation."},"401":{"description":"The token is missing, expired, or belongs to a v1 key."},"403":{"description":"The key's roles do not allow this, or the workspace is outside what the key can reach."}}}
 >
   
 </StatusCodes>

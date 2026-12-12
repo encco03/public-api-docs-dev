@@ -1,11 +1,11 @@
 ---
 id: webhooks-get-signing-key
-title: "Get webhook signing key for the current organisation."
-description: "Returns the HMAC signing key used to sign outbound webhook payloads, allowing receivers to verify authenticity. Requires the Organisation header. Read-only."
-sidebar_label: "Get webhook signing key for the current organisation."
+title: "Get the webhook signing key"
+description: "Returns the organization's signing key. Every webhook request is signed with it (HMAC), so a receiver can check that the request came from EasyDMARC. One key signs all of the organization's webhooks."
+sidebar_label: "Get the webhook signing key"
 hide_title: true
 hide_table_of_contents: true
-api: eJztVk1v4zYQ/SsD9dICtpRN20t6ctPdNC0WGzhZZIEgKGhpLHNNkSpJxfYa/u99I8lf8SaL3npoLo7I+eJ7M49cJwWH3Os6ameTi2TMsfE2UJwx/f5+dElBl1bbkua8oiZwQdG1a+SaOHGNLWjBk5lzc6rVyjhVhAEpY9xCnDznrJ/YB/HCr56uSDWIbaPOdVylNOa/G+25S/jBl8rqoKQWmrEq2IuFKobOmlWaDBJXs2+3rwsUe99lDn+VHG+7Ov/kFcxq5VXFEYmTi4d1YvEB80/DUZ6j5HjpbHCGh12+L9uAg0QLBF1ifPmuNmSaKhN4kIR8xpVKLtZJXNUSMUSPnMlm8AzF60JOONXsyU3bo7mDVPR9ZKts/KHdkSwcIulAvOS8icBYlUrbEFO6B1TkKh2xOmjNSxV5oVaEkkygicrngq3sTLVHmKNEsrzDW0lkUOhppgKpPOcgvKQ0urkWegNViBsYlH46gmZ4XZCUA1x+oYVUhIi9pWWNDz84PaQsSNNM2Dhbth2AI0oLpcnmUdANNXjgIHien53JzzGKtwet5xlQ8xNOEJq28mljupbInQWcUdxVXRs5J9yzz0FirE85c5PPnEdpEi/dFHVXQdj3zym/m8NmeDi0xUGijob35WJ13B8NjuL609cON97Tru2TMlpgEds3L9seUCkIw3VbVe/746t5rOtCOK+/9C4/f620j5aXNTASsNljbIm9dz5tcQhoUY/RbQfLSbhz/PsojEZVyrztxlLAWQ5VrYe50agbm9E3mCNegrGAZN14zgXzZ5aDBJg03HlIcIzzzMnQY9bbCY8zfGRP51mvPyHraRnOWw3oSu8yNN7IYMdYh4ssi8ADuVJWYVVUyuepqtqW3J7tVnqma4tfWXn2o0ay7dpCAiXPZ/6KrWgT08o1fj9ec4xLE6SN9+wlvZRIrEmbACvdP++crxSaOfnj/k4ImryS/9/F2A3DtzwGR2mEc22nrk3fd/pbAPfb+9H4km6MilM4i4YIZwC8Q+NNepaenWAkSuN5yp5tDsFy/kgyAvWyYXlB+xx1nwNCZQwJ8YFAoI+0gPYQWoAUlAjnoByiiK5t15XdChtiqtiKno7IsbDkof64p3peepam3lV08+H2jjKhKmtXtwqj8lZh+ptkVxx2j3tr31O5qwT85dC4skXvFcNMV2UmdmkNuQErkPXSy+166YwDdcl379o/7CkT7zBAR1UISbULsVL2oMorjrvL+fAaF9wFZjQ7iNheGd21mz7nbL0X2P/646Bv2wh0MjQNLvNNT8+614uH5OkchlvFkBk60AwowAwgitl6PVGBP3qz2cgyJNSL4j2KLHmtJjIGEL3B9rEgIlOgOGzsnwsv4vj/8+D158ELVHb3xLdfcf3NkcBne7nAhet4sHfyVDi6Y67eQjg3/wB1h+WV
+api: eJztVlFv2zYQ/iuE9rA2kOUk7V68Jy9Ls6woEiQpUiANBlo626wlUiMpO57h/77vKMmW7STFnvbSIEhs8nh3vO+777iKMnKpVaVXRkeD6IZ8ZbUTfkrC2InU6h/JWz874dREKz0RM1om4nxOdikWNJoaMxOW/q7IeaFqK8rEQvmpUF68+ePT8OxtLJwREmYpKRwUqdQinVI6QxzpQ7DWRSoLEmNrCnEu3fL3T8Obs0RcaeKwwbkTMs+FGT+XYpOPS77qr/roaJim5Nzg6CjYsgNNlDnOxORU58g77TVSS9KTKMkWyjm4FPjdD8PZ5MudJXYNr5aERMTSUzZAjIWxM1fKtI5sLJYyU0gVzLlUUrsFWRTr/fG7JIojg8DB32UGJO6bu/w1IX9bl/4jLWFWSosaebIuGjysIo0vMP/Sw21Npf2Z0Q636111EoTDOFKM75RkRhbfuN4KwaPBWOaO4sgBkEJGg1XklyV7dN4iZrSO9yhymZH2aqyA4zMoiDeetNT+7Q6quC09UVqhNEJOUAPnE3E/JVS4UB6rcTCfoPwLuRRIKXdiJJkgJuyMlYWbnUC8LCv8RTapZM+VQ05T6QIMDiQ2iRheX9bwFPDrSGfiy05pepeZ4HRQl1/FgjOCx8ZSExhCNj68ZMunEeVGTzgSXxHxsyRaP3J1XQkcyHE9T4+P+d9uFe/godtRgCQ1GrXzbCvLMudLwbb/zfGB1SFAZvSNUs+MsEwdr+pwbkuWAzD3sbxr7rHXyDWZO62ciI9EJTe0I3SJxy3XXQ49dKPi/l75nMNuiXvTVAQH+ej7l2rSYYw2XsxlrkI3gW95xquhNVE0U0Md+tcCBME35dWxsYXkDDnKyfNRvJkB6a23GPQs+Soxe+igKsX8pMYnuHv3vDsYQH1YVBx6PCSudJpXGYX8OoLipwi6afRaj0JMFa7cVQ0sbvUixP/luaJ91kgdPABSoD+rK1lrbI0Q0Kqs8sugFIa75RQfH5miXk5YQDY6w7A99WSpemmuQENseltBGOgJrOTka72ZMa/2LOMIOFVUn2Dn0KepYRWDeAXJ8lN86c9P+61E9xvC9GZB1OrU6wiVzVmpvC/doN/3YANiJYRxkBXSpoksQo+1d7vlvqip/xuBt3ZYcbQN9dnRAfEvSDMGJJamslu9YFZUgV5bZYkabWRfoxAAK/WHD4FqWP/z/o4BGr0S/7/52DT8907EO2EYc6XHJoRvenAzR8V1Lj13B4siY4aC19U4SY6T44MasXRaGmNEadARB3c00LXDUdNiO6tF2cSA8mJMM/B4E3hpfT1uQQHMvSzoSwqVb58KeBA0Sl0/Cbi1FXTILHTdV3GLS4NSeCJcX93eiT5D1Q+rrYrKNKhoMxo3yWF3l1tbTqWm4OI/9XIzCdV7xbCvikmf7ZIySCrPqYnF7M3OTG4AXfTTh/CDPZn7OzTQThYMUmmcL6TuZHlBfucx0hkO+8istqPix4Ptf3ywNZ3nAXAfvMcDa90wbNVI3kM0P4Vhe02WgY7sQcSm4AGbrVYj6eizzddrXkZpLYv2IyurVXLEnQzdjtsHHOtkphxvbJ9wL5Lkx5Pt9SfbC1DWo+77L+tm+EU4087HYeBVZ+/gRbczJi/Oof3rfwFKSrz6
 sidebar_class_name: "get api-method"
 info_path: platform-api/easydmarc-platform-api
 custom_edit_url: null
@@ -23,7 +23,7 @@ import Heading from "@theme/Heading";
 <Heading
   as={"h1"}
   className={"openapi__heading"}
-  children={"Get webhook signing key for the current organisation."}
+  children={"Get the webhook signing key"}
 >
 </Heading>
 
@@ -43,7 +43,9 @@ x-api-clients: true
 
 
 
-Returns the HMAC signing key used to sign outbound webhook payloads, allowing receivers to verify authenticity. Requires the Organisation header. Read-only.
+Returns the organization's signing key. Every webhook request is signed with it (HMAC), so a receiver can check that the request came from EasyDMARC. One key signs all of the organization's webhooks.
+
+**Access:** the key needs a role with the webhook create permission on the organization. Only organization keys are accepted: a workspace key or a domain key is answered 403.
 
 <Heading
   id={"request"}
@@ -69,7 +71,7 @@ Returns the HMAC signing key used to sign outbound webhook payloads, allowing re
 <StatusCodes
   id={undefined}
   label={undefined}
-  responses={{"200":{"description":"Signing key retrieved successfully.","content":{"application/json":{"schema":{"type":"object","properties":{"signingKey":{"type":"string"}},"required":["signingKey"],"title":"SigningKeyResponse"}}}},"400":{"description":"Request is invalid."},"401":{"description":"Request authentication is required."},"403":{"description":"Request is not authorized."},"500":{"description":"Unexpected server error."}}}
+  responses={{"200":{"description":"The signing key.","content":{"application/json":{"schema":{"type":"object","properties":{"signingKey":{"type":"string","description":"The key webhook requests are signed with. Keep it secret."}},"required":["signingKey"],"title":"SigningKeyResponse"}}}},"400":{"description":"The request is not valid: a field is missing or has the wrong type or format."},"401":{"description":"The token is missing, expired, or belongs to a v1 key."},"403":{"description":"The key's roles do not include the permission this operation needs, or it is a workspace or domain key."},"500":{"description":"Unexpected server error."}}}
 >
   
 </StatusCodes>

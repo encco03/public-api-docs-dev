@@ -34,6 +34,54 @@ const sidebar: SidebarsConfig = {
         },
         {
           type: "category",
+          label: "Workspaces",
+          link: {
+            type: "doc",
+            id: "previous-platform-api/easydmarc-previous-platform-api",
+          },
+          collapsible: true,
+          collapsed: true,
+          items: [
+            {
+              type: "doc",
+              id: "previous-platform-api/list-workspaces",
+              label: "List an organization's workspaces",
+              className: "api-method get",
+            },
+            {
+              type: "doc",
+              id: "previous-platform-api/create-workspace",
+              label: "Create a workspace",
+              className: "api-method post",
+            },
+            {
+              type: "doc",
+              id: "previous-platform-api/get-workspace",
+              label: "Get a workspace",
+              className: "api-method get",
+            },
+            {
+              type: "doc",
+              id: "previous-platform-api/delete-workspace",
+              label: "Delete a workspace",
+              className: "api-method delete",
+            },
+            {
+              type: "doc",
+              id: "previous-platform-api/update-workspace",
+              label: "Rename a workspace",
+              className: "api-method patch",
+            },
+            {
+              type: "doc",
+              id: "previous-platform-api/list-workspace-members",
+              label: "List a workspace's members",
+              className: "api-method get",
+            },
+          ],
+        },
+        {
+          type: "category",
           label: "Domains",
           link: {
             type: "doc",
@@ -532,7 +580,7 @@ const sidebar: SidebarsConfig = {
         },
         {
           type: "category",
-          label: "Audit Log",
+          label: "Failure Reports",
           link: {
             type: "doc",
             id: "previous-platform-api/easydmarc-previous-platform-api",
@@ -542,14 +590,38 @@ const sidebar: SidebarsConfig = {
           items: [
             {
               type: "doc",
-              id: "previous-platform-api/get-audit-logs",
-              label: "Get audit logs with filters",
+              id: "previous-platform-api/get-failure-reports",
+              label: "Get failure reports",
               className: "api-method get",
             },
             {
               type: "doc",
-              id: "previous-platform-api/export-audit-logs",
-              label: "Export audit logs to CSV",
+              id: "previous-platform-api/get-failure-report-by-id",
+              label: "Get failure report by ID",
+              className: "api-method get",
+            },
+            {
+              type: "doc",
+              id: "previous-platform-api/download-eml",
+              label: "Download EML file for a failure report",
+              className: "api-method get",
+            },
+            {
+              type: "doc",
+              id: "previous-platform-api/download-attachment",
+              label: "Download specific attachment from a failure report",
+              className: "api-method get",
+            },
+            {
+              type: "doc",
+              id: "previous-platform-api/download-all-attachments",
+              label: "Download all attachments as a ZIP archive",
+              className: "api-method get",
+            },
+            {
+              type: "doc",
+              id: "previous-platform-api/get-failure-reports-aggregates",
+              label: "Get aggregated statistics for failure reports",
               className: "api-method get",
             },
           ],
@@ -604,7 +676,7 @@ const sidebar: SidebarsConfig = {
         },
         {
           type: "category",
-          label: "Failure Reports",
+          label: "Audit Log",
           link: {
             type: "doc",
             id: "previous-platform-api/easydmarc-previous-platform-api",
@@ -614,86 +686,14 @@ const sidebar: SidebarsConfig = {
           items: [
             {
               type: "doc",
-              id: "previous-platform-api/get-failure-reports",
-              label: "Get failure reports",
+              id: "previous-platform-api/get-audit-logs",
+              label: "Get audit logs with filters",
               className: "api-method get",
             },
             {
               type: "doc",
-              id: "previous-platform-api/get-failure-report-by-id",
-              label: "Get failure report by ID",
-              className: "api-method get",
-            },
-            {
-              type: "doc",
-              id: "previous-platform-api/download-eml",
-              label: "Download EML file for a failure report",
-              className: "api-method get",
-            },
-            {
-              type: "doc",
-              id: "previous-platform-api/download-attachment",
-              label: "Download specific attachment from a failure report",
-              className: "api-method get",
-            },
-            {
-              type: "doc",
-              id: "previous-platform-api/download-all-attachments",
-              label: "Download all attachments as a ZIP archive",
-              className: "api-method get",
-            },
-            {
-              type: "doc",
-              id: "previous-platform-api/get-failure-reports-aggregates",
-              label: "Get aggregated statistics for failure reports",
-              className: "api-method get",
-            },
-          ],
-        },
-        {
-          type: "category",
-          label: "Workspaces",
-          link: {
-            type: "doc",
-            id: "previous-platform-api/easydmarc-previous-platform-api",
-          },
-          collapsible: true,
-          collapsed: true,
-          items: [
-            {
-              type: "doc",
-              id: "previous-platform-api/list-workspaces",
-              label: "List an organization's workspaces",
-              className: "api-method get",
-            },
-            {
-              type: "doc",
-              id: "previous-platform-api/create-workspace",
-              label: "Create a workspace",
-              className: "api-method post",
-            },
-            {
-              type: "doc",
-              id: "previous-platform-api/get-workspace",
-              label: "Get a workspace",
-              className: "api-method get",
-            },
-            {
-              type: "doc",
-              id: "previous-platform-api/delete-workspace",
-              label: "Delete a workspace",
-              className: "api-method delete",
-            },
-            {
-              type: "doc",
-              id: "previous-platform-api/update-workspace",
-              label: "Rename a workspace",
-              className: "api-method patch",
-            },
-            {
-              type: "doc",
-              id: "previous-platform-api/list-workspace-members",
-              label: "List a workspace's members",
+              id: "previous-platform-api/export-audit-logs",
+              label: "Export audit logs to CSV",
               className: "api-method get",
             },
           ],

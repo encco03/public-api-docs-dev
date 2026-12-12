@@ -1,11 +1,11 @@
 ---
 id: es-email-investigation-calculate-available-credit-v-2
 title: "Get email investigation credits"
-description: "Returns the number of Advanced report credits the organisation has left, or `null` when its plan does not include Advanced reports."
+description: "Returns the number of Advanced report credits the organization has left, or `null` when its plan does not include Advanced reports. The key needs a role with the Email Investigation read permission."
 sidebar_label: "Get email investigation credits"
 hide_title: true
 hide_table_of_contents: true
-api: eJzlV01v2zgQ/SsE97ILyB9Nc/LN26ZBFlgkSLLIAkXgjKWxzYYitSRlxzX83ztDSbEVO06y7aFAc4klkjOPb2bejFYyQ586VQRljRzISwylM16EGQpT5mN0wk7EMJuDSTETDgvrgkgdZipUu6ybglEe2ICYgRcaJyGh1+LOlFrficUMjeDdhQYjMoteGBuEMqkuM3xq23dlIm2BLho8ywgT+hHmoPRImTn6oKZxaZSCTksNAUcwp1UYaxxVwEbzIzJSgIMcAzovB59X0tADGfu3cwJ+eYUmQ9c538JOrhKpmIMZAi3SU5uas49Mxc6V+YXD/0pCJiClayrTFUMjhhdn4h6XfAYEYQmGuMxL2uXJOREyEAsVZrYkKkLLivL0c1J64oR3iOP+e7IYjYUZBDFGbc2U2LfCmidoclhSAGCObJRsJwLY2a7FJiyCefG0yxIE1zLGkWBMikiVgwloj4n06YyCIQcrGZYFE+qDU2Yq1+tkP8c31t37AlJ8keCrlOLuW1TQFfnRF5iqiWL4jbV4EWV24vE20Il86ChDOWJAy0FwJW5d46FTw+h4W7oUX4B/4WxWpjuhzGmzmDibD8QdEi0+0nIXC4QqIkysy+/E7yl4JCi06lVQc/yjK86bKvBV3O8Ri2g9gwCcVwjpTBS1W+AcE/XVObAceDB+QVE97ve3kq2VngYx44I0OIhFWiOnjCAroBew9Fs4E0obqrg52VRVIvs3EZ5IJFWhepQbKrhUa/vy9nBEFptc8vvcxvAQfrd8ZXI9GvSH8mnnNuAcsAsVMPf7amE/5h8CGV5XA8/X6S2j8AWlFUbsR/0+/2v7vm7pf6P3T6Sd/aSWgmUCW4Ci0CqNCHpfPJtZ7cKojDJFFOrjfa4vN7VDgg9aZV0Z9757fi+UxIEJtfdK7yqi67PvD/rhfsQmrFNf4xE64zEtnQrL2DzGSOXg6Oct0xdgyj1FnnBXEmfbXUnSMjWdmeXGNcUQ+1CY0UNvftSLbazTamO9iluOGLp506xKp1loQij8oNcLtB0K1eWayXJwaRdyyUAajFfMchXNPyPSYck+H0lnQzvpdYqG9QXFktSNWhcVAfeUe2oLpadU2SK1ySe2VVOR1D8+UdkChV/+dXPNVI8P+H+bjcf0eelE0nLDsVNmYqN7FTQvcDv6+Pfw8oO4qJWG9Y8OMuEVG++6/W5/hyNWSeqc6JBGFEEH6zr7Wuty3f8NLsTGR6NmpLNaCw6/FxRAUufYfCkRKm0mgaUZRjdNGTaiHOWeZykuOrswwlmNPmniUkeJm4q4OL+6Fj0OVS++bWqSRhFmoBahR3C02s6tTU6lNq8aorbTyN6BjT2VT3u8r1tEVR9Dej91tjTZB6sthU7+9in+0RrocI0PoYWCg1RYH3IwWyhPMYhYIqJVIo38PI3OaiM+P8ncWudhoOv26BRp+7rme1XLwGcZZ9M9QsBxq6SACntG3PDm1WpMc8E/Tq/X/LrqEywQGSGngXfTR55l5nsa3977UILutmLS6ZK3Su583wvulS3udeha4G75wSlGF8U8aYa5t3H6S34KHKD78EfVD82N//E58FrgN88kzZtQ/8JfAQd43vMp1eK32jWkGaQIW2s7E+V6e7w6PeHeD+1R48mgEAu7mdrNcss2SWvccc1dk+S1gRq7KDmiAfUbhd/9yQ==
+api: eJzlVsFu20YQ/ZUBe+iFlmwnJ93UxDFcoIgRq2gBw1BG5EjcernL7i4lq4L+vTNLUhItxYmRnFpfLJK7M2/fm3mzmyQnnzlVBWVNMko+Uaid8RAKAlOXM3Jg5zDOl2gyysFRZV2AzFGuQrPKugUa9Q9KACjQg6Z5SPk1fDa11p9hVZABWV1pNJBb8mBsAGUyXef0PLYfwISjPtIaDFHuAcFZTbBSoYj5rkpUGm7MknxQiyatI8yhIlcq7/l5kKSJ5cf48SbnY5GfkuybqsN90wx1VmsMNMUlf8WZpmlztunykoNU6LCkQM4no/tNYviBg/15doV+fUcmJ3f2MR7fd6nSRAmNBQMix099dm/eC5t71ppt8YWjv2tGBpgxU8oMYGxgfHsTieA9CIwlGJajrHmV5+TM6SjSYmtmM/SiKM8/57VnWiNxb8/fcMQYLBQYYEbamgULaMGaZ2hKXLOGuCQJyrFTQEl2HLFTFoQXFopVLaReDoKJEoJJManJaI7aU5r4rGAxktEmCetKCPXBKbNIttt0x/HKukdfYUY3uT8VI7LMZ3XrI5LvMtbe9+jgY+4C+ohfmSMZBOsRNHQOJYUKVPpTkE9j/iGQcQ/6VZh32B4Eha+s8RSxX56fy79+7kmv07vOftbEkiezJpAJEgGrSqssIhj+5SXM5hhGE1Qo2qbJ2y+lPqhYcYUlapWPmnJvWk9AIMxsvoa5Ip3DnDvVNwtbDmL8i9Pxg32UIvUQvcEsUqCnSnSJpzvoA4TlhTRIG+7N6XC84GcfHcmzlUXIqLVdsTLKx5Ai0V43Tswt5BUb3UoaL7TelmF0rawYSNknnrLaqbCONjMjdEzc6P5BFAy4EPdJTvhewp+Zo8KKxS0oRMcKBT8Ml5fDaHhnPcMbNvJK0ZBbdrZWOy2WFULlR8Nh4OVYqQGxx+UlumyAZSJAOox3InRTUL9EpONacu50l0BHFX5NRvyYYG1r1jPjPvStNrXIAshBuLq4qrqSllgtFWn744N1JXIFJr/+MRGZZi/kf12MXQV/bUfaSyPaKTO3Mb0KWj7IcHj/2/jTO7jl0TLnzWLkvFEIb9i4GJwPzo84ErtnjyVHPA+BN/ZmKxdS0/+GVrDPUbU52N61BpHfAwvIQzraNBdCtG8+B9ec1p194366xIEgg1v63q5MU91pp0ur0tzZEm4/3k1gKFIN49vOFnhoCQOtD+7A8dd+be1rKrOlkP90pu0isvfCwqEqF0NZN6jY1lgVzB4XztYmf2e1ZemSnz7EP/6GOkzoKfRQiEiV9aFEc4DymgLEFoFei3QO+Fydzd7//juXpLaUAzM25MQ8obatZJvWSe6TeBE64SUifeMm7A0F0yuLN5sZevrd6e1WXjfTTjwm54HFt6v9NPwiud8zvk+eh1k6vlDw+KhlaSLz+3vBfeOg/jZ0PXAP8uCUoIvzIO1ulq/j9H9573yB7pdv8L3aaDaMeWBV4eDb0Q1oeziLr69kUGB/Lj2bKlHC7pZp1gexuYniiolYLDdShzpaLifiC9W/RznIsg==
 sidebar_class_name: "get api-method"
 info_path: platform-api/easydmarc-platform-api
 custom_edit_url: null
@@ -37,7 +37,7 @@ import Heading from "@theme/Heading";
 
 
 
-Returns the number of Advanced report credits the organisation has left, or `null` when its plan does not include Advanced reports.
+Returns the number of Advanced report credits the organization has left, or `null` when its plan does not include Advanced reports. The key needs a role with the Email Investigation read permission.
 
 <Heading
   id={"request"}
@@ -48,7 +48,7 @@ Returns the number of Advanced report credits the organisation has left, or `nul
 </Heading>
 
 <ParamsDetails
-  parameters={[{"name":"X-EasySender-OrganisationId","in":"header","description":"ID of the organisation the request acts in. An API key of a partner must send it: without it the request is refused with 403. A key that belongs to one organisation may leave it out, and is refused with 403 when it names another organisation.","required":false,"schema":{"type":"string"}},{"name":"X-EasySender-WorkspaceId","in":"header","description":"Scopes the request to the specified workspace within the organisation.","required":false,"schema":{"type":"string"},"x-internal":true},{"name":"x-request-source","in":"header","description":"Product the request is made from: `easysender` or `platform` (case-insensitive). Operations that keep the data of each product apart require it and answer 400 without it. An API key needs none: its requests are always `platform`, whatever it sends.","required":false,"schema":{"type":"string","enum":["easysender","platform"]},"x-internal":true},{"name":"workspaceIds","required":false,"in":"query","description":"Scopes the request to workspaces within the organisation.","schema":{"type":"array","items":{"type":"string"}}},{"name":"workspaceId","required":false,"in":"query","description":"Scopes the request to a workspace within the organisation.","schema":{"type":"string"}}]}
+  parameters={[{"name":"X-EasySender-OrganisationId","in":"header","description":"ID of the organisation the request acts in. An API key of a partner must send it: without it the request is refused with 403. A key that belongs to one organisation may leave it out, and is refused with 403 when it names another organisation.","required":false,"schema":{"type":"string"}},{"name":"workspaceIds","required":false,"in":"query","description":"Scopes the request to workspaces within the organisation.","schema":{"type":"array","items":{"type":"string"}}},{"name":"workspaceId","required":false,"in":"query","description":"Scopes the request to a workspace within the organisation.","schema":{"type":"string"}}]}
 >
   
 </ParamsDetails>
@@ -63,7 +63,7 @@ Returns the number of Advanced report credits the organisation has left, or `nul
 <StatusCodes
   id={undefined}
   label={undefined}
-  responses={{"200":{"description":"The number of credits left, or `null`.","content":{"application/json":{"schema":{"type":"number"}}}},"400":{"description":"Request is invalid."},"401":{"description":"Request authentication is required."},"403":{"description":"Request is not authorized."}}}
+  responses={{"200":{"description":"The number of credits left, or `null`.","content":{"application/json":{"schema":{"type":"number"}}}},"400":{"description":"The request is not valid: a parameter or a body field fails validation."},"401":{"description":"The token is missing, expired, or belongs to a v1 key."},"403":{"description":"The key's roles do not allow this, or the workspace is outside what the key can reach."}}}
 >
   
 </StatusCodes>

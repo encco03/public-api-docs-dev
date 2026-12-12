@@ -1,11 +1,11 @@
 ---
 id: webhooks-delete-webhook
-title: "Delete a webhook."
-description: "Deletes a webhook configuration in the current organisation. Requires the Organisation header. Destructive: future events will no longer be dispatched to this endpoint."
-sidebar_label: "Delete a webhook."
+title: "Delete a webhook"
+description: "Deletes a webhook. Nothing is sent to its URL afterwards."
+sidebar_label: "Delete a webhook"
 hide_title: true
 hide_table_of_contents: true
-api: eJztVttu20YQ/ZUB+5IAEiUrTtuoT67tFC4axHAcOEBgFCtyKC1M7rK7S10i6N97hqQu9EVtHgvUDzK5Ozsze87MGa6jlH3idBm0NdE4uuCcA3tStODJzNoHSqzJ9LRySixIGwozpqRyjk0g66bKaF/vxXTDf1Xa4bSYfDzYohmrlF1MF+yDq5Kg5zymrAqVY+I5PHla6DwnYym3ZsqOJkyp9qUKyYxTChY+tSc2aWm1CXHUi2zJTVJXKRK/a9L1f6b1DdpXmJXKqQIrzkfjr+vI4AXmOsWWa/LFcSTFvUgLAgg5w14XltYdXV1IZI+cChWN1xEvVVHm4nAySk6yd+q0fzJ6c9p/++NPP/ffDdWkn6ScyZKs4GhYlWINFLSZRptNb5fRl/5ZktjKhHNrvM253wD4bXvFNr0GyU7ymco9H2b1KMjjy1ylAFxnGijbrObKHoSiV4GNMuF1vSNRwBkJ9ktOqgAy1FRp40NMdzM2ZAsdsNqrzacq8EKtCCnlniYqeWioY8q086EbSJZVhV9kkyjxXHnkNFMovyRhjzqyMZ1dX9EDrzwV8OtRAPSlA03/KiVJB7j8QgvJCB5bS8MaL6739JKyAK8oM6k3iSRXRPw0jjb3gq4vwQN7wXM0PJV/z5dEU28p+arOOavyfBUL6KfD4dNTN3s8tZmrXKet7cnLtgcY1S3oact9e/bN0TjGNi6s0992R45cSOwzFGJj+va5W3w2vCw5qa/Nbg7S2DnrYinoyKNMnA6rut2sRB7h8V5QDWoqXbhr1ghry74qdT/JtajAthN5iSL0CNY0LZhC1K5lLwJ8FTcnxDmafGZFChpG6tZHK4+jwXw0aNXMD9Y63UgL12k33iuXS2OFUPrxYAD1C4gTs/KrtFAuiVVRl8T2Xp+kz5rC+JWVY3dWSZhd24mjJwLyGxtRK6aVrdy+vB9QrpVHlx6QvBWYWlXqAFhpHt5bV6iA9d/vboWcyZH43+dDzv+rE71OGOFbm8zW4XWolfASwF18OLs5p+tchQyHpYeFLwDeoHESD+PhE4yk0x1njMmSQDCs67Ssp7ZtDS9oH6NsY0AoMD+EcU8g0AUMlDAjcE8KSoB7UAJRQsXW68pshQU+VahFR2MK2YUhB/X1vS0vLUuZswVdf/x0SwOhalCvyjDAfAwqCYJAq+S75LDbra19TSW2EPCX/dxOa/SOGA50MR2IXVxCzsEKZHXqpEPPbW5BXfTD+/oPeyoPt2ieThZCUml9KJQ5yLKZ9PtBHz/mY11fDTX53/osaMszAIUBigNDc9PSsG4F4Ws0H8FwKwl4HONzAB0+A0iyvV5PlOfPLt9sZBlK6kTN7kVynFYTKXPoBhKR5/0EfhG+Vy0E6Wvqfkk8m2y7qMxqL3IRHhsVRKqbe1i1HwLfl8j/o//46H+BkQb5f/5C25HVmUcXl39c3l6iDf8GBA/3Iw==
+api: eJztVttuGzcQ/RVi+9DEkFayrLSN+uTaTqEirQ3HhgMkRkEtRxLhXXJLci2rgv69Z7iry8aXNuhjawTOekjO5ZyZQ64SRT5zugzammSUnFJOgbyQYkGTubV3qfjNhrk2M6G98GSCCFbo4MX15Xshp4HcQjrl08/mszk4OM4y8n50cCDCnMQdLYUhUuzO2ZzEQod5XGmcCxXDiZJcob1HCgL/eIN1M2n0n5LTSsW5yZctE7uGV0dCImIZSI04ZevufCmzOrJ1MClbSB23c/7S+AU5UmLYP0qTTmIROPobK9R+Uyflf6+zav7EtlI6WcDifDL6tEoM/sB2rbDk6I9Kw2MyCq6iTqIZxFKGOdbayI5PhZ3uF98R0gtHoXIGGS3mZICrWMCYOZIoiSvItccX5+qzORUyGa0SepBFmXMKk0F2OH0rh93DwdGw++a773/ovu3LSTdTNGUTW3A0LEve7YMDj8l63dnW8LELxmxlwok1Hgx1z/dAHnOBsaA5SUWuVe5U5p72s/oiyKPyFXpHTzW5DQwtPl8FMtKE13GFo5APzBg9UFYxFnIGHn1IxQ0DZQsdYO3E7TOAtZBLgZRyLyYyu+Me5ZWpdnDTCsRmWeE3sskiypVHTnPALmPz4mwqji/GdYsV8IuuV+JjC5ruWAlOB7j8WFMHj81OQ+hycp3HRW5mYkK5NTMfJ8lzfBC8vmV0fQkeyDOeg/6Q/2ujeLU3O9wpdacqHlIxsWqZMvDDfv/pk3u4GhvEvcx1nBuwkiu2xiHEqNsakNisDqkKJpetU+sKGZooh09HCfaOW3nrrQMSS26aDnvYq12K+0PGo3F39LQ7bPjWR/lAuTYmrk2WV4pifnvSAZnyYjvStfLEmDqWvK8PMO6UoYn/DNwtBhkVY3cU1HoG5+PT6OXNU9BfGwBAGfcaWu0e3UbOWZfyJCYe/e10WEZlsdyZA3zecjsEOWPB2epSAttDV5a6m+Ua/es3okMPmB6GoNYnlISo7Z2dBGxXVJ9g59CzuWXVq1soqhxUa5T07ge9pj7fW2m1Zu2JadfeK5ezIoRQ+lGvh7siIE5K0i9VIV2WyiL28qauDywQdUf/RBBsd1xxmK1esKNHWvkzGWaRxNJWbjeX3FdVbNDdBG+UMcphDABL/fEuNivsv9xcMTmTF+J/nQ8+/49OdFphmG9tpjaG1yFK+BmAO/31+PJEXOQy8Hyx+DBfALxG4zDtp/1HGLFEOZriOjNoaBxsdarfXKSGFmIXo2xiQOHyXDDjuNSDdKFuZXCPO1LFizWDmvK9xHZpNooInzLEMeA3gF2YejI7G14alqbOFuLi/MOV6DFVvWjlWyyzJsgsMALNFbRNDqvt3tr1VGYLBv+hm9tZRO+FjT1dzHq8Ly1xD4EV3AczhztOndjcgrrkm3fxB2syD1cYnlYWTFJpfSik2cuyfhftnkVf0rGKlaEl/3NvqKbBA3Dsob3wXlg3RK4aSfmU3A+wcSMq+Bzh7QSNmANmXl6tJtLTtcvXazbjknKsh7csWk7LCQ8KlEdpz9+7x8ezDLy6bN4pr8W/fXY9WV5jlGa5E9YEn7Xyorj1LXY1r6avS/3/d9LL76RnGKmR//vn7Jas1h14evb+7OoMo/8XvGiERA==
 sidebar_class_name: "delete api-method"
 info_path: platform-api/easydmarc-platform-api
 custom_edit_url: null
@@ -23,7 +23,7 @@ import Heading from "@theme/Heading";
 <Heading
   as={"h1"}
   className={"openapi__heading"}
-  children={"Delete a webhook."}
+  children={"Delete a webhook"}
 >
 </Heading>
 
@@ -43,7 +43,9 @@ x-api-clients: true
 
 
 
-Deletes a webhook configuration in the current organisation. Requires the Organisation header. Destructive: future events will no longer be dispatched to this endpoint.
+Deletes a webhook. Nothing is sent to its URL afterwards.
+
+**Access:** the key needs a role with the webhook delete permission on the organization. Only organization keys are accepted: a workspace key or a domain key is answered 403.
 
 <Heading
   id={"request"}
@@ -54,7 +56,7 @@ Deletes a webhook configuration in the current organisation. Requires the Organi
 </Heading>
 
 <ParamsDetails
-  parameters={[{"name":"id","required":true,"in":"path","description":"Webhook ID.","schema":{"example":"b2c1f9a4-1234-5678-90ab-cdef12345678","type":"string"}},{"name":"X-AccountConsole-OrganizationId","in":"header","required":false,"schema":{"type":"string"},"description":"Identifier of the organization (tenant) the request is executed against. When omitted, the gateway falls back to the first organization the authenticated user has access to. API keys may send X-Organization-Id instead; when they send neither, the organization the key belongs to is used."}]}
+  parameters={[{"name":"id","required":true,"in":"path","description":"ID of the webhook, as returned when it was created or listed.","schema":{"example":"b2c1f9a4-1234-5678-90ab-cdef12345678","type":"string"}},{"name":"X-AccountConsole-OrganizationId","in":"header","required":false,"schema":{"type":"string"},"description":"Identifier of the organization (tenant) the request is executed against. When omitted, the gateway falls back to the first organization the authenticated user has access to. API keys may send X-Organization-Id instead; when they send neither, the organization the key belongs to is used."}]}
 >
   
 </ParamsDetails>
@@ -69,7 +71,7 @@ Deletes a webhook configuration in the current organisation. Requires the Organi
 <StatusCodes
   id={undefined}
   label={undefined}
-  responses={{"204":{"description":"Webhook deleted successfully."},"400":{"description":"Request is invalid."},"401":{"description":"Request authentication is required."},"403":{"description":"Request is not authorized."},"404":{"description":"Webhook not found."},"500":{"description":"Unexpected server error."}}}
+  responses={{"204":{"description":"The webhook was deleted. No body."},"400":{"description":"The request is not valid: a field is missing or has the wrong type or format."},"401":{"description":"The token is missing, expired, or belongs to a v1 key."},"403":{"description":"The key's roles do not include the permission this operation needs, or it is a workspace or domain key."},"404":{"description":"The organization has no webhook with this ID."},"500":{"description":"Unexpected server error."}}}
 >
   
 </StatusCodes>
