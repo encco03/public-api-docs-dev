@@ -3386,7 +3386,7 @@
         },
         "security": [
           {
-            "oauth2": []
+            "BearerAuth": []
           }
         ],
         "summary": "Get audit logs with filters",
@@ -3548,7 +3548,7 @@
         },
         "security": [
           {
-            "oauth2": []
+            "BearerAuth": []
           }
         ],
         "summary": "Export audit logs to CSV",
@@ -6088,6 +6088,14 @@
             "schema": {
               "type": "string",
               "format": "uuid"
+            }
+          },
+          {
+            "name": "organizationId",
+            "required": true,
+            "in": "query",
+            "schema": {
+              "type": "string"
             }
           }
         ],
@@ -19926,7 +19934,13 @@
             "description": "Whether PTR is aligned",
             "example": false
           }
-        }
+        },
+        "required": [
+          "rootDomain",
+          "domain",
+          "isAligned",
+          "isPtrAligned"
+        ]
       },
       "DkimResult_3": {
         "type": "object",
@@ -20012,7 +20026,14 @@
           "reportType": {
             "type": "string",
             "description": "Type of the report",
-            "example": "dmarc-capable"
+            "enum": [
+              "DMARC_CAPABLE",
+              "NON_COMPLIANT",
+              "THREAT_UNKNOWN",
+              "FORWARDED",
+              "ALL"
+            ],
+            "example": "DMARC_CAPABLE"
           },
           "explicitReportType": {
             "type": "string",
@@ -21131,7 +21152,14 @@
           "reportType": {
             "type": "string",
             "description": "Type of the report",
-            "example": "dmarc-capable"
+            "enum": [
+              "DMARC_CAPABLE",
+              "NON_COMPLIANT",
+              "THREAT_UNKNOWN",
+              "FORWARDED",
+              "ALL"
+            ],
+            "example": "DMARC_CAPABLE"
           },
           "explicitReportType": {
             "type": "string",

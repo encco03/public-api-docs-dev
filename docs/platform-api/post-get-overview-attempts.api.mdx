@@ -1,0 +1,82 @@
+---
+id: post-get-overview-attempts
+title: "Get malicious sender attempts over time"
+description: "Returns the delivery attempts from malicious senders per day, week or month. A malicious sender is an IP that sent mail using the domains and is not one of their own senders."
+sidebar_label: "Get malicious sender attempts over time"
+hide_title: true
+hide_table_of_contents: true
+api: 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
+sidebar_class_name: "post api-method"
+info_path: platform-api/easydmarc-platform-api
+custom_edit_url: null
+show_extensions: true
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get malicious sender attempts over time"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v2/threat-intelligence/overview/attempts"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+```
+x-api-clients: true
+```
+
+
+
+Returns the delivery attempts from malicious senders per day, week or month. A malicious sender is an IP that sent mail using the domains and is not one of their own senders.
+
+Access: the key needs a role with the Threat Intelligence read permission. A key sees only the domains its roles cover, through a domain, a workspace or the organization. `organizationId` is sent in the body. Only verified domains are counted.
+
+`domainNames` narrows the result; an empty array means every domain the key can reach. Buckets are UTC, weeks start on Monday, and every bucket in the range is returned, including those with no attempts.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+  children={"Request"}
+>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"required":true,"content":{"application/json":{"schema":{"type":"object","properties":{"organizationId":{"type":"string","example":"org_6b1aadf7f6b59419f020c8f0","description":"ID of the organization the request acts in. Required: without it the request answers 404."},"from":{"type":"string","example":"2025-08-07T00:00:00.000Z","description":"Start of the period, ISO 8601."},"to":{"type":"string","example":"2025-08-13T23:59:59.999Z","description":"Not before `from`; the range may span at most 1100 buckets at the requested granularity."},"domainNames":{"example":["example.com"],"description":"Domains to limit the result to. An empty array means every domain the caller can reach.","type":"array","items":{"type":"string"}},"granularity":{"type":"string","enum":["day","week","month"],"default":"day","description":"Bucket size. Buckets are UTC; weeks start on Monday and months on the 1st."}},"required":["from","to","domainNames"],"title":"OverviewAttemptsRequest"}}}}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"","content":{"application/json":{"schema":{"type":"object","properties":{"granularity":{"type":"string","enum":["day","week","month"]},"data":{"description":"One point per bucket touching the requested range, oldest first, including buckets with no attempts.","type":"array","items":{"type":"object","properties":{"date":{"type":"string","example":"2025-08-04","description":"Start of the bucket as a UTC day (yyyy-MM-dd): the day itself, the Monday of its week, or the 1st of its month. The first bucket can start before `from`."},"count":{"type":"number","description":"Delivery attempts from malicious senders in the bucket. Zero is a valid value."}},"required":["date","count"],"title":"AttemptsDataPoint"}}},"required":["granularity","data"],"title":"OverviewAttemptsResponse"}}}},"400":{"description":"The body is not valid."},"401":{"description":"The token is missing, expired, or belongs to a v1 key."},"403":{"description":"The key's roles do not allow this."},"404":{"description":"The organization does not exist."}}}
+>
+  
+</StatusCodes>
+
+
+      
